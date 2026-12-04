@@ -1,0 +1,202 @@
+[
+  {
+    "id": "sugar-button",
+    "name": "sugar Button",
+    "category": "buttons",
+    "table": "A1",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/sugar.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/6365bb612b"
+  },
+  {
+    "id": "pomni-button",
+    "name": "Pomni Button",
+    "category": "buttons",
+    "table": "A2",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/pomni.png",
+    "desc": "button pin!",
+    "url": "https://ko-fi.com/s/7016292cee"
+  },
+  {
+    "id": "kaufmo-button",
+    "name": "Kaufmo Button",
+    "category": "buttons",
+    "table": "A3",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/kaufmo.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/020b5a717b"
+  },
+  {
+    "id": "fizzarolli-button",
+    "name": "Fizzarolli Button",
+    "category": "buttons",
+    "table": "A4",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/fizzarolli.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/f97e524c42"
+  },
+  {
+    "id": "miku-button",
+    "name": "Hatsune Miku (Static) Button",
+    "category": "buttons",
+    "table": "A5",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/miku.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/be72186800"
+  },
+  {
+    "id": "harley-button",
+    "name": "Harley Quinn Button",
+    "category": "buttons",
+    "table": "A6",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/harley.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/b42b9c8fa9"
+  },
+  {
+    "id": "jevil-button",
+    "name": "Jevil Button",
+    "category": "buttons",
+    "table": "B1",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/jevil.png",
+    "desc": "Chaos on a pin!",
+    "url": "https://ko-fi.com/s/2ffe05ad51"
+  },
+  {
+    "id": "marx-button",
+    "name": "Marx Button",
+    "category": "buttons",
+    "table": "B2",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/marx.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/ddb4ad512e"
+  },
+  {
+    "id": "dimentio-button",
+    "name": "Dimentio Button",
+    "category": "buttons",
+    "table": "B3",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/dimentio.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/bf81ccf0b7"
+  },
+  {
+    "id": "blacephalon-button",
+    "name": "Blacephalon Button",
+    "category": "buttons",
+    "table": "B4",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/blacephalon.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/a48f570b04"
+  },
+  {
+    "id": "king-dice-button",
+    "name": "King Dice Button",
+    "category": "buttons",
+    "table": "B5",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/king-dice.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/2a6182e01a"
+  },
+  {
+    "id": "tricky-button",
+    "name": "Tricky Button",
+    "category": "buttons",
+    "table": "B6",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/tricky.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/e989cd42f9"
+  },
+  {
+    "id": "pietro-button",
+    "name": "Pietro Button",
+    "category": "buttons",
+    "table": "C1",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/pietro.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/91edd10da6"
+  },
+  {
+    "id": "stitches-button",
+    "name": "Stitches Button",
+    "category": "buttons",
+    "table": "C2",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/stitches.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/4f38a66f3d"
+  },
+  {
+    "id": "puppet-button",
+    "name": "Puppet Button",
+    "category": "buttons",
+    "table": "C3",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/puppet.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/08c0b18967"
+  },
+  {
+    "id": "laughing-jack-button",
+    "name": "Laughing Jack Button",
+    "category": "buttons",
+    "table": "C4",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/laughing-jack.png",
+    "desc": "wip!",
+    "url": "https://ko-fi.com/s/50b803632a"
+  },
+  {
+    "id": "spinel-current-button",
+    "name": "Spinel (Current) Button",
+    "category": "buttons",
+    "table": "C5",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/spinel-current.png",
+    "desc": "Glossy button pin!",
+    "url": "https://ko-fi.com/s/4d2e14c570"
+  },
+  {
+    "id": "spinel-original-button",
+    "name": "Spinel (Original) Button",
+    "category": "buttons",
+    "table": "C6",
+    "price": "$4",
+    "img": "/assets/images/product-preview/buttons/spinel-original.png",
+    "desc": "Glossy button pin!",
+    "url": "https://ko-fi.com/s/96c2b20525"
+  },
+  {
+    "id": "pomni-poster",
+    "name": "pomni poster",
+    "category": "posters",
+    "table": "",
+    "price": "$15-$25",
+    "img": "/assets/images/product-preview/posters/pomni.png",
+    "desc": "A 8.5\"x11\" Poster of Pomni!",
+    "url": "https://ko-fi.com/s/6bfb078f6e"
+  },
+  {
+    "id": "pomni-poster-digital",
+    "name": "pomni poster (digital)",
+    "category": "digital-art",
+    "table": "",
+    "price": "$7.50",
+    "img": "/assets/images/art/2026-11-26_pomni.png",
+    "desc": "A ready-to-use PNG!",
+    "url": "https://ko-fi.com/s/533f86f921"
+  }
+]
