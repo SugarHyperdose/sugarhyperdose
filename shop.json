@@ -198,5 +198,25 @@
     "img": "/assets/images/art/2026-11-26_pomni.png",
     "desc": "A ready-to-use PNG!",
     "url": "https://ko-fi.com/s/533f86f921"
+  },
+  {
+    "id": "fizzarolli-poster",
+    "name": "fizzarolli poster",
+    "category": "posters",
+    "table": "",
+    "price": "$15-$25",
+    "img": "/assets/images/product-preview/posters/fizzarolli.jpg",
+    "desc": "A 8.5\"x11\" Poster of Fizzarolli!",
+    "url": "https://ko-fi.com/s/9bf832b479"
+  },
+  {
+    "id": "fizzarolli-poster-digital",
+    "name": "fizzarolli poster (digital)",
+    "category": "digital-art",
+    "table": "",
+    "price": "$7.50",
+    "img": "/assets/images/art/2026-11-28_fizzarolli.png",
+    "desc": "A ready-to-use PNG!",
+    "url": "https://ko-fi.com/s/f8d41a0068"
   }
 ]

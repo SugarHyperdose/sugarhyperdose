@@ -1,10 +1,42 @@
 [
   {
-    "file": "2026-11-28_asmodeus-and-fizzarolli.png",
-    "title": "asmodeus and fizzrolli",
+    "file": "2026-11-30_queen-amani.png",
+    "title": "queen amani",
+    "date": "nov 30, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-11-30_nema.png",
+    "title": "nema",
+    "date": "nov 30, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-11-30_clown-mario.png",
+    "title": "clown mario",
+    "date": "nov 30, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-11-29_velvet.png",
+    "title": "velvet",
+    "date": "nov 29, 2026",
+    "desc": "",
+    "music": "i'm the boogeyman",
+    "kofi": false
+  },
+  {
+    "file": "2026-11-28_konstantinos-and-yira.png",
+    "title": "konstantinos and yira",
     "date": "nov 28, 2026",
-    "desc": "i think he'd say yes",
-    "music": "ringleader",
+    "desc": "",
+    "music": "",
     "kofi": false
   },
   {
@@ -16,11 +48,27 @@
     "kofi": true
   },
   {
+    "file": "2026-11-28_asmodeus-and-fizzarolli.png",
+    "title": "asmodeus and fizzrolli",
+    "date": "nov 28, 2026",
+    "desc": "i think he'd say yes",
+    "music": "ringleader",
+    "kofi": false
+  },
+  {
     "file": "2026-11-27_jax-and-pomni.png",
     "title": "jax and pomni",
     "date": "nov 27, 2026",
     "desc": "https://preview.redd.it/watching-seinfeld-and-the-self-realisation-hits-v0-zr8rjrxqlz8d1.jpg",
     "music": "MONEY! (Money Money, Green Green)",
+    "kofi": false
+  },
+  {
+    "file": "2026-11-26_the-len-family.png",
+    "title": "the len family",
+    "date": "nov 26, 2026",
+    "desc": "their dad sleeps around a lot. lol. they all run in the entertainment industry! and they all get along. mostly.",
+    "music": "",
     "kofi": false
   },
   {
@@ -30,14 +78,6 @@
     "desc": "",
     "music": "no exit but it's polka",
     "kofi": true
-  },
-  {
-    "file": "2026-11-26_the-len-family.png",
-    "title": "the len family",
-    "date": "nov 26, 2026",
-    "desc": "their dad sleeps around a lot. lol. they all run in the entertainment industry! and they all get along. mostly.",
-    "music": "",
-    "kofi": false
   },
   {
     "file": "2026-11-25_sugar-and-privet.png",
