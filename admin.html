@@ -10,13 +10,16 @@
     <meta name="robots" content="noindex, nofollow">
     <link rel="icon" href="assets/graphics/favicons/X.gif" type="image/x-icon">
     <link rel="stylesheet" href="stylesheet.css">
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
     <style>
         .admin-input,
         .admin-textarea,
         .admin-select {
             width: 100%;
             font-family: inherit;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             padding: 8px;
             border: 2px inset var(--blue);
             color: inherit;
@@ -24,7 +27,7 @@
         }
 
         .admin-textarea {
-            height: 100px;
+            height: 85px;
             resize: vertical;
         }
 
@@ -33,7 +36,7 @@
             padding: 7px 6px;
             cursor: pointer;
             font-family: 'Circus';
-            font-size: x-large;
+            font-size: large;
         }
 
         .tab-btn.active {
@@ -61,6 +64,51 @@
             display: none;
             margin: 0 auto;
         }
+
+        .label-card {
+            background: #fff;
+            color: #111;
+            border: 2px solid #111;
+            padding: 12px;
+            margin-top: 12px;
+            font-family: monospace;
+        }
+
+        .label-header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px dashed #111;
+            padding-bottom: 6px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .codes-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .order-history-item {
+            border: 1px solid #888;
+            padding: 8px;
+            margin-top: 8px;
+            background: rgba(255, 255, 255, 0.7);
+            font-size: 13px;
+        }
+
+        .decrypted-box {
+            margin-top: 10px;
+            padding: 10px;
+            border: 2px solid var(--blue);
+            background: #fff;
+            color: #111;
+            font-family: monospace;
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
     </style>
 </head>
 
@@ -71,10 +119,11 @@
 
                 <!-- Main Admin Window -->
                 <div id="admin-console" class="admin-window window">
-                    <div class="admin-tabs flex" style="margin-bottom: 10px; gap: 10px; padding: 5px;">
+                    <div class="admin-tabs flex" style="margin-bottom: 10px; gap: 6px; padding: 5px; flex-wrap: wrap;">
                         <button id="tab-art-btn" class="player-btn tab-btn active" data-tab="art">Art Drop</button>
                         <button id="tab-diary-btn" class="player-btn tab-btn" data-tab="diary">diary</button>
                         <button id="tab-media-btn" class="player-btn tab-btn" data-tab="media">Media</button>
+                        <button id="tab-orders-btn" class="player-btn tab-btn" data-tab="orders">Orders</button>
                     </div>
 
                     <div class="admin-body">
@@ -151,13 +200,93 @@
                             <input type="text" id="media-watching" class="admin-input" placeholder="e.g. Dandadan">
 
                             <label for="media-reading">Currently Reading / Listening:</label>
-                            <input type="text" id="media-reading" class="admin-input"
-                                placeholder="e.g. A Short Quiz">
+                            <input type="text" id="media-reading" class="admin-input" placeholder="e.g. A Short Quiz">
 
                             <button id="save-media-btn" class="player-btn"
                                 style="width: 100%; padding: 9px; cursor: pointer;">Push Media to
                                 admin.json</button>
                             <div id="media-msg" style="margin-top: 8px; font-size: 12px; text-align: center;"></div>
+                        </div>
+
+                        <!-- ORDERS & PRIVATE BARCODE/QR TAB -->
+                        <div id="tab-orders-content" class="tab-panel" style="display: none;">
+                            <label for="order-secret">Private Scan Passphrase (stored locally in browser):</label>
+                            <input type="password" id="order-secret" class="admin-input"
+                                placeholder="Set a secret key only you know...">
+
+                            <hr style="margin: 12px 0;">
+                            <h3 style="margin-bottom: 8px;">1. Log Order &amp; Generate Private Barcode / QR</h3>
+
+                            <label for="shop-item-select">Load Item From <code>shop.json</code> (optional):</label>
+                            <select id="shop-item-select" class="admin-select">
+                                <option value="">-- Custom / Manual Item --</option>
+                            </select>
+
+                            <label for="order-channel">Channel:</label>
+                            <select id="order-channel" class="admin-select">
+                                <option value="Ko-fi">Ko-fi</option>
+                                <option value="In-Person">In-Person</option>
+                            </select>
+
+                            <label for="order-item-name">Item Name:</label>
+                            <input type="text" id="order-item-name" class="admin-input" placeholder="e.g. sugar Button">
+
+                            <label for="order-item-id">Item ID / SKU:</label>
+                            <input type="text" id="order-item-id" class="admin-input" placeholder="e.g. sugar-button">
+
+                            <label for="order-table">Table / Location:</label>
+                            <input type="text" id="order-table" class="admin-input" placeholder="e.g. A1 or Online">
+
+                            <label for="order-qty">Quantity:</label>
+                            <input type="number" id="order-qty" class="admin-input" value="1" min="1">
+
+                            <label for="order-price">Total Price:</label>
+                            <input type="text" id="order-price" class="admin-input" placeholder="e.g. $4">
+
+                            <label for="order-private-notes">Private Order Notes (encrypted inside QR/barcode):</label>
+                            <textarea id="order-private-notes" class="admin-textarea"
+                                placeholder="Buyer/order notes, paid status, fulfillment details..."></textarea>
+
+                            <button id="create-order-btn" class="player-btn"
+                                style="width: 100%; padding: 9px; cursor: pointer;">Generate Label &amp; Save
+                                Order</button>
+
+                            <div id="label-output" class="label-card" style="display: none;">
+                                <div class="label-header">
+                                    <span id="lbl-order-id">ORD-XXXX</span>
+                                    <span id="lbl-meta">KO-FI · DEC 04, 2026</span>
+                                </div>
+                                <div class="codes-row">
+                                    <svg id="barcode-svg"></svg>
+                                    <div id="qrcode-box"></div>
+                                </div>
+                                <div style="margin-top: 8px; font-size: 11px; color: #444;">
+                                    Encoded payload (encrypted if passphrase set):
+                                    <div id="lbl-encoded-text" style="word-break: break-all; margin-top: 2px;"></div>
+                                </div>
+                            </div>
+
+                            <div id="order-msg" style="margin-top: 10px; text-align: center;"></div>
+
+                            <hr style="margin: 16px 0;">
+                            <h3 style="margin-bottom: 8px;">2. Scan or Decode Private Order Code</h3>
+
+                            <button id="toggle-cam-btn" class="player-btn"
+                                style="width: 100%; padding: 7px; margin-bottom: 10px; cursor: pointer;">Start / Stop
+                                Camera Scanner</button>
+                            <div id="qr-reader" style="width: 100%; margin-bottom: 10px;"></div>
+
+                            <label for="scan-payload-input">Or Paste Scanned Code / Order ID:</label>
+                            <textarea id="scan-payload-input" class="admin-textarea"
+                                placeholder="Paste ENC:... payload or ORD-... ID here"></textarea>
+
+                            <button id="decode-order-btn" class="player-btn"
+                                style="width: 100%; padding: 8px; cursor: pointer;">Decrypt &amp; Pull Up Order</button>
+                            <div id="decoded-result"></div>
+
+                            <hr style="margin: 16px 0;">
+                            <h3 style="margin-bottom: 8px;">3. Recorded Orders (<span id="order-count">0</span>)</h3>
+                            <div id="orders-list"></div>
                         </div>
                     </div>
                 </div>
@@ -167,6 +296,8 @@
 
         <script>
             const TOKEN_STORAGE_KEY = "sugar_gh_token";
+            const SECRET_STORAGE_KEY = "sugar_order_secret";
+            const ORDERS_LOCAL_KEY = "sugar_orders_log_v1";
             const GH_OWNER = "SugarHyperdose";
             const GH_REPO = "sugarhyperdose";
             const GH_BRANCH = "main";
@@ -174,8 +305,12 @@
             const ART_JSON_PATH = "art.json";
             const DIARY_JSON_PATH = "diary.json";
             const ADMIN_JSON_PATH = "admin.json";
+            const SHOP_JSON_PATH = "shop.json";
 
             let selectedFile = null;
+            let shopItems = [];
+            let ordersLog = [];
+            let html5QrScanner = null;
             let adminData = {
                 currentlyPlaying: "Pokemon GO",
                 currentlyWatching: "H2O Delirious",
@@ -222,6 +357,40 @@
                     bytes[i] = bin.charCodeAt(i);
                 }
                 return new TextDecoder().decode(bytes);
+            }
+
+            // XOR + Base64 helper for lightweight browser-only obfuscation with a personal passphrase
+            function encryptPayload(plainText, passphrase) {
+                if (!passphrase) return "PLAIN:" + utf8ToBase64(plainText);
+                const textBytes = new TextEncoder().encode(plainText);
+                const keyBytes = new TextEncoder().encode(passphrase);
+                const out = new Uint8Array(textBytes.length);
+                for (let i = 0; i < textBytes.length; i++) {
+                    out[i] = textBytes[i] ^ keyBytes[i % keyBytes.length];
+                }
+                let bin = "";
+                out.forEach((b) => { bin += String.fromCharCode(b); });
+                return "ENC:" + btoa(bin);
+            }
+
+            function decryptPayload(encodedText, passphrase) {
+                const trimmed = encodedText.trim();
+                if (trimmed.startsWith("PLAIN:")) {
+                    return base64ToUtf8(trimmed.slice(6));
+                }
+                if (!trimmed.startsWith("ENC:")) {
+                    throw new Error("Unrecognized code format.");
+                }
+                if (!passphrase) {
+                    throw new Error("Enter your private scan passphrase first.");
+                }
+                const rawBytes = Uint8Array.from(atob(trimmed.slice(4)), (c) => c.charCodeAt(0));
+                const keyBytes = new TextEncoder().encode(passphrase);
+                const out = new Uint8Array(rawBytes.length);
+                for (let i = 0; i < rawBytes.length; i++) {
+                    out[i] = rawBytes[i] ^ keyBytes[i % keyBytes.length];
+                }
+                return new TextDecoder().decode(out);
             }
 
             function fileToBase64(file) {
@@ -289,7 +458,226 @@
                 syncInputsFromData();
             }
 
+            async function loadShopItemsIfAvailable() {
+                try {
+                    const res = await fetch(`${SHOP_JSON_PATH}?t=${Date.now()}`);
+                    if (res.ok) {
+                        const parsed = await res.json();
+                        if (Array.isArray(parsed)) {
+                            shopItems = parsed;
+                            const select = document.getElementById("shop-item-select");
+                            shopItems.forEach((item, idx) => {
+                                const opt = document.createElement("option");
+                                opt.value = String(idx);
+                                opt.textContent = `${item.name || item.id} (${item.price || ""})`;
+                                select.appendChild(opt);
+                            });
+                        }
+                    }
+                } catch (_) { }
+            }
+
+            function renderOrdersList() {
+                const listEl = document.getElementById("orders-list");
+                const countEl = document.getElementById("order-count");
+                countEl.textContent = String(ordersLog.length);
+
+                if (!ordersLog.length) {
+                    listEl.innerHTML = "<p style='font-size: 13px;'>No orders logged yet.</p>";
+                    return;
+                }
+
+                listEl.innerHTML = ordersLog.map((ord) => `
+                    <div class="order-history-item">
+                        <strong>${ord.orderId}</strong> · ${ord.channel} · ${ord.date}<br>
+                        Item: <strong>${ord.itemName}</strong> (x${ord.qty}) — ${ord.price || "n/a"}<br>
+                        <button type="button" class="player-btn" style="margin-top: 5px; padding: 3px 7px; font-size: 12px; cursor: pointer;"
+                            onclick="showLabelForOrder('${ord.orderId}')">Show Barcode / QR</button>
+                    </div>
+                `).join("");
+            }
+
+            function loadOrdersFromStorage() {
+                try {
+                    const saved = localStorage.getItem(ORDERS_LOCAL_KEY);
+                    if (saved) {
+                        const parsed = JSON.parse(saved);
+                        if (Array.isArray(parsed)) ordersLog = parsed;
+                    }
+                } catch (_) { }
+                renderOrdersList();
+            }
+
+            function saveOrdersToStorage() {
+                localStorage.setItem(ORDERS_LOCAL_KEY, JSON.stringify(ordersLog));
+                renderOrdersList();
+            }
+
+            function renderLabel(order) {
+                const labelCard = document.getElementById("label-output");
+                labelCard.style.display = "block";
+                document.getElementById("lbl-order-id").textContent = order.orderId;
+                document.getElementById("lbl-meta").textContent = `${order.channel.toUpperCase()} · ${order.date.toUpperCase()}`;
+                document.getElementById("lbl-encoded-text").textContent = order.encodedPayload;
+
+                // Code-128 barcode uses clean alphanumeric Order ID for official-looking scannability
+                // Code-128 barcode uses clean alphanumeric Order ID for official-looking scannability
+JsBarcode("#barcode-svg", order.orderId, {
+    format: "CODE128",
+    lineColor: "#111111",
+    width: 2,
+    height: 55,
+    displayValue: true,
+    fontSize: 13
+});
+
+// QR code carries the full private/encrypted order payload
+const qrBox = document.getElementById("qrcode-box");
+qrBox.innerHTML = "";
+new QRCode(qrBox, {
+    text: order.encodedPayload,
+    width: 120,
+    height: 120
+});
+            }
+
+            window.showLabelForOrder = function (orderId) {
+                const found = ordersLog.find((o) => o.orderId === orderId);
+                if (found) {
+                    renderLabel(found);
+                    document.getElementById("scan-payload-input").value = found.encodedPayload;
+                }
+            };
+
             loadAdminJsonIfAvailable();
+            loadShopItemsIfAvailable();
+            loadOrdersFromStorage();
+
+            // Secret passphrase persistence
+            const secretInput = document.getElementById("order-secret");
+            secretInput.value = localStorage.getItem(SECRET_STORAGE_KEY) || "";
+            secretInput.addEventListener("input", () => {
+                localStorage.setItem(SECRET_STORAGE_KEY, secretInput.value);
+            });
+
+            // Auto-fill order fields when selecting a shop.json item
+            document.getElementById("shop-item-select").addEventListener("change", (e) => {
+                const idx = Number(e.target.value);
+                if (Number.isInteger(idx) && shopItems[idx]) {
+                    const item = shopItems[idx];
+                    document.getElementById("order-item-name").value = item.name || "";
+                    document.getElementById("order-item-id").value = item.id || "";
+                    document.getElementById("order-table").value = item.table || "";
+                    document.getElementById("order-price").value = item.price || "";
+                }
+            });
+            
+            // Create order + generate barcode/QR
+document.getElementById("create-order-btn").addEventListener("click", () => {
+    const msg = document.getElementById("order-msg");
+    const itemName = document.getElementById("order-item-name").value.trim();
+    const itemId = document.getElementById("order-item-id").value.trim();
+    const channel = document.getElementById("order-channel").value;
+    const table = document.getElementById("order-table").value.trim();
+    const qty = Math.max(1, Number(document.getElementById("order-qty").value) || 1);
+    const price = document.getElementById("order-price").value.trim();
+    const notes = document.getElementById("order-private-notes").value.trim();
+    const secret = secretInput.value;
+
+    if (!itemName) {
+        msg.textContent = "Enter an item name first.";
+        return;
+    }
+
+    const nextSeq = (Number(localStorage.getItem("sugar_order_seq_v1")) || ordersLog.length) + 1;
+    localStorage.setItem("sugar_order_seq_v1", String(nextSeq));
+
+    const seqNum = String(nextSeq).padStart(4, "0");
+    const chCode = channel === "Ko-fi" ? "KF" : "IP";
+    const tblCode = (table || "NOTAB").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    const priceCode = (price || "0").toUpperCase().replace(/[^A-Z0-9.-]/g, "");
+
+    // Abbreviate itemId or itemName into initials (e.g. "sugar-button" -> "SB", "fizzarolli-poster-digital" -> "FPD")
+    const rawSource = itemId || itemName || "ITEM";
+    const parts = rawSource.toUpperCase().match(/[A-Z0-9]+/g) || ["ITM"];
+    const abbrCode = parts.length > 1
+        ? parts.map((p) => p[0]).join("")
+        : parts[0].slice(0, 4);
+
+    const orderId = `${chCode}-${tblCode}-${priceCode}-${abbrCode}-${seqNum}`;
+    const dateStr = formatShortDate();
+
+    const privateRecord = {
+        orderId,
+        date: dateStr,
+        channel,
+        itemId,
+        itemName,
+        table,
+        qty,
+        price,
+        notes
+    };
+
+    const encodedPayload = encryptPayload(JSON.stringify(privateRecord), secret);
+    const entry = { ...privateRecord, encodedPayload };
+
+    ordersLog.unshift(entry);
+    saveOrdersToStorage();
+    renderLabel(entry);
+    document.getElementById("scan-payload-input").value = encodedPayload;
+
+    msg.textContent = secret
+        ? `Saved ${orderId} with encrypted QR payload.`
+        : `Saved ${orderId} (tip: add a passphrase above to encrypt QR data).`;
+});
+
+            // Decode pasted payload or lookup by Order ID
+            document.getElementById("decode-order-btn").addEventListener("click", () => {
+                const rawInput = document.getElementById("scan-payload-input").value.trim();
+                const outEl = document.getElementById("decoded-result");
+                const secret = secretInput.value;
+
+                if (!rawInput) {
+                    outEl.innerHTML = `<div class="decrypted-box">Paste a scanned code or Order ID first.</div>`;
+                    return;
+                }
+
+                try {
+                    let jsonText = "";
+                    if (ordersLog.some((o) => o.orderId.toUpperCase() === rawInput.toUpperCase())) {
+                        const match = ordersLog.find((o) => o.orderId.toUpperCase() === rawInput.toUpperCase());
+                        jsonText = decryptPayload(match.encodedPayload, secret);
+                    } else {
+                        jsonText = decryptPayload(rawInput, secret);
+                    }
+                    const parsed = JSON.parse(jsonText);
+                    outEl.innerHTML = `<div class="decrypted-box">${JSON.stringify(parsed, null, 2)}</div>`;
+                } catch (err) {
+                    outEl.innerHTML = `<div class="decrypted-box">Could not decode: ${err.message}</div>`;
+                }
+            });
+
+            // Optional live camera scanner using html5-qrcode
+            document.getElementById("toggle-cam-btn").addEventListener("click", async () => {
+                const readerId = "qr-reader";
+                if (html5QrScanner) {
+                    await html5QrScanner.stop();
+                    await html5QrScanner.clear();
+                    html5QrScanner = null;
+                    return;
+                }
+                html5QrScanner = new Html5Qrcode(readerId);
+                await html5QrScanner.start(
+                    { facingMode: "environment" },
+                    { fps: 10, qrbox: { width: 200, height: 200 } },
+                    (decodedText) => {
+                        document.getElementById("scan-payload-input").value = decodedText;
+                        document.getElementById("decode-order-btn").click();
+                    },
+                    () => { }
+                );
+            });
 
             // Tabs
             const tabButtons = document.querySelectorAll(".tab-btn");
