@@ -4,10 +4,51 @@
 <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>SugarHyperdose ★ BIG TOP START</title>
+  <title>SugarHyperdose</title>
   <meta name="description" content="SugarHyperdose kidcore/clowncore circus arcade hub">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="stylesheet.css">
+  <style>
+    /* Layout helpers for the above/below Mario quote slots inside .center-ring-stage */
+    .ring-quote-slot {
+      margin: 0;
+      padding: 7px 12px;
+      border-radius: 14px;
+      border: 2px solid var(--white, #ffffff);
+      background: rgba(255, 255, 255, 0.78);
+      font-size: 12px;
+      line-height: 1.35;
+      color: var(--ink-plum, #4d1448);
+      max-width: 240px;
+      text-align: center;
+    }
+
+    .ring-quote-top {
+      border-left: 4px solid var(--red, #ff1f2d);
+    }
+
+    .ring-quote-bottom {
+      border-left: 4px solid var(--blue, #1877ff);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .ring-quote-cite {
+      display: block;
+      margin-top: 3px;
+      font-family: 'DS', sans-serif;
+      font-size: 10px;
+      color: var(--ink-berry, #7a1c5e);
+    }
+
+    .ring-quote-controls {
+      display: flex;
+      gap: 6px;
+      justify-content: center;
+    }
+  </style>
 </head>
 
 <body>
@@ -26,6 +67,22 @@
       <span class="brand-logo-text">★ SUGARHYPERDOSE ★</span>
     </div>
 
+  <!-- ==================== CENTER RING CAROUSEL BAR ==================== -->
+  <div class="carousel-dock">
+    <div class="carousel-shell">
+      <button type="button" id="carousel-prev" class="carousel-arrow" aria-label="Previous tab">◀</button>
+
+      <nav class="carousel-track" aria-label="Main arcade carousel">
+        <a href="#home" data-tab="home" class="active-tab">♥ HOME</a>
+        <a href="#shop" data-tab="shop">✦ SHOP</a>
+        <a href="#art" data-tab="art">★ ART</a>
+        <a href="#diary" data-tab="diary">✎ DIARY</a>
+      </nav>
+
+      <button type="button" id="carousel-next" class="carousel-arrow" aria-label="Next tab">▶</button>
+    </div>
+  </div>
+
     <div class="rhythm-meter-box" title="Rhythm & Sugar Combo Meter">
       <div class="rhythm-beats" id="rhythm-beats">
         <span class="beat-pip"></span>
@@ -36,22 +93,6 @@
     </div>
   </header>
 
-  <!-- ==================== CENTER RING CAROUSEL BAR ==================== -->
-  <div class="carousel-dock">
-    <div class="carousel-shell">
-      <button type="button" id="carousel-prev" class="carousel-arrow" aria-label="Previous tab">◀</button>
-
-      <nav class="carousel-track" aria-label="Main arcade carousel">
-        <a href="#home" data-tab="home" class="active-tab">♥ HOME</a>
-        <a href="#art" data-tab="art">★ ART</a>
-        <a href="#diary" data-tab="diary">✎ DIARY</a>
-        <a href="#shop" data-tab="shop">✦ SHOP</a>
-      </nav>
-
-      <button type="button" id="carousel-next" class="carousel-arrow" aria-label="Next tab">▶</button>
-    </div>
-  </div>
-
   <!-- ==================== MAIN 100VH PLAYGROUND + STREAM HUD ==================== -->
   <div class="playground-grid">
     <main id="scroll-area">
@@ -59,25 +100,28 @@
       <section id="home" class="page-section active">
         <div class="center-ring-stage">
           <div class="ring-mascot-column">
+            <!-- QUOTE FROM YOU ABOVE MARIO -->
+            <blockquote class="ring-quote-slot ring-quote-top" id="my-quote-box">
+              “Color is so important to me because at some point, I never thought I'd see it again.”
+              <cite class="ring-quote-cite">— SUGARHYPERDOSE</cite>
+            </blockquote>
+
             <img id="hero-sugar-img" class="hero-mascot" src="assets/images/art/2026-11-30_clown-mario.png" alt="Sugar" title="Poke Sugar for +1 Combo!">
+
+            <!-- SHOW / CLOWN QUOTE BELOW MARIO -->
+            <blockquote class="ring-quote-slot ring-quote-bottom" id="show-clown-quote-box">
+              <div>
+                <span id="show-clown-quote-text">“Welcome back, my meowing milkmaids!”</span>
+                <cite class="ring-quote-cite" id="show-clown-quote-cite">— Caine (TADC)</cite>
+              </div>
+              <div class="ring-quote-controls">
+                <button type="button" id="quote-prev" class="mini-arrow-btn" aria-label="Previous quote">◀</button>
+                <button type="button" id="quote-next" class="mini-arrow-btn" aria-label="Next quote">▶</button>
+              </div>
+            </blockquote>
           </div>
 
-          <div class="ring-controls-column">
             <img class="center-ring-jp-logo" src="assets/images/art/2026-11-23_sugarhyperdose.png" alt="SugarHyperdose Sweet Party JP Logo" style="max-width: 100%; display: block; margin: -30px auto; z-index: 5;">
-            <div class="tap-rhythm-strip">
-              <button type="button" class="tap-pad-btn btn-red" style="color:#fff" onclick="hitBeatPad(0)">BEAT 1</button>
-              <button type="button" class="tap-pad-btn btn-green" onclick="hitBeatPad(1)">BEAT 2</button>
-              <button type="button" class="tap-pad-btn btn-blue" style="color:#fff" onclick="hitBeatPad(2)">BEAT 3</button>
-              <button type="button" class="tap-pad-btn btn-yellow" onclick="hitBeatPad(3)">BEAT 4</button>
-            </div>
-
-            <div class="toy-buttons">
-              <button type="button" class="toy-btn btn-red" id="sugar-boost-btn">+SUGAR RUSH</button>
-              <button type="button" class="toy-btn btn-green" id="toggle-bg-btn">TOGGLE BG IMAGE</button>
-              <button type="button" class="toy-btn btn-blue" onclick="showSection('art')">GO TO ART →</button>
-              <button type="button" class="toy-btn btn-yellow" onclick="showSection('shop')">OPEN SHOP →</button>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -107,42 +151,29 @@
 
     <!-- RIGHT STREAM / DS WIDGET SIDEBAR -->
     <aside class="side-hud">
-      <div class="hud-widget">
-        <div class="hud-widget-title">
-          <span>♥ SUGAR METER</span>
-          <span id="sugar-pct">88%</span>
-        </div>
-        <div class="meter-track">
-          <div class="meter-fill" id="sugar-fill"></div>
-        </div>
-        <div style="font-size: 12px; color: var(--ink-berry);">MOOD: HYPER CLOWN ★</div>
-      </div>
 
       <!-- 3 RECENT/LATEST CARDS MOVED TO RIGHT SIDEBAR CAROUSEL -->
-      <div class="hud-widget recent-carousel-widget">
+      <div class="recent-carousel-widget">
         <div class="hud-widget-title">
-          <span>★ LATEST DROPS</span>
-          <div class="recent-carousel-nav">
-            <button type="button" id="recent-prev" class="mini-arrow-btn" aria-label="Previous latest item">◀</button>
-            <button type="button" id="recent-next" class="mini-arrow-btn" aria-label="Next latest item">▶</button>
+          <div class="recent-carousel-nav" style="display: flex; width: 100%;">
+            <button type="button" id="recent-prev" class="mini-arrow-btn" aria-label="Previous latest item" style="flex: 1;">◀</button>
+            <button type="button" id="recent-next" class="mini-arrow-btn" aria-label="Next latest item" style="flex: 1;">▶</button>
           </div>
         </div>
 
         <div class="newest-grid">
           <div class="newest-card box-pink recent-slide active" data-recent-slide="0">
             <span class="newest-label">★ NEWEST ART</span>
-            <img id="newest-art-img" src="assets/images/art/2026-11-08_sugar.png" alt="Newest art">
-            <div id="newest-art-title" class="card-title" style="font-size:12px;">sugar #1</div>
+            <img id="newest-art-img" src="" alt="Newest art">
           </div>
 
           <div class="newest-card box-blue recent-slide" data-recent-slide="1">
-            <span class="newest-label">✦ NEWEST SHOP</span>
-            <div class="card-title" style="font-size:12px;">loading shop...</div>
+            <span class="newest-label">✦ NEWEST SHOP ITEM</span>
           </div>
 
           <div class="newest-card box-yellow recent-slide" data-recent-slide="2">
             <span class="newest-label">✎ NEWEST DIARY</span>
-            <div id="newest-diary-title" class="card-title" style="font-size:12px;">loading entry...</div>
+            <div id="newest-diary-title" class="card-title" style="font-size:12px;">loading...</div>
             <p id="newest-diary-desc" style="margin: 0; font-size: 12px;"></p>
           </div>
         </div>
@@ -157,7 +188,6 @@
       <div class="hud-widget">
         <div class="hud-widget-title">
           <span>♪ JUKEBOX DECK</span>
-          <button type="button" id="mp-list-btn" class="reopen-start-btn">LIST</button>
         </div>
         <div id="mp-title">1. Attack of the Killer Queen</div>
         <div class="mp-controls">
@@ -170,10 +200,6 @@
         <audio id="mp-audio"></audio>
 
         <div id="mp-drawer">
-          <div style="display:flex; justify-content:space-between; align-items:center;">
-            <span style="font-family:'DS',sans-serif; font-size:11px;">PLAYLIST</span>
-            <button type="button" id="mp-close-list" class="reopen-start-btn">✕</button>
-          </div>
           <ul id="mp-tracklist"></ul>
         </div>
       </div>
@@ -191,8 +217,8 @@
       <a id="lb-kofi" href="https://ko-fi.com/sugarhyperdose" target="_blank" rel="noopener noreferrer" hidden class="shop-btn">SUPPORT ON KO-FI ♥</a>
       <div class="lb-controls">
         <button type="button" id="lb-prev" class="toy-btn btn-yellow">◀ PREV</button>
-        <button type="button" id="lb-next" class="toy-btn btn-green">NEXT ▶</button>
         <button type="button" id="lb-close" class="toy-btn btn-red">CLOSE ✕</button>
+        <button type="button" id="lb-next" class="toy-btn btn-green">NEXT ▶</button>
       </div>
     </div>
   </div>
@@ -216,21 +242,45 @@
     const sections = document.querySelectorAll('.page-section');
     const navLinks = document.querySelectorAll('nav a[data-tab]');
     const scrollArea = document.getElementById('scroll-area');
-    const tabOrder = ['home', 'art', 'diary', 'shop'];
+    const tabOrder = ['home', 'shop', 'art', 'diary'];
+
+    // ==================== ABOVE/BELOW MARIO SHOW & CLOWN QUOTES ====================
+    // Edit these anytime with your favorite lines from shows & clowns!
+    const showAndClownQuotes = [
+      { text: "“Here, have guns. I don't care anymore.”", cite: "— Caine (TADC)" },
+      { text: "“Kris Get The Banana.”", cite: "— Queen (DR)" },
+      { text: "“WHO KEEPS SPINNING THE WORLD AROUND?”", cite: "— Jevil (DR)" },
+      { text: "“Aw yeeeah! My dad's a CASTLE now!”", cite: "— Bowser Jr. (SMWonder)" }
+    ];
+
+    const quoteTextEl = document.getElementById('show-clown-quote-text');
+    const quoteCiteEl = document.getElementById('show-clown-quote-cite');
+    const quotePrevBtn = document.getElementById('quote-prev');
+    const quoteNextBtn = document.getElementById('quote-next');
+    let quoteIndex = 0;
+
+    function renderShowClownQuote(idx) {
+      if (!showAndClownQuotes.length) return;
+      quoteIndex = (idx + showAndClownQuotes.length) % showAndClownQuotes.length;
+      const q = showAndClownQuotes[quoteIndex];
+      if (quoteTextEl) quoteTextEl.textContent = q.text;
+      if (quoteCiteEl) quoteCiteEl.textContent = q.cite;
+    }
+
+    if (quotePrevBtn) quotePrevBtn.addEventListener('click', () => renderShowClownQuote(quoteIndex - 1));
+    if (quoteNextBtn) quoteNextBtn.addEventListener('click', () => renderShowClownQuote(quoteIndex + 1));
 
     // ==================== RHYTHM METER + COMBO ====================
     let combo = 1;
     let sugarLevel = 88;
     let beatStep = 0;
     const beatPips = document.querySelectorAll('#rhythm-beats .beat-pip');
-    const comboEl = document.getElementById('combo-readout');
     const sugarPctEl = document.getElementById('sugar-pct');
     const sugarFillEl = document.getElementById('sugar-fill');
 
     function bumpCombo(amount = 1, sugarDelta = 4) {
       combo += amount;
       sugarLevel = Math.min(100, Math.max(15, sugarLevel + sugarDelta));
-      if (comboEl) comboEl.textContent = `COMBO x${combo}`;
       if (sugarPctEl) sugarPctEl.textContent = `${sugarLevel}%`;
       if (sugarFillEl) sugarFillEl.style.width = `${sugarLevel}%`;
     }
@@ -270,10 +320,8 @@
     // ==================== START SCREEN + BG TOGGLE ====================
     const startScreen = document.getElementById('start-screen');
     const pressStartBtn = document.getElementById('press-start-btn');
-    const reopenStartBtn = document.getElementById('reopen-start-btn');
     const sugarBoostBtn = document.getElementById('sugar-boost-btn');
     const heroSugarImg = document.getElementById('hero-sugar-img');
-    const toggleBgBtn = document.getElementById('toggle-bg-btn');
 
     if (pressStartBtn && startScreen) {
       pressStartBtn.addEventListener('click', () => {
@@ -282,21 +330,8 @@
       });
     }
 
-    if (reopenStartBtn && startScreen) {
-      reopenStartBtn.addEventListener('click', () => {
-        startScreen.classList.remove('hidden-screen');
-      });
-    }
-
     if (sugarBoostBtn) sugarBoostBtn.addEventListener('click', () => bumpCombo(3, 10));
     if (heroSugarImg) heroSugarImg.addEventListener('click', () => bumpCombo(1, 5));
-
-    if (toggleBgBtn) {
-      toggleBgBtn.addEventListener('click', () => {
-        document.body.classList.toggle('use-custom-bg');
-        bumpCombo(1, 2);
-      });
-    }
 
     // ==================== CAROUSEL & SECTION SWITCHING ====================
     function showSection(id) {
@@ -460,16 +495,13 @@
       }
 
       imgEl.src = latest.img || '';
-      imgEl.alt = latest.name || 'Newest shop item';
 
       let titleEl = newestShopCard.querySelector('.card-title');
       if (!titleEl) {
         titleEl = document.createElement('div');
         titleEl.className = 'card-title';
-        titleEl.style.cssText = 'font-size: 12px; margin-top: 4px;';
-        newestShopCard.appendChild(titleEl);
+        titleEl.style.cssText = 'margin-top: 4px;';
       }
-      titleEl.textContent = latest.name || '';
     }
 
     // ==================== RAINBOW JUKEBOX PLAYER ====================
@@ -500,8 +532,6 @@
     const timeEl = document.getElementById('mp-time');
     const seekEl = document.getElementById('mp-seek');
     const drawerEl = document.getElementById('mp-drawer');
-    const listBtn = document.getElementById('mp-list-btn');
-    const closeListBtn = document.getElementById('mp-close-list');
     const tracklistEl = document.getElementById('mp-tracklist');
 
     let trackIndex = 0;
@@ -530,7 +560,6 @@
         li.addEventListener('click', () => {
           loadTrack(i, true);
           if (drawerEl) drawerEl.classList.remove('open');
-          if (listBtn) listBtn.classList.remove('active');
         });
         tracklistEl.appendChild(li);
       });
@@ -591,20 +620,6 @@
           audio.currentTime = (seekEl.value / 100) * audio.duration;
         }
         isSeeking = false;
-      });
-    }
-
-    if (listBtn && drawerEl) {
-      listBtn.addEventListener('click', () => {
-        drawerEl.classList.toggle('open');
-        listBtn.classList.toggle('active');
-      });
-    }
-
-    if (closeListBtn && drawerEl) {
-      closeListBtn.addEventListener('click', () => {
-        drawerEl.classList.remove('open');
-        if (listBtn) listBtn.classList.remove('active');
       });
     }
 
