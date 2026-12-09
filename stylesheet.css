@@ -229,43 +229,32 @@ button {
   color: var(--red);
 }
 
-.rhythm-meter-box {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  background: rgba(255, 255, 255, 0.94);
-  padding: 4px 12px;
-  border-radius: 999px;
-  border: 3px solid var(--white);
-  box-shadow: 0 3px 0 var(--blue);
-}
-
 .rhythm-beats {
   display: flex;
-  gap: 5px;
+  gap: 10px;
 }
 
 .beat-pip {
-  width: 13px;
-  height: 13px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
   border: 2px solid var(--white);
   transition: transform 0.12s ease, filter 0.12s ease;
 }
 
-.beat-pip:nth-child(1) {
+.beat-pip:nth-child(4n+1) {
   background: var(--red);
 }
 
-.beat-pip:nth-child(2) {
+.beat-pip:nth-child(4n+2) {
   background: var(--green);
 }
 
-.beat-pip:nth-child(3) {
+.beat-pip:nth-child(4n+3) {
   background: var(--blue);
 }
 
-.beat-pip:nth-child(4) {
+.beat-pip:nth-child(4n+4) { /* or :nth-child(4n) */
   background: var(--yellow);
 }
 
@@ -401,8 +390,7 @@ nav.carousel-track a.active-tab {
 
 #scroll-area {
   min-height: 0;
-  overflow-y: auto;
-  overflow-x: hidden;
+  overflow: hidden;
   padding: 10px;
   flex: 1;
 }
@@ -428,7 +416,8 @@ nav.carousel-track a.active-tab {
 }
 
 .page-section.active {
-  display: block;
+  display: flex;
+  max-height: 100%;
 }
 
 @keyframes popIn {
@@ -445,6 +434,7 @@ nav.carousel-track a.active-tab {
 
 /* ==================== NEW BOX FORMATION: CENTER RING STAGE ==================== */
 .center-ring-stage {
+  overflow: auto;
   display: grid;
   grid-template-columns: 210px minmax(0, 1fr);
   gap: 15px;
@@ -841,7 +831,8 @@ nav.carousel-track a.active-tab {
 
 .hud-widget {
   flex: 1;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
   background: rgba(255, 252, 255, 0.94);
   border: 4px solid var(--white);
   border-radius: 20px;
@@ -1038,3 +1029,4 @@ nav.carousel-track a.active-tab {
   background: var(--yellow);
   font-weight: bold;
 }
+
