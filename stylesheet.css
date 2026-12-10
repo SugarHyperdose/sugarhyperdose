@@ -257,7 +257,6 @@ button {
 .beat-pip:nth-child(4n+4) { /* or :nth-child(4n) */
   background: var(--yellow);
 }
-
 .beat-pip.lit {
   transform: scale(1.4);
   filter: brightness(1.25);
@@ -416,7 +415,7 @@ nav.carousel-track a.active-tab {
 }
 
 .page-section.active {
-  display: flex;
+  display: block;
   max-height: 100%;
 }
 

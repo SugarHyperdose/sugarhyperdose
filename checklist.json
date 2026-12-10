@@ -1,0 +1,15 @@
+{
+  "event": {
+    "title": "NEXT ARTIST ALLEY / CON",
+    "name": "TBA — Big Top Con",
+    "date": "2027",
+    "location": "Artist Alley",
+    "stub": "ADMIT ONE"
+  },
+  "items": [
+    { "text": "Finish table display boards & risers", "done": true },
+    { "text": "Pack prints, stickers & charms", "done": false },
+    { "text": "Thrift extra clowny table props", "done": false },
+    { "text": "Print price signs & QR / Ko-fi cards", "done": false }
+  ]
+}
