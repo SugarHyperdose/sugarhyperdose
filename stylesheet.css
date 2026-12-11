@@ -146,6 +146,7 @@ button {
 }
 
 @keyframes mascotBounce {
+
   0%,
   100% {
     transform: scale(1) rotate(-2deg);
@@ -172,6 +173,7 @@ button {
 }
 
 @keyframes pulseBtn {
+
   0%,
   100% {
     transform: scale(1);
@@ -335,7 +337,7 @@ nav.carousel-track a.active-tab {
 #scroll-area {
   min-height: 0;
   overflow: auto;
-  padding: 0 15px 6px;
+  padding: 0 15px 0 5px;
   flex: 1;
 }
 
@@ -434,6 +436,7 @@ nav.carousel-track a.active-tab {
 }
 
 @media (max-width: 720px) {
+
   .tap-rhythm-strip,
   .toy-buttons {
     justify-content: center;
@@ -735,6 +738,7 @@ nav.carousel-track a.active-tab {
 }
 
 .shop-title {
+  text-align: center;
   font-family: 'DS', sans-serif;
 }
 
@@ -929,4 +933,285 @@ nav.carousel-track a.active-tab {
 #mp-tracklist li.playing {
   background: var(--yellow);
   font-weight: bold;
+}
+
+.ring-quote-slot {
+  margin: 0;
+  padding: 7px 12px;
+  border-radius: 14px;
+  border: 2px solid var(--white, #ffffff);
+  background: var(--white, #ffffff);
+  line-height: 1.35;
+  color: var(--ink-plum, #5200e3);
+  max-width: 200px;
+  width: 100%;
+  text-align: center;
+}
+
+.ring-quote-top {
+  box-shadow: 0 4px 0 var(--red, #ff1f2d);
+}
+
+.ring-quote-bottom {
+  box-shadow: 0 4px 0 var(--blue, #1877ff);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+
+.ring-quote-cite {
+  display: block;
+  margin-top: 3px;
+  font-family: 'DS', sans-serif;
+  color: var(--ink-berry, #540081);
+}
+
+.ring-quote-controls {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+/* Full-width toy-block content inside .ring-controls-column */
+.ring-content-flow {
+  width: 100%;
+  color: var(--ink-plum, #5200e3);
+}
+
+.ring-content-flow p {
+  margin: 0 0 10px;
+  line-height: 1.45;
+}
+
+.ring-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: center;
+  margin: 12px 0 0;
+}
+
+.ring-booth-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  display: block;
+  border: 3px solid var(--white, #ffffff);
+  border-radius: 14px;
+  box-shadow: 0 4px 0 var(--yellow, #ffe600);
+}
+
+.ring-meters-block {
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--cream, #fff7fc);
+  box-shadow: 0 4px 0 var(--green, #19e64b);
+}
+
+.ring-progress-row {
+  margin-bottom: 10px;
+}
+
+.ring-progress-row:last-child {
+  margin-bottom: 0;
+}
+
+.ring-progress-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.ring-progress-bar {
+  width: 100%;
+  height: 12px;
+  background: var(--white, #ffffff);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.ring-progress-fill {
+  height: 100%;
+}
+
+/* ==================== RGBY TOY-BLOCK EVENT TICKET ABOVE RING ==================== */
+.event-ticket-stage {
+  margin: 0 0 16px;
+  position: relative;
+  z-index: 6;
+}
+
+.rgby-ticket {
+  min-height: 250px;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 216px;
+  border: 3px solid var(--white, #ffffff);
+  border-radius: 18px;
+  background: var(--white, #ffffff);
+  box-shadow: 0 6px 0 var(--blue, #1877ff);
+  overflow: hidden;
+}
+
+.rgby-ticket-topstrip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 12px;
+  background: linear-gradient(90deg,
+      var(--red, #ff1f2d) 0% 25%,
+      var(--green, #19e64b) 25% 50%,
+      var(--blue, #1877ff) 50% 75%,
+      var(--yellow, #ffe600) 75% 100%);
+  font-family: 'DS', sans-serif;
+  color: var(--ink-plum, #5200e3);
+}
+
+.rgby-ticket-main {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.rgby-ticket-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--cream, #fff7fc);
+}
+
+.rgby-ticket-thumb {
+  width: 125px;
+  height: 185px;
+  max-height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 2px solid var(--white, #ffffff);
+  border-radius: 12px;
+  background: var(--yellow, #ffe600);
+  box-shadow: 0 4px 0 var(--red, #ff1f2d);
+}
+
+.rgby-ticket-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--ink-plum, #5200e3);
+  overflow-y: auto;
+}
+
+.rgby-ticket-title {
+  margin: 0;
+  font-family: 'DS', sans-serif;
+  color: var(--ink-plum, #5200e3);
+}
+
+.rgby-status-pill {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 2px solid var(--white, #ffffff);
+  font-family: 'DS', sans-serif;
+  background: var(--green, #19e64b);
+  color: var(--ink-plum, #5200e3);
+}
+
+.rgby-status-pill.is-pending {
+  background: var(--yellow, #ffe600);
+  color: var(--ink-plum, #5200e3);
+}
+
+.rgby-ticket-details {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: var(--ink-berry, #540081);
+}
+
+.rgby-ticket-desc {
+  margin: 2px 0 0;
+  line-height: 1.35;
+}
+
+.rgby-ticket-stub {
+  border-left: 3px dashed var(--blue, #1877ff);
+  padding: 10px;
+  background: var(--yellow, #ffe600);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--ink-plum, #5200e3);
+}
+
+.rgby-coupon-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+  border: 2px solid var(--white, #ffffff);
+  border-radius: 12px;
+  padding: 6px 8px;
+  background: var(--white, #ffffff);
+  box-shadow: 0 3px 0 var(--red, #ff1f2d);
+  text-align: center;
+}
+
+.rgby-coupon-tag {
+  display: block;
+  font-family: 'DS', sans-serif;
+  color: var(--red, #ff1f2d);
+  margin-bottom: 2px;
+}
+
+.rgby-coupon-code {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 7px;
+  border-radius: 8px;
+  background: var(--green, #19e64b);
+  color: var(--ink-plum, #5200e3);
+  font-family: 'DS', sans-serif;
+}
+
+.rgby-ticket-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+@media (max-width: 780px) {
+  .rgby-ticket {
+    max-height: none;
+    grid-template-columns: 1fr;
+  }
+
+  .rgby-ticket-stub {
+    border-left: 0;
+    border-top: 3px dashed var(--blue, #1877ff);
+  }
+
+  .rgby-ticket-body {
+    grid-template-columns: 84px minmax(0, 1fr);
+  }
+
+  .rgby-ticket-thumb {
+    width: 84px;
+    height: 84px;
+  }
+
+  .ring-two-col {
+    grid-template-columns: 1fr;
+  }
 }
