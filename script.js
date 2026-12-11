@@ -55,7 +55,6 @@ if (beatPips.length) {
 
 // ==================== RIGHT SIDEBAR LATEST CAROUSEL ====================
 const recentSlides = document.querySelectorAll('[data-recent-slide]');
-const recentDots = document.querySelectorAll('[data-recent-dot]');
 const recentPrevBtn = document.getElementById('recent-prev');
 const recentNextBtn = document.getElementById('recent-next');
 let recentIndex = 0;
@@ -64,14 +63,10 @@ function showRecentSlide(idx) {
     if (!recentSlides.length) return;
     recentIndex = (idx + recentSlides.length) % recentSlides.length;
     recentSlides.forEach((slide, i) => slide.classList.toggle('active', i === recentIndex));
-    recentDots.forEach((dot, i) => dot.classList.toggle('active', i === recentIndex));
 }
 
 if (recentPrevBtn) recentPrevBtn.addEventListener('click', () => showRecentSlide(recentIndex - 1));
 if (recentNextBtn) recentNextBtn.addEventListener('click', () => showRecentSlide(recentIndex + 1));
-recentDots.forEach(dot => {
-    dot.addEventListener('click', () => showRecentSlide(Number(dot.dataset.recentDot)));
-});
 
 // ==================== START SCREEN + BG TOGGLE ====================
 const startScreen = document.getElementById('start-screen');

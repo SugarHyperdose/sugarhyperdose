@@ -9,25 +9,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="stylesheet.css">
   <style>
-    /* Layout helpers for the above/below Mario quote slots inside .center-ring-stage */
+    /* Layout helpers for the above/below Mario quote slots inside .ring-mascot-column */
     .ring-quote-slot {
       margin: 0;
       padding: 7px 12px;
       border-radius: 14px;
       border: 2px solid var(--white, #ffffff);
-      background: rgba(255, 255, 255, 0.78);
+      background: var(--white, #ffffff);
       line-height: 1.35;
-      color: var(--ink-plum, #4d1448);
-      max-width: 240px;
+      color: var(--ink-plum, #5200e3);
+      max-width: 200px;
+      width: 100%;
       text-align: center;
     }
 
     .ring-quote-top {
-      border-left: 4px solid var(--red, #ff1f2d);
+      box-shadow: 0 4px 0 var(--red, #ff1f2d);
     }
 
     .ring-quote-bottom {
-      border-left: 4px solid var(--blue, #1877ff);
+      box-shadow: 0 4px 0 var(--blue, #1877ff);
       display: flex;
       flex-direction: column;
       gap: 6px;
@@ -38,7 +39,7 @@
       display: block;
       margin-top: 3px;
       font-family: 'DS', sans-serif;
-      color: var(--ink-berry, #7a1c5e);
+      color: var(--ink-berry, #540081);
     }
 
     .ring-quote-controls {
@@ -47,11 +48,10 @@
       justify-content: center;
     }
 
-    /* Full-width content under logo inside .center-ring-stage (keeps inherited font sizes intact) */
+    /* Full-width toy-block content inside .ring-controls-column */
     .ring-content-flow {
       width: 100%;
-      margin-top: 18px;
-      color: var(--ink-plum, #4d1448);
+      color: var(--ink-plum, #5200e3);
     }
 
     .ring-content-flow p {
@@ -63,8 +63,8 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
-      align-items: start;
-      margin: 12px 0;
+      align-items: center;
+      margin: 12px 0 0;
     }
 
     .ring-booth-img {
@@ -72,40 +72,38 @@
       max-height: 220px;
       object-fit: cover;
       display: block;
-      border: 2px solid var(--white, #ffffff);
+      border: 3px solid var(--white, #ffffff);
+      border-radius: 14px;
+      box-shadow: 0 4px 0 var(--yellow, #ffe600);
     }
 
-    .ring-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 12px 0;
-      background: rgba(255, 255, 255, 0.72);
-    }
-
-    .ring-table th,
-    .ring-table td {
-      border: 1px solid var(--ink-berry, #7a1c5e);
-      padding: 6px 8px;
-      text-align: left;
-      vertical-align: top;
+    .ring-meters-block {
+      padding: 12px;
+      border-radius: 14px;
+      background: var(--cream, #fff7fc);
+      box-shadow: 0 4px 0 var(--green, #19e64b);
     }
 
     .ring-progress-row {
       margin-bottom: 10px;
     }
 
+    .ring-progress-row:last-child {
+      margin-bottom: 0;
+    }
+
     .ring-progress-head {
       display: flex;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
 
     .ring-progress-bar {
       width: 100%;
-      height: 10px;
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid var(--ink-berry, #7a1c5e);
+      height: 12px;
+      background: var(--white, #ffffff);
+      border-radius: 999px;
       overflow: hidden;
     }
 
@@ -113,16 +111,178 @@
       height: 100%;
     }
 
-    .ring-changelog {
-      margin: 6px 0 0;
-      padding-left: 18px;
+    /* ==================== RGBY TOY-BLOCK EVENT TICKET ABOVE RING ==================== */
+    .event-ticket-stage {
+      margin: 0 0 16px;
+      position: relative;
+      z-index: 6;
     }
 
-    .ring-changelog li {
-      margin-bottom: 4px;
+    .rgby-ticket {
+      height: 222px;
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 216px;
+      border: 3px solid var(--white, #ffffff);
+      border-radius: 18px;
+      background: var(--white, #ffffff);
+      box-shadow: 0 6px 0 var(--blue, #1877ff);
+      overflow: hidden;
     }
 
-    @media (max-width: 720px) {
+    .rgby-ticket-main {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .rgby-ticket-topstrip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 12px;
+      background: linear-gradient(
+        90deg,
+        var(--red, #ff1f2d) 0% 25%,
+        var(--green, #19e64b) 25% 50%,
+        var(--blue, #1877ff) 50% 75%,
+        var(--yellow, #ffe600) 75% 100%
+      );
+      font-family: 'DS', sans-serif;
+      color: var(--ink-plum, #5200e3);
+    }
+
+    .rgby-ticket-body {
+      height: 100%;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 12px;
+      padding: 10px 12px;
+      align-items: stretch;
+      background: var(--cream, #fff7fc);
+    }
+
+    .rgby-ticket-thumb {
+      width: 112px;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border: 2px solid var(--white, #ffffff);
+      border-radius: 12px;
+      background: var(--yellow, #ffe600);
+      box-shadow: 0 4px 0 var(--red, #ff1f2d);
+    }
+
+    .rgby-ticket-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      color: var(--ink-plum, #5200e3);
+      overflow-y: auto;
+    }
+
+    .rgby-ticket-title {
+      margin: 0;
+      font-family: 'DS', sans-serif;
+      color: var(--ink-plum, #5200e3);
+    }
+
+    .rgby-status-pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 2px solid var(--white, #ffffff);
+      font-family: 'DS', sans-serif;
+      background: var(--green, #19e64b);
+      color: var(--ink-plum, #5200e3);
+    }
+
+    .rgby-status-pill.is-pending {
+      background: var(--yellow, #ffe600);
+      color: var(--ink-plum, #5200e3);
+    }
+
+    .rgby-ticket-details {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      color: var(--ink-berry, #540081);
+    }
+
+    .rgby-ticket-desc {
+      margin: 2px 0 0;
+      line-height: 1.35;
+    }
+
+    .rgby-ticket-stub {
+      border-left: 3px dashed var(--blue, #1877ff);
+      padding: 10px;
+      background: var(--yellow, #ffe600);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--ink-plum, #5200e3);
+    }
+
+    .rgby-coupon-box {
+      border: 2px solid var(--white, #ffffff);
+      border-radius: 12px;
+      padding: 6px 8px;
+      background: var(--white, #ffffff);
+      box-shadow: 0 3px 0 var(--red, #ff1f2d);
+      text-align: center;
+    }
+
+    .rgby-coupon-tag {
+      display: block;
+      font-family: 'DS', sans-serif;
+      color: var(--red, #ff1f2d);
+      margin-bottom: 2px;
+    }
+
+    .rgby-coupon-code {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 2px 7px;
+      border-radius: 8px;
+      background: var(--green, #19e64b);
+      color: var(--ink-plum, #5200e3);
+      font-family: 'DS', sans-serif;
+    }
+
+    .rgby-ticket-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    @media (max-width: 780px) {
+      .rgby-ticket {
+        max-height: none;
+        grid-template-columns: 1fr;
+      }
+
+      .rgby-ticket-stub {
+        border-left: 0;
+        border-top: 3px dashed var(--blue, #1877ff);
+      }
+
+      .rgby-ticket-body {
+        grid-template-columns: 84px minmax(0, 1fr);
+      }
+
+      .rgby-ticket-thumb {
+        width: 84px;
+        height: 84px;
+      }
+
       .ring-two-col {
         grid-template-columns: 1fr;
       }
@@ -142,7 +302,8 @@
 
   <!-- ==================== TOP ARCADE HUD ==================== -->
   <header class="game-hud">
-      <div class="rhythm-beats" id="rhythm-beats">
+    <div class="rhythm-meter-box">
+      <div class="rhythm-beats" id="rhythm-beats-left">
         <span class="beat-pip"></span>
         <span class="beat-pip"></span>
         <span class="beat-pip"></span>
@@ -152,6 +313,7 @@
         <span class="beat-pip"></span>
         <span class="beat-pip"></span>
       </div>
+    </div>
 
   <!-- ==================== CENTER RING CAROUSEL BAR ==================== -->
   <div class="carousel-dock">
@@ -169,7 +331,8 @@
     </div>
   </div>
 
-      <div class="rhythm-beats" id="rhythm-beats">
+    <div class="rhythm-meter-box">
+      <div class="rhythm-beats" id="rhythm-beats-right">
         <span class="beat-pip"></span>
         <span class="beat-pip"></span>
         <span class="beat-pip"></span>
@@ -179,6 +342,7 @@
         <span class="beat-pip"></span>
         <span class="beat-pip"></span>
       </div>
+    </div>
   </header>
 
   <!-- ==================== MAIN 100VH PLAYGROUND + STREAM HUD ==================== -->
@@ -186,6 +350,47 @@
     <main id="scroll-area">
       <!-- HOME SECTION -->
       <section id="home" class="page-section active">
+        <!-- ==================== RGBY EVENT TICKET ABOVE CENTER RING ==================== -->
+        <div class="event-ticket-stage" aria-label="Upcoming Events Ticket">
+          <div class="rgby-ticket">
+            <div class="rgby-ticket-main">
+              <div class="rgby-ticket-topstrip">
+                <span>★ ADMIT ONE</span>
+                <span id="ticket-status-badge" class="rgby-status-pill">ATTENDING</span>
+              </div>
+
+              <div class="rgby-ticket-body">
+                <img id="ticket-img" class="rgby-ticket-thumb" src="assets/images/camera/Snapchat-1189827729.jpg" alt="Event preview">
+
+                <div class="rgby-ticket-meta">
+                  <h2 id="ticket-name" class="rgby-ticket-title">Santa Ana Night Market</h2>
+                  <ul class="rgby-ticket-details">
+                    <li><strong>DATE:</strong> <span id="ticket-date">Dec 19, 2026</span></li>
+                    <li><strong>LOC:</strong> <span id="ticket-location">Santa Ana, CA</span></li>
+                    <li><strong>TIME:</strong> <span id="ticket-time">Evening / Night Market</span></li>
+                  </ul>
+                  <p id="ticket-desc" class="rgby-ticket-desc">Next up! Hunting thrifted props, testing table vibes, and soaking in the night market energy.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Perforated Coupon / Carousel Stub -->
+            <div class="rgby-ticket-stub">
+              <div class="rgby-coupon-box">
+                <span class="rgby-coupon-tag">✦ SITE VISITOR COUPON</span>
+                <span id="ticket-coupon-text">Mention SUGARHYPERDOSE / show this ticket for a site-visitor discount!</span>
+                <span id="ticket-coupon-code" class="rgby-coupon-code">CODE: BIGTOP10</span>
+              </div>
+
+              <div class="rgby-ticket-nav">
+                <button type="button" id="ticket-prev" class="mini-arrow-btn" aria-label="Previous event ticket">◀</button>
+                <span id="ticket-counter">1 / 3</span>
+                <button type="button" id="ticket-next" class="mini-arrow-btn" aria-label="Next event ticket">▶</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div class="center-ring-stage">
           <div class="ring-mascot-column">
             <!-- QUOTE FROM YOU ABOVE MARIO -->
@@ -210,8 +415,6 @@
           </div>
 
           <div class="ring-controls-column">
-            <img class="center-ring-jp-logo" src="assets/images/art/2026-11-23_sugarhyperdose.png" alt="SugarHyperdose Sweet Party JP Logo" style="max-width: 100%; display: block; margin: -30px auto; z-index: 5;">
-
             <div class="ring-content-flow">
               <p>Welcome to the ring! Right now I am deep in TADC brainrot, The Freak Circus, and Your Boyfriend games while digging through thrift racks and putting together my artist alley table boards. Everything on this page is a work in progress :)</p>
 
@@ -223,7 +426,7 @@
                   <img class="ring-booth-img" src="assets/images/camera/Snapchat-1189827729.jpg" alt="Artist alley booth and thrift table progress">
                 </div>
 
-                <div>
+                <div class="ring-meters-block">
                   <div class="ring-progress-row">
                     <div class="ring-progress-head">
                       <span>Artist Alley Table Boards</span>
@@ -245,8 +448,6 @@
                   </div>
                 </div>
               </div>
-
-              
             </div>
           </div>
         </div>
@@ -278,16 +479,7 @@
 
     <!-- RIGHT STREAM / DS WIDGET SIDEBAR -->
     <aside class="side-hud">
-
       <!-- 3 RECENT/LATEST CARDS MOVED TO RIGHT SIDEBAR CAROUSEL -->
-      <div class="recent-carousel-widget">
-        <div class="hud-widget-title">
-          <div class="recent-carousel-nav" style="display: flex; width: 100%;">
-            <button type="button" id="recent-prev" class="mini-arrow-btn" aria-label="Previous latest item" style="flex: 1;">◀</button>
-            <button type="button" id="recent-next" class="mini-arrow-btn" aria-label="Next latest item" style="flex: 1;">▶</button>
-          </div>
-        </div>
-
         <div class="newest-grid">
           <div class="newest-card box-pink recent-slide active" data-recent-slide="0">
             <span class="newest-label">★ NEWEST ART</span>
@@ -305,12 +497,10 @@
           </div>
         </div>
 
-        <div class="recent-dots" aria-label="Latest drops carousel indicators">
-          <button type="button" class="recent-dot-btn active" data-recent-dot="0" aria-label="Newest art"></button>
-          <button type="button" class="recent-dot-btn" data-recent-dot="1" aria-label="Newest shop item"></button>
-          <button type="button" class="recent-dot-btn" data-recent-dot="2" aria-label="Newest diary entry"></button>
+        <div class="recent-carousel-nav" style="display: flex; width: 100%;">
+          <button type="button" id="recent-prev" class="mini-arrow-btn" aria-label="Previous latest item" style="flex: 1;">◀</button>
+          <button type="button" id="recent-next" class="mini-arrow-btn" aria-label="Next latest item" style="flex: 1;">▶</button>
         </div>
-      </div>
 
       <div class="hud-widget">
         <div class="hud-widget-title">
@@ -391,6 +581,105 @@
 
       if (prevBtn) prevBtn.addEventListener('click', () => renderQuote(quoteIndex - 1));
       if (nextBtn) nextBtn.addEventListener('click', () => renderQuote(quoteIndex + 1));
+    })();
+  </script>
+  <script>
+    (() => {
+      const fallbackEvents = [
+        {
+          id: "santa-ana-night-market",
+          status: "ATTENDING",
+          name: "Santa Ana Night Market",
+          date: "Dec 19, 2026",
+          location: "Santa Ana, CA",
+          time: "Evening / Night Market",
+          desc: "Next up! Hunting thrifted props, testing table vibes, and soaking in the night market energy.",
+          img: "assets/images/camera/Snapchat-1189827729.jpg",
+          couponCode: "BIGTOP10",
+          couponText: "Mention SUGARHYPERDOSE / show this ticket for a site-visitor discount!"
+        },
+        {
+          id: "pasadena-comic-con-2027",
+          status: "PENDING",
+          name: "Pasadena Comic Convention and Toy Show",
+          date: "Jan 24, 2027",
+          location: "Pasadena Convention Center, Pasadena, CA",
+          time: "Doors 9:00 AM / GA 10:00 AM – 5:00 PM",
+          desc: "Pending table/con plans—getting display boards and prints dialed in first.",
+          img: "assets/images/art/2026-11-08_sugar.png",
+          couponCode: "BIGTOP10",
+          couponText: "Site-visitor discount if I make it to the floor—ask at the table!"
+        },
+        {
+          id: "pogo-tour-la-2027",
+          status: "ATTENDING",
+          name: "Pokémon GO Tour: Alola – Los Angeles",
+          date: "Feb 19–21, 2027",
+          location: "Rose Bowl Stadium & Brookside Golf Course, Los Angeles, CA",
+          time: "9:00 AM – 5:00 PM PST",
+          desc: "Alola tour weekend! Grinding shinies, trading, and bringing extra clown/kidcore charm energy.",
+          img: "assets/images/art/2026-11-30_clown-mario.png",
+          couponCode: "BIGTOP10",
+          couponText: "Spot me out & about with this ticket for a site-visitor treat/discount!"
+        }
+      ];
+
+      let eventsList = fallbackEvents.slice();
+      let ticketIdx = 0;
+
+      const statusBadge = document.getElementById('ticket-status-badge');
+      const imgEl = document.getElementById('ticket-img');
+      const nameEl = document.getElementById('ticket-name');
+      const dateEl = document.getElementById('ticket-date');
+      const locEl = document.getElementById('ticket-location');
+      const timeEl = document.getElementById('ticket-time');
+      const descEl = document.getElementById('ticket-desc');
+      const couponTextEl = document.getElementById('ticket-coupon-text');
+      const couponCodeEl = document.getElementById('ticket-coupon-code');
+      const counterEl = document.getElementById('ticket-counter');
+      const prevBtn = document.getElementById('ticket-prev');
+      const nextBtn = document.getElementById('ticket-next');
+
+      function renderTicket(idx) {
+        if (!eventsList.length) return;
+        ticketIdx = (idx + eventsList.length) % eventsList.length;
+        const ev = eventsList[ticketIdx];
+
+        const status = String(ev.status || 'ATTENDING').toUpperCase();
+        if (statusBadge) {
+          statusBadge.textContent = status;
+          statusBadge.classList.toggle('is-pending', status.includes('PEND'));
+        }
+        if (imgEl && ev.img) {
+          imgEl.src = ev.img;
+          imgEl.alt = `${ev.name || 'Event'} preview`;
+        }
+        if (nameEl) nameEl.textContent = ev.name || '';
+        if (dateEl) dateEl.textContent = ev.date || '';
+        if (locEl) locEl.textContent = ev.location || '';
+        if (timeEl) timeEl.textContent = ev.time || '';
+        if (descEl) descEl.textContent = ev.desc || '';
+        if (couponTextEl) couponTextEl.textContent = ev.couponText || 'Show this ticket for a site-visitor discount!';
+        if (couponCodeEl) couponCodeEl.textContent = `CODE: ${ev.couponCode || 'BIGTOP10'}`;
+        if (counterEl) counterEl.textContent = `${ticketIdx + 1} / ${eventsList.length}`;
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', () => renderTicket(ticketIdx - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => renderTicket(ticketIdx + 1));
+
+      renderTicket(0);
+
+      fetch(`events.json?t=${Date.now()}`)
+        .then(res => (res.ok ? res.json() : null))
+        .then(data => {
+          if (Array.isArray(data) && data.length) {
+            eventsList = data;
+            renderTicket(0);
+          }
+        })
+        .catch(() => {
+          // Keep fallbackEvents if events.json is not present yet
+        });
     })();
   </script>
   <script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js'></script>

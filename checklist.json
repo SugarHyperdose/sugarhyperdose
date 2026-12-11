@@ -1,15 +1,97 @@
-{
-  "event": {
-    "title": "NEXT ARTIST ALLEY / CON",
-    "name": "TBA — Big Top Con",
-    "date": "2027",
-    "location": "Artist Alley",
-    "stub": "ADMIT ONE"
+[
+  {
+    "id": "santa-ana-night-market-dec-19",
+    "status": "ATTENDING",
+    "name": "Santa Ana Night Market",
+    "date": "Dec 19, 2026",
+    "location": "Santa Ana, CA",
+    "time": "Evening / Night Market Hours",
+    "desc": "Tabling with prints, stickers, charms, and thrift/clown trinkets—come say hi!",
+    "img": "assets/images/camera/Snapchat-1189827729.jpg",
+    "coupon": {
+      "badge": "SITE VISITOR COUPON",
+      "offer": "15% OFF OR FREE STICKER",
+      "code": "HONK15",
+      "note": "Mention SugarHyperdose / show this ticket at my table!"
+    },
+    "microDropdowns": [
+      {
+        "summary": "Table & Display Micro-Notes",
+        "items": [
+          "Pack RGBY risers and backup tape",
+          "Double-check price tags on prints & charms"
+        ]
+      },
+      {
+        "summary": "Thrift / Prop & Vibe Prep",
+        "items": [
+          "Bring small mirror & extra tote bags",
+          "Charge portable battery & phone"
+        ]
+      }
+    ],
+    "checklist": [
+      { "label": "Finalize table board layout", "done": true },
+      { "label": "Print price tent cards + HONK15 sign", "done": false },
+      { "label": "Pack cash box, change & square/tap reader", "done": false }
+    ]
   },
-  "items": [
-    { "text": "Finish table display boards & risers", "done": true },
-    { "text": "Pack prints, stickers & charms", "done": false },
-    { "text": "Thrift extra clowny table props", "done": false },
-    { "text": "Print price signs & QR / Ko-fi cards", "done": false }
-  ]
-}
+  {
+    "id": "pokemon-go-tour-la",
+    "status": "ATTENDING",
+    "name": "Pokémon GO Tour: Los Angeles",
+    "date": "TBA / Upcoming",
+    "location": "Los Angeles, CA",
+    "time": "Event Hours",
+    "desc": "Catching mons, trading, and soaking in the event chaos.",
+    "img": "assets/images/art/2026-11-30_clown-mario.png",
+    "coupon": {
+      "badge": "TRAINER / SITE PERK",
+      "offer": "FREE MINI FREEBIE WITH ANY PURCHASE",
+      "code": "GOHONK",
+      "note": "Show your browser tab on this site at the table!"
+    },
+    "microDropdowns": [
+      {
+        "summary": "GO Tour Bag Check",
+        "items": [
+          "High-capacity power bank + cables",
+          "Water bottle, sunscreen & comfy shoes"
+        ]
+      }
+    ],
+    "checklist": [
+      { "label": "Clear storage & tag trade shinies", "done": false },
+      { "label": "Prep sticker sheet batch for trades/fans", "done": false }
+    ]
+  },
+  {
+    "id": "pasadena-comic-con",
+    "status": "PENDING",
+    "name": "Pasadena Comic-Con",
+    "date": "Pending Confirmation",
+    "location": "Pasadena, CA",
+    "time": "Convention Hours",
+    "desc": "Awaiting table/vendor confirmation—fingers crossed for big top chaos!",
+    "img": "assets/images/art/2026-11-19_sugarhyperdose-sweet-party.png",
+    "coupon": {
+      "badge": "PENDING EVENT VOUCHER",
+      "offer": "$2 OFF PRINTS IF CONFIRMED",
+      "code": "PASADENA2",
+      "note": "Active once Pasadena Comic-Con status flips to ATTENDING."
+    },
+    "microDropdowns": [
+      {
+        "summary": "Pending App Checklist",
+        "items": [
+          "Keep print stock list updated",
+          "Draft backup banner dimensions"
+        ]
+      }
+    ],
+    "checklist": [
+      { "label": "Check acceptance email & table assignment", "done": false },
+      { "label": "Plan con-exclusive charm/print ideas", "done": false }
+    ]
+  }
+]
