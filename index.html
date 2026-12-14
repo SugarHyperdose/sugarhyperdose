@@ -46,9 +46,46 @@
       </section>
 
       <section id="art" class="page-section">
-        <h2>Art</h2>
-        <p>Drawings, booth board ideas, and random sketches go here.</p>
-      </section>
+  <div class="shelf-stage" id="shelf-stage">
+    <img class="shelf-bg" src="/assets/images/art/art-shelf.png" alt="Art shelf with sketchbooks">
+
+    <button type="button" class="shelf-book" data-book="red" aria-label="Open red book">
+      <img src="/assets/images/art/red-book.png" alt="">
+    </button>
+
+    <button type="button" class="shelf-book" data-book="cyan" aria-label="Open cyan book">
+      <img src="/assets/images/art/blue-book.png" alt="">
+    </button>
+  </div>
+
+  <div class="book-viewer" id="book-viewer" hidden>
+  <div class="book-viewer-header">
+    <div class="book-title-group">
+    </div>
+    <button type="button" id="book-viewer-close">put back</button>
+  </div>
+
+  <div class="journal-spread" id="journal-spread">
+    <div class="journal-art-pane">
+      <img id="journal-art-img" src="" alt="">
+    </div>
+    <div class="journal-text-pane">
+      <div class="journal-page-num" id="journal-page-num"></div>
+      <div class="journal-entry-date" id="journal-entry-date"></div>
+      <h3 class="journal-entry-title" id="journal-entry-title"></h3>
+      <p class="journal-entry-desc" id="journal-entry-desc"></p>
+      <div class="journal-entry-music" id="journal-entry-music"></div>
+      <div class="journal-entry-kofi" id="journal-entry-kofi"></div>
+    </div>
+  </div>
+
+  <div class="journal-nav">
+    <button type="button" id="journal-prev" aria-label="Previous page">← prev</button>
+    <span id="journal-counter">1 / 1</span>
+    <button type="button" id="journal-next" aria-label="Next page">next →</button>
+  </div>
+</div>
+</section>
 
       <section id="diary" class="page-section">
         <h2>Journal</h2>
@@ -64,6 +101,7 @@
 
   <div class="room-stage">
     <img id="room-bg" class="room-bg" src="/assets/images/art/bg.png" alt="Sugar's room">
+    <img class="room-logo" src="/assets/images/art/2026-11-23_sugarhyperdose.png" alt="SugarHyperdose">
     <img id="sugar-day-anim" class="sugar-anim" src="/assets/images/art/sugar-busy.gif"
       alt="Sugar working at the computer">
     <img id="sugar-noticed-anim" class="sugar-noticed" src="/assets/images/art/sugar-notice.gif"

@@ -3,84 +3,11 @@ const navLinks = document.querySelectorAll('nav a[data-tab]');
 const scrollArea = document.getElementById('scroll-area');
 const tabOrder = ['home', 'shop', 'art', 'diary'];
 
-const showAndClownQuotes = [
-    { text: "“Here, have guns. I don't care anymore.”", cite: "— Caine (TADC)" },
-    { text: "“Kris Get The Banana.”", cite: "— Queen (DR)" },
-    { text: "“WHO KEEPS SPINNING THE WORLD AROUND?”", cite: "— Jevil (DR)" },
-    { text: "“Aw yeeeah! My dad's a CASTLE now!”", cite: "— Bowser Jr. (SMWonder)" }
-];
-
-const quoteTextEl = document.getElementById('show-clown-quote-text');
-const quoteCiteEl = document.getElementById('show-clown-quote-cite');
-const quotePrevBtn = document.getElementById('quote-prev');
-const quoteNextBtn = document.getElementById('quote-next');
-let quoteIndex = 0;
-
-function renderShowClownQuote(idx) {
-    if (!showAndClownQuotes.length) return;
-    quoteIndex = (idx + showAndClownQuotes.length) % showAndClownQuotes.length;
-    const q = showAndClownQuotes[quoteIndex];
-    if (quoteTextEl) quoteTextEl.textContent = q.text;
-    if (quoteCiteEl) quoteCiteEl.textContent = q.cite;
+function triggerCombo(amount, sugarDelta) {
+    if (typeof bumpCombo === 'function') {
+        bumpCombo(amount, sugarDelta);
+    }
 }
-
-if (quotePrevBtn) quotePrevBtn.addEventListener('click', () => renderShowClownQuote(quoteIndex - 1));
-if (quoteNextBtn) quoteNextBtn.addEventListener('click', () => renderShowClownQuote(quoteIndex + 1));
-
-let combo = 1;
-let sugarLevel = 88;
-let beatStep = 0;
-const beatPips = document.querySelectorAll('#rhythm-beats .beat-pip');
-const sugarPctEl = document.getElementById('sugar-pct');
-const sugarFillEl = document.getElementById('sugar-fill');
-
-function bumpCombo(amount = 1, sugarDelta = 4) {
-    combo += amount;
-    sugarLevel = Math.min(100, Math.max(15, sugarLevel + sugarDelta));
-    if (sugarPctEl) sugarPctEl.textContent = `${sugarLevel}%`;
-    if (sugarFillEl) sugarFillEl.style.width = `${sugarLevel}%`;
-}
-
-function hitBeatPad(idx) {
-    beatPips.forEach((pip, i) => pip.classList.toggle('lit', i === idx));
-    bumpCombo(1, 3);
-}
-
-if (beatPips.length) {
-    setInterval(() => {
-        beatPips.forEach((pip, idx) => pip.classList.toggle('lit', idx === beatStep));
-        beatStep = (beatStep + 1) % beatPips.length;
-    }, 520);
-}
-
-const recentSlides = document.querySelectorAll('[data-recent-slide]');
-const recentPrevBtn = document.getElementById('recent-prev');
-const recentNextBtn = document.getElementById('recent-next');
-let recentIndex = 0;
-
-function showRecentSlide(idx) {
-    if (!recentSlides.length) return;
-    recentIndex = (idx + recentSlides.length) % recentSlides.length;
-    recentSlides.forEach((slide, i) => slide.classList.toggle('active', i === recentIndex));
-}
-
-if (recentPrevBtn) recentPrevBtn.addEventListener('click', () => showRecentSlide(recentIndex - 1));
-if (recentNextBtn) recentNextBtn.addEventListener('click', () => showRecentSlide(recentIndex + 1));
-
-const startScreen = document.getElementById('start-screen');
-const pressStartBtn = document.getElementById('press-start-btn');
-const sugarBoostBtn = document.getElementById('sugar-boost-btn');
-const heroSugarImg = document.getElementById('hero-sugar-img');
-
-if (pressStartBtn && startScreen) {
-    pressStartBtn.addEventListener('click', () => {
-        startScreen.classList.add('hidden-screen');
-        bumpCombo(2, 8);
-    });
-}
-
-if (sugarBoostBtn) sugarBoostBtn.addEventListener('click', () => bumpCombo(3, 10));
-if (heroSugarImg) heroSugarImg.addEventListener('click', () => bumpCombo(1, 5));
 
 function showSection(id) {
     const targetId = id && document.getElementById(id) ? id : 'home';
@@ -89,11 +16,13 @@ function showSection(id) {
         sec.classList.toggle('active', sec.id === targetId);
     });
 
+    document.body.classList.toggle('art-mode', targetId === 'art');
+
     if (targetId === 'home' && typeof typeRoomLine === 'function') {
         typeRoomLine(0);
     }
 
-    bumpCombo(1, 2);
+    triggerCombo(1, 2);
     if (scrollArea) scrollArea.scrollTop = 0;
 }
 
@@ -117,11 +46,6 @@ function stepCarousel(delta) {
     showSection(nextTab);
 }
 
-const carouselPrevBtn = document.getElementById('carousel-prev');
-const carouselNextBtn = document.getElementById('carousel-next');
-if (carouselPrevBtn) carouselPrevBtn.addEventListener('click', () => stepCarousel(-1));
-if (carouselNextBtn) carouselNextBtn.addEventListener('click', () => stepCarousel(1));
-
 window.addEventListener('hashchange', () => {
     const hash = window.location.hash.replace('#', '');
     showSection(hash);
@@ -131,15 +55,6 @@ window.addEventListener('DOMContentLoaded', () => {
     const initialHash = window.location.hash.replace('#', '');
     showSection(initialHash);
 });
-
-const artGrid = document.getElementById('art-grid');
-const lightbox = document.getElementById('art-lightbox');
-const lbImg = document.getElementById('lb-img');
-const lbTitle = document.getElementById('lb-title');
-const lbDate = document.getElementById('lb-date');
-const lbDesc = document.getElementById('lb-desc');
-const lbMusic = document.getElementById('lb-music');
-const lbKofi = document.getElementById('lb-kofi');
 
 let artData = [];
 let currentIndex = 0;
@@ -177,88 +92,6 @@ function updateNewestArtCard() {
     newestArtImg.src = `assets/images/art/${latest.file}`;
     newestArtImg.alt = title;
     if (newestArtTitle) newestArtTitle.textContent = title;
-}
-
-function openLightbox(index) {
-    if (!artData.length || !lightbox) return;
-    currentIndex = (index + artData.length) % artData.length;
-    const item = artData[currentIndex];
-    const parsed = parseFilename(item.file);
-
-    if (lbImg) {
-        lbImg.src = `assets/images/art/${item.file}`;
-        lbImg.alt = item.title || parsed.title;
-    }
-    if (lbTitle) lbTitle.textContent = item.title || parsed.title;
-    if (lbDate) lbDate.textContent = item.date || parsed.date;
-    if (lbDesc) lbDesc.textContent = item.desc || '';
-    if (lbMusic) lbMusic.textContent = item.music ? `♪ listening to: ${item.music}` : '';
-    if (lbKofi) lbKofi.hidden = !item.kofi;
-
-    lightbox.classList.add('open');
-}
-
-function renderArtGrid() {
-    if (!artGrid) return;
-    artGrid.innerHTML = '';
-    updateNewestArtCard();
-
-    artData.forEach((item, idx) => {
-        const parsed = parseFilename(item.file);
-        const title = item.title || parsed.title;
-
-        const card = document.createElement('div');
-        card.className = 'art-item';
-
-        const img = document.createElement('img');
-        img.src = `assets/images/art/${item.file}`;
-        img.alt = title;
-
-        const span = document.createElement('span');
-        span.className = 'art-label';
-        span.textContent = title;
-
-        card.appendChild(img);
-        card.appendChild(span);
-        card.addEventListener('click', () => openLightbox(idx));
-        artGrid.appendChild(card);
-    });
-}
-
-const lbPrevBtn = document.getElementById('lb-prev');
-const lbNextBtn = document.getElementById('lb-next');
-const lbCloseBtn = document.getElementById('lb-close');
-
-if (lbPrevBtn) lbPrevBtn.addEventListener('click', () => openLightbox(currentIndex - 1));
-if (lbNextBtn) lbNextBtn.addEventListener('click', () => openLightbox(currentIndex + 1));
-if (lbCloseBtn && lightbox) lbCloseBtn.addEventListener('click', () => lightbox.classList.remove('open'));
-
-if (lightbox) {
-    lightbox.addEventListener('click', (e) => {
-        if (e.target === lightbox) lightbox.classList.remove('open');
-    });
-}
-
-function updateNewestShopCard(items) {
-    const newestShopCard = document.querySelector('.newest-grid .box-blue');
-    if (!newestShopCard || !Array.isArray(items) || !items.length) return;
-
-    const latest = items[0];
-    let imgEl = newestShopCard.querySelector('img');
-    if (!imgEl) {
-        imgEl = document.createElement('img');
-        imgEl.style.cssText = 'width: 100%; object-fit: cover; border-radius: 12px; border: 2px solid #fff;';
-        newestShopCard.appendChild(imgEl);
-    }
-
-    imgEl.src = latest.img || '';
-
-    let titleEl = newestShopCard.querySelector('.card-title');
-    if (!titleEl) {
-        titleEl = document.createElement('div');
-        titleEl.className = 'card-title';
-        titleEl.style.cssText = 'margin-top: 4px;';
-    }
 }
 
 const tracks = [
@@ -381,205 +214,6 @@ if (seekEl && audio) {
 
 loadTrack(0, false);
 
-const diaryBoard = document.getElementById('diary-board');
-const diaryModal = document.getElementById('diary-modal');
-const dmTag = document.getElementById('dm-tag');
-const dmDate = document.getElementById('dm-date');
-const dmTitle = document.getElementById('dm-title');
-const dmBody = document.getElementById('dm-body');
-const dmCloseBtn = document.getElementById('dm-close');
-
-const diaryTagLabels = {
-    update: '★ UPDATE',
-    ramble: '✎ RAMBLE',
-    vent: '⚡ VENT',
-    latenight: '☾ 3AM THOUGHTS'
-};
-
-function updateNewestDiaryCard(entries) {
-    const newestDiaryTitle = document.getElementById('newest-diary-title');
-    const newestDiaryDesc = document.getElementById('newest-diary-desc');
-    if (!newestDiaryTitle || !newestDiaryDesc || !entries.length) return;
-
-    const latest = entries[0];
-    const firstPara = Array.isArray(latest.body) ? (latest.body[0] || '') : (latest.body || '');
-    const previewText = latest.preview || (firstPara.length > 70 ? firstPara.slice(0, 70).trim() + '...' : firstPara);
-
-    newestDiaryTitle.textContent = latest.title || '';
-    newestDiaryDesc.textContent = previewText;
-}
-
-function openDiaryModal(entry) {
-    if (!diaryModal) return;
-    const type = entry.type || 'ramble';
-    if (dmTag) dmTag.textContent = entry.tag || diaryTagLabels[type] || '★ ENTRY';
-    if (dmDate) dmDate.textContent = entry.date || '';
-    if (dmTitle) dmTitle.textContent = entry.title || '';
-
-    if (dmBody) {
-        dmBody.innerHTML = '';
-        const paragraphs = Array.isArray(entry.body) ? entry.body : [entry.body || ''];
-        paragraphs.forEach(text => {
-            const p = document.createElement('p');
-            p.textContent = text;
-            dmBody.appendChild(p);
-        });
-    }
-
-    diaryModal.classList.add('open');
-}
-
-function renderDiaryBoard(entries) {
-    if (!diaryBoard) return;
-    diaryBoard.innerHTML = '';
-    updateNewestDiaryCard(entries);
-
-    entries.forEach((entry, idx) => {
-        const type = entry.type || 'ramble';
-        const tagText = entry.tag || diaryTagLabels[type] || '★ ENTRY';
-        const numText = entry.num || `NO. ${String(entries.length - idx).padStart(3, '0')}`;
-
-        const firstPara = Array.isArray(entry.body) ? (entry.body[0] || '') : (entry.body || '');
-        const previewText = entry.preview || (firstPara.length > 85 ? firstPara.slice(0, 85).trim() + '...' : firstPara);
-
-        const stub = document.createElement('article');
-        stub.className = 'diary-stub';
-        stub.dataset.type = type;
-
-        stub.innerHTML = `
-          <div class="stub-top">
-            <span class="stub-tag">${tagText}</span>
-            <span class="stub-num">${numText}</span>
-          </div>
-          <div class="stub-title">${entry.title || ''}</div>
-          <div class="stub-date">${entry.date || ''}</div>
-          <p class="stub-preview">${previewText}</p>
-          <div class="stub-footer">
-            <span>ADMIT ONE</span>
-            <span class="stub-open">READ →</span>
-          </div>
-        `;
-
-        stub.addEventListener('click', () => openDiaryModal(entry));
-        diaryBoard.appendChild(stub);
-    });
-}
-
-if (dmCloseBtn && diaryModal) {
-    dmCloseBtn.addEventListener('click', () => {
-        diaryModal.classList.remove('open');
-    });
-}
-
-if (diaryModal) {
-    diaryModal.addEventListener('click', (e) => {
-        if (e.target === diaryModal) diaryModal.classList.remove('open');
-    });
-}
-
-window.addEventListener('keydown', (e) => {
-    const lbOpen = lightbox && lightbox.classList.contains('open');
-    const dmOpen = diaryModal && diaryModal.classList.contains('open');
-
-    if (lbOpen) {
-        if (e.key === 'Escape') lightbox.classList.remove('open');
-        if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
-        if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
-        return;
-    }
-
-    if (dmOpen) {
-        if (e.key === 'Escape') diaryModal.classList.remove('open');
-        return;
-    }
-
-    if (e.key === 'ArrowLeft') stepCarousel(-1);
-    if (e.key === 'ArrowRight') stepCarousel(1);
-});
-
-const shopGrid = document.getElementById('shop-grid');
-const shopCatButtons = document.querySelectorAll('.shop-cat-btn');
-
-let shopData = [];
-let activeShopCategory = 'all';
-
-function renderShopGrid() {
-    if (!shopGrid) return;
-    shopGrid.innerHTML = '';
-
-    const filtered = activeShopCategory === 'all'
-        ? shopData
-        : shopData.filter(item => item.category === activeShopCategory);
-
-    if (!filtered.length) {
-        shopGrid.innerHTML = `<p class="shop-empty">nothing in this bin yet. Check back soon! ★</p>`;
-        return;
-    }
-
-    filtered.forEach(item => {
-        const card = document.createElement('article');
-        card.className = 'shop-card';
-
-        const tableCode = (item.table || '').trim().toUpperCase();
-        const badgeHtml = tableCode
-            ? `<span class="shop-table-badge" title="Artist Alley Table ${tableCode}">${tableCode}</span>`
-            : '';
-
-        card.innerHTML = `
-          <div class="shop-img-wrap">
-            ${badgeHtml}
-            <img class="shop-img" src="${item.img}" alt="${item.name}">
-          </div>
-          <div class="shop-title">${item.name}</div>
-          <div class="shop-price">${item.price || ''}</div>
-          ${item.desc ? `<p class="shop-desc">${item.desc}</p>` : ''}
-          <a class="shop-btn" href="${item.url || 'https://ko-fi.com/sugarhyperdose/shop'}" target="_blank" rel="noopener noreferrer">GET IT →</a>
-        `;
-
-        shopGrid.appendChild(card);
-    });
-}
-
-shopCatButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-        activeShopCategory = btn.dataset.category;
-        shopCatButtons.forEach(b => b.classList.toggle('active', b === btn));
-        renderShopGrid();
-    });
-});
-
-const cacheBust = `?t=${Date.now()}`;
-
-fetch(`art.json${cacheBust}`)
-    .then(res => res.json())
-    .then(data => {
-        artData = Array.isArray(data) ? data : [];
-        updateNewestArtCard();
-        renderArtGrid();
-    })
-    .catch(err => console.error('Failed to load art.json:', err));
-
-fetch(`diary.json${cacheBust}`)
-    .then(res => res.json())
-    .then(data => {
-        const entries = Array.isArray(data) ? data : [];
-        updateNewestDiaryCard(entries);
-        renderDiaryBoard(entries);
-    })
-    .catch(err => console.error('Failed to load diary.json:', err));
-
-fetch(`shop.json${cacheBust}`)
-    .then(res => (res.ok ? res.json() : []))
-    .then(data => {
-        shopData = Array.isArray(data) ? data : [];
-        updateNewestShopCard(shopData);
-        renderShopGrid();
-    })
-    .catch(err => {
-        console.error('Failed to load shop.json:', err);
-        renderShopGrid();
-    });
-
 const monitorHotspot = document.getElementById('monitor-hotspot');
 const monitorBackdrop = document.getElementById('monitor-backdrop');
 const monitorCloseBtn = document.getElementById('monitor-close-btn');
@@ -628,6 +262,7 @@ window.addEventListener('keydown', (e) => {
         closeMonitorView();
     }
 });
+
 const roomDialogBox = document.getElementById('room-dialog');
 const roomDialogText = document.getElementById('room-dialog-text');
 const surprisedSpriteEl = document.getElementById('sugar-surprised-sprite');
@@ -656,10 +291,10 @@ const SUGAR_VN_STEPS = [
     { text: "I'm so sorry, I'm currently working on getting this place fixed up as fast as possible! I didn't think I'd have any visitors for a while.", sprite: 'worried' },
     { text: "Well, since you're already here...", sprite: 'contemplative' },
     { text: "Welcome to ★ SugarHyperdose! ★", sprite: 'excited' },
-    { text: "Ummm, there isn't much here right now... I'm, uh, drafting up the gallery and shop...", sprite: 'contemplative' },
-    { text: "But since my final exams recently finished, I am hauling ass to work on some personal projects. Like this website!", sprite: 'contemplative' },
-    { text: "Later on, there should be way more stuff, like my art, a little shop, some of my favorite music...", sprite: 'contemplative' },
-    { text: "Maybe... Give or take... Within the month?", sprite: 'worried' },
+    { text: "Ummm, there isn't much here right now... I literally JUST uploaded the first draft of my art page...", sprite: 'contemplative' },
+    { text: "Which you can look at by clicking the green toy block with the palette on it!", sprite: 'excited' },
+    { text: "But later on, there should be way more stuff, like a little shop, some of my favorite music...", sprite: 'contemplative' },
+    { text: "Maybe... Give or take... Within a month?", sprite: 'worried' },
     { text: "Coding takes some time.", sprite: 'worried' },
     { text: "But feel free to bookmark my page on Neocities to keep up with all the new stuff coming in!", sprite: 'excited' },
     { text: "See ya later!", sprite: 'contemplative' }
@@ -757,18 +392,18 @@ if (roomDialogBox) {
             } else {
                 showIdleLine(0);
             }
-            bumpCombo(1, 2);
+            triggerCombo(1, 2);
             return;
         }
 
         if (!night && !vnHasPlayedThisVisit) {
             startDaytimeVn();
-            bumpCombo(1, 3);
+            triggerCombo(1, 3);
             return;
         }
 
         showIdleLine(idleLineIdx + 1);
-        bumpCombo(1, 2);
+        triggerCombo(1, 2);
     };
 
     roomDialogBox.addEventListener('click', handleDialogAdvance);
@@ -818,3 +453,199 @@ function applyTimeOfDayBg() {
 
 applyTimeOfDayBg();
 setInterval(applyTimeOfDayBg, 60 * 1000);
+
+function getItemYear(item) {
+    if (item && item.date) {
+        const dateMatch = String(item.date).trim().match(/(\d{4})/);
+        if (dateMatch) return dateMatch[1];
+    }
+    if (item && item.file) {
+        const fileMatch = String(item.file).match(/(\d{4})[-_]/);
+        if (fileMatch) return fileMatch[1];
+
+        const compactMatch = String(item.file).match(/(20\d{2}|19\d{2})\d{4}/);
+        if (compactMatch) return compactMatch[1];
+    }
+    return 'misc';
+}
+
+const BOOK_CONFIG = {
+    red: { year: '2026', title: '2026 sketchbook', note: 'drawings & doodles from 2026!' },
+    cyan: { year: '2025', title: '2025 sketchbook', note: 'drawings & doodles from 2025!' },
+    purple: { year: 'misc', title: 'misc sketchbook', note: 'random extras & unsorted pieces!' },
+    pink: { year: 'all', title: 'all art', note: 'everything in the archive!' }
+};
+
+let artByYear = {};
+
+fetch(`art.json?t=${Date.now()}`)
+    .then(res => (res.ok ? res.json() : []))
+    .then(data => {
+        artData = Array.isArray(data) ? data : [];
+        artByYear = artData.reduce((groups, item) => {
+            const yearKey = getItemYear(item);
+            if (!groups[yearKey]) groups[yearKey] = [];
+            groups[yearKey].push(item);
+            return groups;
+        }, {});
+        updateNewestArtCard();
+    })
+    .catch(err => console.error('Failed to load art.json:', err));
+
+const shelfStage = document.getElementById('shelf-stage');
+const bookViewer = document.getElementById('book-viewer');
+const bookViewerClose = document.getElementById('book-viewer-close');
+
+const journalSpread = document.getElementById('journal-spread');
+const journalArtImg = document.getElementById('journal-art-img');
+const journalPageNum = document.getElementById('journal-page-num');
+const journalEntryTitle = document.getElementById('journal-entry-title');
+const journalEntryDate = document.getElementById('journal-entry-date');
+const journalEntryDesc = document.getElementById('journal-entry-desc');
+const journalEntryMusic = document.getElementById('journal-entry-music');
+const journalEntryKofi = document.getElementById('journal-entry-kofi');
+const journalPrevBtn = document.getElementById('journal-prev');
+const journalNextBtn = document.getElementById('journal-next');
+const journalCounter = document.getElementById('journal-counter');
+
+let activeBookPages = [];
+let activePageIndex = 0;
+let pickedUpBookBtn = null;
+let turnTimeout = null;
+
+function applyJournalContent(index) {
+    if (!journalSpread) return;
+
+    if (!activeBookPages.length) {
+        journalSpread.classList.remove('is-flipped');
+        if (journalArtImg) {
+            journalArtImg.removeAttribute('src');
+            journalArtImg.style.display = 'none';
+        }
+        if (journalPageNum) journalPageNum.textContent = 'pg. 0';
+        if (journalEntryTitle) journalEntryTitle.textContent = 'empty sketchbook!';
+        if (journalEntryDate) journalEntryDate.textContent = '';
+        if (journalEntryDesc) journalEntryDesc.textContent = 'no pages added to this book yet.';
+        if (journalEntryMusic) journalEntryMusic.textContent = '';
+        if (journalEntryKofi) journalEntryKofi.textContent = '';
+        if (journalCounter) journalCounter.textContent = '0 / 0';
+        if (journalPrevBtn) journalPrevBtn.disabled = true;
+        if (journalNextBtn) journalNextBtn.disabled = true;
+        return;
+    }
+
+    activePageIndex = Math.max(0, Math.min(index, activeBookPages.length - 1));
+    const piece = activeBookPages[activePageIndex];
+    const parsed = parseFilename(piece.file);
+    const title = piece.title || parsed.title || 'untitled';
+    const dateText = piece.date || parsed.date || '';
+
+    journalSpread.classList.toggle('is-flipped', activePageIndex % 2 === 1);
+
+    if (journalArtImg) {
+        journalArtImg.style.display = 'block';
+        journalArtImg.src = `/assets/images/art/${piece.file}`;
+        journalArtImg.alt = title;
+    }
+    if (journalPageNum) journalPageNum.textContent = `pg. ${activePageIndex + 1}`;
+    if (journalEntryTitle) journalEntryTitle.textContent = title;
+    if (journalEntryDate) journalEntryDate.textContent = dateText;
+    if (journalEntryDesc) {
+        journalEntryDesc.textContent = piece.desc || 'no notes written for this one!';
+    }
+    if (journalEntryMusic) {
+        journalEntryMusic.textContent = piece.music ? `♪ listening to: ${piece.music}` : '';
+    }
+    if (journalEntryKofi) {
+        journalEntryKofi.textContent = piece.kofi ? '★ Full art available on ko-fi!' : '';
+    }
+
+    if (journalCounter) {
+        journalCounter.textContent = `${activePageIndex + 1} / ${activeBookPages.length}`;
+    }
+    if (journalPrevBtn) journalPrevBtn.disabled = activePageIndex === 0;
+    if (journalNextBtn) journalNextBtn.disabled = activePageIndex >= activeBookPages.length - 1;
+}
+
+function renderJournalPage(index, direction = 0) {
+    if (!journalSpread || direction === 0) {
+        applyJournalContent(index);
+        return;
+    }
+
+    clearTimeout(turnTimeout);
+    const turnClass = direction > 0 ? 'is-turning-next' : 'is-turning-prev';
+    journalSpread.classList.remove('is-turning-next', 'is-turning-prev');
+    journalSpread.classList.add(turnClass);
+
+    turnTimeout = setTimeout(() => {
+        applyJournalContent(index);
+        journalSpread.classList.remove(turnClass);
+    }, 130);
+}
+
+function openBookFromShelf(bookBtn) {
+    if (!bookBtn || !bookViewer) return;
+    const key = bookBtn.dataset.book;
+    const config = BOOK_CONFIG[key];
+    if (!config) return;
+
+    if (pickedUpBookBtn && pickedUpBookBtn !== bookBtn) {
+        pickedUpBookBtn.classList.remove('is-picked-up');
+    }
+    pickedUpBookBtn = bookBtn;
+    pickedUpBookBtn.classList.add('is-picked-up');
+
+    activeBookPages = config.year === 'all'
+        ? artData
+        : (artByYear[config.year] || []);
+
+    bookViewer.dataset.theme = key;
+
+    applyJournalContent(0);
+    bookViewer.hidden = false;
+    requestAnimationFrame(() => {
+        bookViewer.classList.add('is-open');
+    });
+}
+
+function closeBookToShelf() {
+    if (!bookViewer) return;
+    bookViewer.classList.remove('is-open');
+    if (pickedUpBookBtn) {
+        pickedUpBookBtn.classList.remove('is-picked-up');
+        pickedUpBookBtn = null;
+    }
+    setTimeout(() => {
+        if (!bookViewer.classList.contains('is-open')) {
+            bookViewer.hidden = true;
+        }
+    }, 220);
+}
+
+shelfStage?.addEventListener('click', (event) => {
+    const bookBtn = event.target.closest('.shelf-book');
+    if (!bookBtn) return;
+    openBookFromShelf(bookBtn);
+});
+
+journalPrevBtn?.addEventListener('click', () => {
+    renderJournalPage(activePageIndex - 1, -1);
+});
+
+journalNextBtn?.addEventListener('click', () => {
+    renderJournalPage(activePageIndex + 1, 1);
+});
+
+bookViewerClose?.addEventListener('click', closeBookToShelf);
+
+window.addEventListener('keydown', (e) => {
+    if (!bookViewer || bookViewer.hidden) return;
+    if (e.key === 'Escape') {
+        closeBookToShelf();
+    } else if (e.key === 'ArrowLeft' && activePageIndex > 0) {
+        renderJournalPage(activePageIndex - 1, -1);
+    } else if (e.key === 'ArrowRight' && activePageIndex < activeBookPages.length - 1) {
+        renderJournalPage(activePageIndex + 1, 1);
+    }
+});
