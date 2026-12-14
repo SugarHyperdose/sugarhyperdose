@@ -1,4 +1,6 @@
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -16,7 +18,6 @@ body {
   overflow: hidden;
 }
 
-/* Smoothly slide the toy blocks out of the way when the monitor is zoomed */
 .block-nav {
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
 }
@@ -44,7 +45,6 @@ body:has(.monitor-hotspot.zoomed) .room-dialog {
   z-index: 2;
 }
 
-/* Hide daytime GIF during nighttime or while zoomed into the monitor */
 body.is-night .sugar-anim,
 body:has(.monitor-hotspot.zoomed) .sugar-anim {
   display: none;
@@ -61,7 +61,6 @@ body:has(.monitor-hotspot.zoomed) .sugar-anim {
   z-index: 3;
 }
 
-/* During daytime VN mode, show sugar-notice.gif instead of sugar-busy.gif */
 body:not(.is-night).vn-active:not(:has(.monitor-hotspot.zoomed)) .sugar-noticed {
   display: block;
 }
@@ -70,7 +69,6 @@ body:not(.is-night).vn-active:not(:has(.monitor-hotspot.zoomed)) .sugar-anim {
   display: none;
 }
 
-/* Never show noticed GIF at night or while zoomed into the monitor */
 body.is-night .sugar-noticed,
 body:has(.monitor-hotspot.zoomed) .sugar-noticed {
   display: none;
@@ -87,27 +85,23 @@ body:has(.monitor-hotspot.zoomed) .sugar-noticed {
   object-fit: contain;
   object-position: bottom center;
   pointer-events: none;
-  z-index: 16; /* Above room-bg & monitor-hotspot (15), below room-dialog (20) */
+  z-index: 16;
 }
 
-/* Show surprised sprite during daytime VN mode once .vn-surprised is active */
 body:not(.is-night).vn-active.vn-surprised:not(:has(.monitor-hotspot.zoomed)) .sugar-vn-full {
   display: block;
 }
 
-/* Hide desk animations while VN sprite is on screen so there's no double-Sugar */
 body:not(.is-night).vn-active.vn-surprised:not(:has(.monitor-hotspot.zoomed)) .sugar-anim,
 body:not(.is-night).vn-active.vn-surprised:not(:has(.monitor-hotspot.zoomed)) .sugar-noticed {
   display: none;
 }
 
-/* Never show VN sprite at night or when monitor is zoomed */
 body.is-night .sugar-vn-full,
 body:has(.monitor-hotspot.zoomed) .sugar-vn-full {
   display: none;
 }
 
-/* ==================== ROOM STAGE (2048 x 1302) ==================== */
 .room-stage {
   position: fixed;
   top: 50%;
@@ -126,7 +120,6 @@ body:has(.monitor-hotspot.zoomed) .sugar-vn-full {
   pointer-events: none;
 }
 
-/* ==================== PAGE LAYOUT & CLICK-THROUGH ==================== */
 .page-layout {
   position: relative;
   z-index: 5;
@@ -140,13 +133,12 @@ body:has(.monitor-hotspot.zoomed) .sugar-vn-full {
 }
 
 .block-nav,
-.main-content .page-section.active > *:not(.room-dialog),
+.main-content .page-section.active>*:not(.room-dialog),
 .room-dialog,
 .monitor-hotspot {
   pointer-events: auto;
 }
 
-/* ==================== LEFT TOY BLOCK NAV ==================== */
 .block-nav {
   position: relative;
   display: flex;
@@ -198,7 +190,6 @@ body:has(.monitor-hotspot.zoomed) .sugar-vn-full {
   flex-shrink: 0;
 }
 
-/* ==================== MAIN CONTENT & TABS ==================== */
 .main-content {
   flex: 1;
   min-width: 0;
@@ -219,7 +210,6 @@ section {
   display: block;
 }
 
-/* ==================== RPG ROOM DIALOG BOX ==================== */
 .room-dialog {
   position: fixed;
   bottom: 24px;
@@ -264,11 +254,17 @@ section {
 }
 
 @keyframes bobCursor {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(4px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(4px);
+  }
 }
 
-/* ==================== PLAIN MONITOR CLICK-TO-ZOOM ==================== */
 .monitor-backdrop {
   display: none;
   position: fixed;
@@ -355,7 +351,6 @@ section {
   display: block;
 }
 
-/* ==================== MOBILE RESPONSIVE ==================== */
 @media (max-width: 720px) {
   .page-layout {
     flex-direction: column;

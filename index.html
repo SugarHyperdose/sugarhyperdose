@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="stylesheet.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <div class="page-layout">
     <nav class="block-nav" aria-label="Toy block navigation">
@@ -35,11 +37,12 @@
 
     <main class="main-content" id="scroll-area">
       <section id="home" class="page-section active">
-        <div class="room-dialog" id="room-dialog" role="button" tabindex="0" aria-label="Room status dialog — click for next message">
-  <p class="dialog-text">
-    <span id="room-dialog-text"></span><span class="dialog-cursor">▼</span>
-  </p>
-</div>
+        <div class="room-dialog" id="room-dialog" role="button" tabindex="0"
+          aria-label="Room status dialog — click for next message">
+          <p class="dialog-text">
+            <span id="room-dialog-text"></span><span class="dialog-cursor">▼</span>
+          </p>
+        </div>
       </section>
 
       <section id="art" class="page-section">
@@ -59,25 +62,28 @@
     </main>
   </div>
 
-<div class="room-stage">
-  <img id="room-bg" class="room-bg" src="/assets/images/art/bg.png" alt="Sugar's room">
-  <img id="sugar-day-anim" class="sugar-anim" src="/assets/images/art/sugar-busy.gif" alt="Sugar working at the computer">
-  <img id="sugar-noticed-anim" class="sugar-noticed" src="/assets/images/art/sugar-notice.gif" alt="Sugar noticing you">
-  <img id="sugar-surprised-sprite" class="sugar-vn-full" src="/assets/images/art/sugar-surprised.png" alt="Sugar looking surprised">
+  <div class="room-stage">
+    <img id="room-bg" class="room-bg" src="/assets/images/art/bg.png" alt="Sugar's room">
+    <img id="sugar-day-anim" class="sugar-anim" src="/assets/images/art/sugar-busy.gif"
+      alt="Sugar working at the computer">
+    <img id="sugar-noticed-anim" class="sugar-noticed" src="/assets/images/art/sugar-notice.gif"
+      alt="Sugar noticing you">
+    <img id="sugar-surprised-sprite" class="sugar-vn-full" src="/assets/images/art/sugar-surprised.png"
+      alt="Sugar looking surprised">
 
-  <div class="monitor-backdrop" id="monitor-backdrop"></div>
+    <div class="monitor-backdrop" id="monitor-backdrop"></div>
 
-  <div class="monitor-hotspot" id="monitor-hotspot" role="button" tabindex="0" aria-label="Zoom into desktop monitor">
-    <img class="monitor-zoom-art" src="/assets/images/art/monitor.png" alt="Zoomed desktop monitor">
-    <button type="button" class="monitor-close-btn" id="monitor-close-btn" aria-label="Back to room">✕</button>
+    <div class="monitor-hotspot" id="monitor-hotspot" role="button" tabindex="0" aria-label="Zoom into desktop monitor">
+      <img class="monitor-zoom-art" src="/assets/images/art/monitor.png" alt="Zoomed desktop monitor">
+      <button type="button" class="monitor-close-btn" id="monitor-close-btn" aria-label="Back to room">✕</button>
+    </div>
   </div>
-</div>
 
-  <!-- Zoomed-in close-up monitor view -->
   <div class="monitor-zoom-backdrop" id="monitor-zoom-backdrop" aria-hidden="true"></div>
   <div class="monitor-zoom-modal" id="monitor-zoom-modal" role="dialog" aria-label="Zoomed desktop monitor">
     <button type="button" class="monitor-zoom-close" id="monitor-zoom-close" aria-label="Back to room">✕</button>
     <img class="monitor-zoom-screen" src="/assets/images/art/monitor.png" alt="Zoomed-in monitor screen">
   </div>
 </body>
+
 </html>
