@@ -86,19 +86,30 @@ if (heroSugarImg) heroSugarImg.addEventListener('click', () => bumpCombo(1, 5));
 
 // ==================== CAROUSEL & SECTION SWITCHING ====================
 function showSection(id) {
-    const targetId = document.getElementById(id) ? id : 'home';
+    const targetId = id && document.getElementById(id) ? id : 'home';
 
     sections.forEach(sec => {
         sec.classList.toggle('active', sec.id === targetId);
     });
 
-    navLinks.forEach(link => {
-        link.classList.toggle('active-tab', link.dataset.tab === targetId);
-    });
+    if (targetId === 'home' && typeof typeRoomLine === 'function') {
+        typeRoomLine(0);
+    }
 
     bumpCombo(1, 2);
     if (scrollArea) scrollArea.scrollTop = 0;
 }
+
+// Bind nav links once so switching sections never stacks duplicate listeners
+navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+        const tab = link.dataset.tab || (link.getAttribute('href') || '').replace('#', '');
+        if (!tab) return;
+        e.preventDefault();
+        window.location.hash = tab;
+        showSection(tab);
+    });
+});
 
 function stepCarousel(delta) {
     const currentHash = window.location.hash.replace('#', '');
@@ -577,3 +588,245 @@ fetch(`shop.json${cacheBust}`)
         console.error('Failed to load shop.json:', err);
         renderShopGrid();
     });
+
+    // ==================== PLAIN MONITOR CLICK-TO-ZOOM ====================
+const monitorHotspot = document.getElementById('monitor-hotspot');
+const monitorBackdrop = document.getElementById('monitor-backdrop');
+const monitorCloseBtn = document.getElementById('monitor-close-btn');
+
+function openMonitorView() {
+  if (!monitorHotspot) return;
+  monitorHotspot.classList.add('zoomed');
+  if (monitorBackdrop) monitorBackdrop.classList.add('open');
+}
+
+function closeMonitorView() {
+  if (!monitorHotspot) return;
+  monitorHotspot.classList.remove('zoomed');
+  if (monitorBackdrop) monitorBackdrop.classList.remove('open');
+}
+
+if (monitorHotspot) {
+  monitorHotspot.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (!monitorHotspot.classList.contains('zoomed')) {
+      openMonitorView();
+    }
+  });
+
+  monitorHotspot.addEventListener('keydown', (e) => {
+    if ((e.key === 'Enter' || e.key === ' ') && !monitorHotspot.classList.contains('zoomed')) {
+      e.preventDefault();
+      openMonitorView();
+    }
+  });
+}
+
+if (monitorCloseBtn) {
+  monitorCloseBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeMonitorView();
+  });
+}
+
+if (monitorBackdrop) {
+  monitorBackdrop.addEventListener('click', closeMonitorView);
+}
+
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && monitorHotspot && monitorHotspot.classList.contains('zoomed')) {
+    closeMonitorView();
+  }
+});
+// ==================== RPG ROOM DIALOG (DAYTIME VN + NIGHTTIME) ====================
+const roomDialogBox = document.getElementById('room-dialog');
+const roomDialogText = document.getElementById('room-dialog-text');
+const surprisedSpriteEl = document.getElementById('sugar-surprised-sprite');
+
+const DAYTIME_IDLE_LINES = [
+  "Sugar is locked in on the computer right now...",
+  "Click the monitor if you wanna get up close and snoop around!",
+  "Feel free to snoop around the room or click a toy block on the left! ★"
+];
+
+const VN_SPRITES = {
+  surprised: '/assets/images/art/sugar-surprised.png',
+  worried: '/assets/images/art/sugar-worried.png',
+  contemplative: '/assets/images/art/sugar-contemplative.png',
+  excited: '/assets/images/art/sugar-excited.gif'
+};
+
+Object.values(VN_SPRITES).forEach((src) => {
+  const preloader = new Image();
+  preloader.src = src;
+});
+
+const SUGAR_VN_STEPS = [
+  { text: "?! ...oh! shit!!", sprite: null },
+  { text: "Hi! Oh my gosh, this place isn't done yet and I don't even have my makeup or my nails on...", sprite: 'surprised' },
+  { text: "I'm so sorry, I'm currently working on getting this place fixed up as fast as possible! I didn't think I'd have any visitors for a while.", sprite: 'worried' },
+  { text: "Well, since you're already here...", sprite: 'contemplative' },
+  { text: "Welcome to ★ SugarHyperdose! ★", sprite: 'excited' },
+  { text: "Ummm, there isn't much here right now... I'm, uh, drafting up the gallery and shop...", sprite: 'contemplative' },
+  { text: "But since my final exams recently finished, I am hauling ass to work on some personal projects. Like this website!", sprite: 'contemplative' },
+  { text: "Later on, there should be way more stuff, like my art, a little shop, some of my favorite music...", sprite: 'contemplative' },
+  { text: "Maybe... Give or take... Within the month?", sprite: 'worried' },
+  { text: "Coding takes some time.", sprite: 'worried' },
+  { text: "But feel free to bookmark my page on Neocities to keep up with all the new stuff coming in!", sprite: 'excited' },
+  { text: "See ya later!", sprite: 'contemplative' }
+];
+
+const NIGHTTIME_ROOM_LINES = [
+  "Sugar doesn't seem to be here right now...",
+  "They're most likely sleeping. Couldn't imagine them going outside!",
+  "Feel free to snoop around the room or click a toy block on the left! ★"
+];
+
+let vnPlaying = false;
+let vnHasPlayedThisVisit = false;
+let vnLineIdx = 0;
+let idleLineIdx = 0;
+let typeTimer = null;
+let isTyping = false;
+
+function applyVnSprite(spriteKey) {
+  const showSprite = Boolean(vnPlaying && !isNightTime() && spriteKey && VN_SPRITES[spriteKey]);
+  document.body.classList.toggle('vn-surprised', showSprite);
+  if (surprisedSpriteEl && showSprite) {
+    surprisedSpriteEl.src = VN_SPRITES[spriteKey];
+  }
+}
+
+function setVnMode(active) {
+  vnPlaying = Boolean(active && !isNightTime());
+  document.body.classList.toggle('vn-active', vnPlaying);
+  if (!vnPlaying) {
+    document.body.classList.remove('vn-surprised');
+  }
+}
+
+function typeText(text, onDone) {
+  if (!roomDialogText) return;
+  clearInterval(typeTimer);
+
+  let charIdx = 0;
+  isTyping = true;
+  roomDialogText.textContent = '';
+
+  typeTimer = setInterval(() => {
+    charIdx++;
+    roomDialogText.textContent = text.slice(0, charIdx);
+    if (charIdx >= text.length) {
+      clearInterval(typeTimer);
+      isTyping = false;
+      if (typeof onDone === 'function') onDone();
+    }
+  }, 28);
+}
+
+function renderVnStep(stepIdx) {
+  const step = SUGAR_VN_STEPS[stepIdx];
+  if (!step) return;
+  applyVnSprite(step.sprite);
+  typeText(step.text);
+}
+
+function startDaytimeVn() {
+  vnHasPlayedThisVisit = true;
+  vnLineIdx = 0;
+  setVnMode(true);
+  renderVnStep(vnLineIdx);
+}
+
+function showIdleLine(index = 0) {
+  setVnMode(false);
+  const lines = isNightTime() ? NIGHTTIME_ROOM_LINES : DAYTIME_IDLE_LINES;
+  idleLineIdx = ((index % lines.length) + lines.length) % lines.length;
+  typeText(lines[idleLineIdx]);
+}
+
+if (roomDialogBox) {
+  const handleDialogAdvance = () => {
+    const night = isNightTime();
+
+    if (isTyping) {
+      clearInterval(typeTimer);
+      if (vnPlaying && !night) {
+        roomDialogText.textContent = SUGAR_VN_STEPS[vnLineIdx]?.text || '';
+      } else {
+        const lines = night ? NIGHTTIME_ROOM_LINES : DAYTIME_IDLE_LINES;
+        roomDialogText.textContent = lines[idleLineIdx] || '';
+      }
+      isTyping = false;
+      return;
+    }
+
+    if (!night && vnPlaying) {
+      vnLineIdx++;
+      if (vnLineIdx < SUGAR_VN_STEPS.length) {
+        renderVnStep(vnLineIdx);
+      } else {
+        showIdleLine(0);
+      }
+      bumpCombo(1, 2);
+      return;
+    }
+
+    if (!night && !vnHasPlayedThisVisit) {
+      startDaytimeVn();
+      bumpCombo(1, 3);
+      return;
+    }
+
+    showIdleLine(idleLineIdx + 1);
+    bumpCombo(1, 2);
+  };
+
+  roomDialogBox.addEventListener('click', handleDialogAdvance);
+  roomDialogBox.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      handleDialogAdvance();
+    }
+  });
+}
+
+// ==================== DAY / NIGHT ROOM BACKGROUND ====================
+const roomBgImg = document.getElementById('room-bg');
+
+const DAY_BG = '/assets/images/art/bg.png';
+const NIGHT_BG = '/assets/images/art/bg-night.png';
+
+let lastNightState = null;
+
+function isNightTime(date = new Date()) {
+  const hour = date.getHours();
+  return hour >= 19 || hour < 9;
+}
+
+function applyTimeOfDayBg() {
+  const night = isNightTime();
+  const modeChanged = lastNightState !== null && lastNightState !== night;
+  lastNightState = night;
+
+  document.body.classList.toggle('is-night', night);
+  if (night) {
+    setVnMode(false);
+    vnHasPlayedThisVisit = false;
+  }
+
+  if (roomBgImg) {
+    const nextSrc = night ? NIGHT_BG : DAY_BG;
+    if (!roomBgImg.getAttribute('src')?.endsWith(nextSrc)) {
+      roomBgImg.setAttribute('src', nextSrc);
+    }
+  }
+
+  const isHomeActive = document.getElementById('home')?.classList.contains('active');
+  if ((modeChanged || !roomDialogText?.textContent) && isHomeActive) {
+    showIdleLine(0);
+  }
+}
+
+applyTimeOfDayBg();
+setInterval(applyTimeOfDayBg, 60 * 1000);

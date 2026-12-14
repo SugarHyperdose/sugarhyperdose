@@ -1,389 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>SugarHyperdose</title>
-  <meta name="description" content="SugarHyperdose kidcore/clowncore circus arcade hub">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SugarHyperdose</title>
   <link rel="stylesheet" href="stylesheet.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <!-- BIG TOP CANOPY -->
-  <div class="tent-canopy" aria-hidden="true"></div>
+  <div class="page-layout">
+    <nav class="block-nav" aria-label="Toy block navigation">
+      <img class="block-string" src="/assets/images/art/2026-12-12_string.png" alt="">
 
-  <!-- ==================== START SCREEN ==================== -->
-  <section id="start-screen" aria-label="Game Start Screen">
-    <img class="start-mascot" src="assets/images/art/2026-11-19_sugarhyperdose-sweet-party.png" alt="Sugar mascot">
-    <button type="button" id="press-start-btn" class="press-start-btn">★ PRESS START ★</button>
-  </section>
+      <a class="toy-block-link" href="#home" data-tab="home">
+        <img src="/assets/images/art/2026-12-12_red-toy-block.png" alt="Home block">
+        <span>Home</span>
+      </a>
 
-  <!-- ==================== TOP ARCADE HUD ==================== -->
-  <header class="game-hud">
-    <div class="rhythm-meter-box">
-      <div class="rhythm-beats" id="rhythm-beats-left">
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-      </div>
-    </div>
+      <a class="toy-block-link" href="#art" data-tab="art">
+        <img src="/assets/images/art/2026-12-12_green-toy-block.png" alt="Art block">
+        <span>Art</span>
+      </a>
 
-  <!-- ==================== CENTER RING CAROUSEL BAR ==================== -->
-  <div class="carousel-dock">
-    <div class="carousel-shell">
-      <button type="button" id="carousel-prev" class="carousel-arrow" aria-label="Previous tab">◀</button>
+      <a class="toy-block-link" href="#diary" data-tab="diary">
+        <img src="/assets/images/art/2026-12-12_yellow-toy-block.png" alt="Journal block">
+        <span>Journal</span>
+      </a>
 
-      <nav class="carousel-track" aria-label="Main arcade carousel">
-        <a href="#home" data-tab="home" class="active-tab">♥ HOME</a>
-        <a href="#shop" data-tab="shop">✦ SHOP</a>
-        <a href="#art" data-tab="art">★ ART</a>
-        <a href="#diary" data-tab="diary">✎ DIARY</a>
-      </nav>
+      <a class="toy-block-link" href="#shop" data-tab="shop">
+        <img src="/assets/images/art/2026-12-12_blue-toy-block.png" alt="Shop block">
+        <span>Shop</span>
+      </a>
+    </nav>
 
-      <button type="button" id="carousel-next" class="carousel-arrow" aria-label="Next tab">▶</button>
-    </div>
-  </div>
-
-    <div class="rhythm-meter-box">
-      <div class="rhythm-beats" id="rhythm-beats-right">
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-        <span class="beat-pip"></span>
-      </div>
-    </div>
-  </header>
-
-  <!-- ==================== MAIN 100VH PLAYGROUND + STREAM HUD ==================== -->
-  <div class="playground-grid">
-    <main id="scroll-area">
-      <!-- HOME SECTION -->
+    <main class="main-content" id="scroll-area">
       <section id="home" class="page-section active">
-        <!-- ==================== RGBY EVENT TICKET ABOVE CENTER RING ==================== -->
-        <div class="event-ticket-stage" aria-label="Upcoming Events Ticket">
-          <div class="rgby-ticket">
-            <div class="rgby-ticket-main">
-              <div class="rgby-ticket-topstrip">
-                <span>★ ADMIT ONE</span>
-                <span id="ticket-status-badge" class="rgby-status-pill">ATTENDING</span>
-              </div>
-
-              <div class="rgby-ticket-body">
-                <img id="ticket-img" class="rgby-ticket-thumb" src="assets/images/camera/Snapchat-1189827729.jpg" alt="Event preview">
-
-                <div class="rgby-ticket-meta">
-                  <h2 id="ticket-name" class="rgby-ticket-title">Santa Ana Night Market</h2>
-                  <ul class="rgby-ticket-details">
-                    <li><strong>DATE:</strong> <span id="ticket-date">Dec 19, 2026</span></li>
-                    <li><strong>LOC:</strong> <span id="ticket-location">Santa Ana, CA</span></li>
-                    <li><strong>TIME:</strong> <span id="ticket-time">Evening / Night Market</span></li>
-                  </ul>
-                  <p id="ticket-desc" class="rgby-ticket-desc">Next up! Hunting thrifted props, testing table vibes, and soaking in the night market energy.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Perforated Coupon / Carousel Stub -->
-            <div class="rgby-ticket-stub">
-              <div class="rgby-coupon-box">
-                <span class="rgby-coupon-tag">✦ SITE VISITOR COUPON</span>
-                <span id="ticket-coupon-text">Mention SUGARHYPERDOSE / show this ticket for a site-visitor discount!</span>
-                <span id="ticket-coupon-code" class="rgby-coupon-code">CODE: BIGTOP10</span>
-              </div>
-
-              <div class="rgby-ticket-nav">
-                <button type="button" id="ticket-prev" class="mini-arrow-btn" aria-label="Previous event ticket">◀</button>
-                <span id="ticket-counter">1 / 3</span>
-                <button type="button" id="ticket-next" class="mini-arrow-btn" aria-label="Next event ticket">▶</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="center-ring-stage">
-          <div class="ring-mascot-column">
-            <!-- QUOTE FROM YOU ABOVE MARIO -->
-            <blockquote class="ring-quote-slot ring-quote-top" id="my-quote-box">
-              “Color is so important to me because at some point, I never thought I'd see it again.”
-              <cite class="ring-quote-cite">— SUGARHYPERDOSE</cite>
-            </blockquote>
-
-            <img id="hero-sugar-img" class="hero-mascot" src="assets/images/art/2026-11-30_clown-mario.png" alt="Sugar" title="Poke Sugar for +1 Combo!">
-
-            <!-- SHOW / CLOWN QUOTE BELOW MARIO -->
-            <blockquote class="ring-quote-slot ring-quote-bottom" id="show-clown-quote-box">
-              <div>
-                <span id="show-clown-quote-text">“Welcome back, my meowing milkmaids!”</span>
-                <cite class="ring-quote-cite" id="show-clown-quote-cite">— Caine (TADC)</cite>
-              </div>
-              <div class="ring-quote-controls">
-                <button type="button" id="quote-prev" class="mini-arrow-btn" aria-label="Previous quote">◀</button>
-                <button type="button" id="quote-next" class="mini-arrow-btn" aria-label="Next quote">▶</button>
-              </div>
-            </blockquote>
-          </div>
-
-          <div class="ring-controls-column">
-            <div class="ring-content-flow">
-              <p>Welcome to the ring! Right now I am deep in TADC brainrot, The Freak Circus, and Your Boyfriend games while digging through thrift racks and putting together my artist alley table boards. Everything on this page is a work in progress :)</p>
-
-              <p>When I need a break from stuff, I usually fall back on comfort games like Mario Wii and Mario Galaxy or hunt for weird little trinkets I can turn into display props.</p>
-            </div>
-          </div>
-        </div>
+        <div class="room-dialog" id="room-dialog" role="button" tabindex="0" aria-label="Room status dialog — click for next message">
+  <p class="dialog-text">
+    <span id="room-dialog-text"></span><span class="dialog-cursor">▼</span>
+  </p>
+</div>
       </section>
 
-      <!-- ART SECTION -->
       <section id="art" class="page-section">
-        <div id="art-grid"></div>
+        <h2>Art</h2>
+        <p>Drawings, booth board ideas, and random sketches go here.</p>
       </section>
 
-      <!-- DIARY SECTION -->
       <section id="diary" class="page-section">
-        <div id="diary-board"></div>
+        <h2>Journal</h2>
+        <p>Brainrot thoughts, thrifting updates, and event notes.</p>
       </section>
 
-      <!-- SHOP SECTION -->
       <section id="shop" class="page-section">
-        <div class="shop-cat-bar">
-          <button type="button" class="shop-cat-btn active" data-category="all">ALL</button>
-          <button type="button" class="shop-cat-btn" data-category="posters">POSTERS</button>
-          <button type="button" class="shop-cat-btn" data-category="stickers">STICKERS</button>
-          <button type="button" class="shop-cat-btn" data-category="charms">CHARMS</button>
-          <button type="button" class="shop-cat-btn" data-category="other">OTHER</button>
-        </div>
-
-        <div id="shop-grid"></div>
+        <h2>Shop</h2>
+        <p>Prints, stickers, charms, and table stuff.</p>
       </section>
     </main>
-
-    <!-- RIGHT STREAM / DS WIDGET SIDEBAR -->
-    <aside class="side-hud">
-      <!-- 3 RECENT/LATEST CARDS MOVED TO RIGHT SIDEBAR CAROUSEL -->
-        <div class="newest-grid">
-          <div class="newest-card box-pink recent-slide active" data-recent-slide="0">
-            <span class="newest-label">★ NEWEST ART</span>
-            <img id="newest-art-img" src="" alt="Newest art">
-          </div>
-
-          <div class="newest-card box-blue recent-slide" data-recent-slide="1">
-            <span class="newest-label">✦ NEWEST SHOP ITEM</span>
-          </div>
-
-          <div class="newest-card box-yellow recent-slide" data-recent-slide="2">
-            <span class="newest-label">✎ NEWEST DIARY</span>
-            <div id="newest-diary-title" class="card-title">loading...</div>
-            <p id="newest-diary-desc" style="margin: 0;"></p>
-          </div>
-        </div>
-
-        <div class="recent-carousel-nav" style="display: flex; width: 100%;">
-          <button type="button" id="recent-prev" class="mini-arrow-btn" aria-label="Previous latest item" style="flex: 1;">◀</button>
-          <button type="button" id="recent-next" class="mini-arrow-btn" aria-label="Next latest item" style="flex: 1;">▶</button>
-        </div>
-
-      <div class="hud-widget">
-        <div class="hud-widget-title">
-          <span>♪ JUKEBOX DECK</span>
-        </div>
-        <div id="mp-title">1. Attack of the Killer Queen</div>
-        <div class="mp-controls">
-          <button type="button" id="mp-prev">◀◀</button>
-          <button type="button" id="mp-play">▶</button>
-          <button type="button" id="mp-next">▶▶</button>
-        </div>
-        <input type="range" id="mp-seek" min="0" max="100" value="0">
-        <div id="mp-time">0:00 / 0:00</div>
-        <audio id="mp-audio"></audio>
-
-        <div id="mp-drawer">
-          <ul id="mp-tracklist"></ul>
-        </div>
-      </div>
-    </aside>
   </div>
 
-  <!-- ==================== ART LIGHTBOX MODAL ==================== -->
-  <div id="art-lightbox" class="modal-backdrop" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <img id="lb-img" src="" alt="">
-      <h2 id="lb-title" style="margin:0 0 4px; font-family:'DS',sans-serif;"></h2>
-      <div id="lb-date" style="color:var(--purple); margin-bottom:8px;"></div>
-      <p id="lb-desc" style="margin:0 0 8px;"></p>
-      <div id="lb-music" style="color:var(--blue); margin-bottom:10px;"></div>
-      <a id="lb-kofi" href="https://ko-fi.com/sugarhyperdose" target="_blank" rel="noopener noreferrer" hidden class="shop-btn">SUPPORT ON KO-FI ♥</a>
-      <div class="lb-controls">
-        <button type="button" id="lb-prev" class="toy-btn btn-yellow">◀ PREV</button>
-        <button type="button" id="lb-close" class="toy-btn btn-red">CLOSE ✕</button>
-        <button type="button" id="lb-next" class="toy-btn btn-green">NEXT ▶</button>
-      </div>
-    </div>
+<div class="room-stage">
+  <img id="room-bg" class="room-bg" src="/assets/images/art/bg.png" alt="Sugar's room">
+  <img id="sugar-day-anim" class="sugar-anim" src="/assets/images/art/sugar-busy.gif" alt="Sugar working at the computer">
+  <img id="sugar-noticed-anim" class="sugar-noticed" src="/assets/images/art/sugar-notice.gif" alt="Sugar noticing you">
+  <img id="sugar-surprised-sprite" class="sugar-vn-full" src="/assets/images/art/sugar-surprised.png" alt="Sugar looking surprised">
+
+  <div class="monitor-backdrop" id="monitor-backdrop"></div>
+
+  <div class="monitor-hotspot" id="monitor-hotspot" role="button" tabindex="0" aria-label="Zoom into desktop monitor">
+    <img class="monitor-zoom-art" src="/assets/images/art/monitor.png" alt="Zoomed desktop monitor">
+    <button type="button" class="monitor-close-btn" id="monitor-close-btn" aria-label="Back to room">✕</button>
   </div>
+</div>
 
-  <!-- ==================== DIARY MODAL ==================== -->
-  <div id="diary-modal" class="modal-backdrop" role="dialog" aria-modal="true">
-    <div class="modal-card">
-      <div style="display:flex; justify-content:space-between; gap:10px; margin-bottom:8px;">
-        <span id="dm-tag" class="stub-tag"></span>
-        <span id="dm-date" style="color:var(--purple);"></span>
-      </div>
-      <h2 id="dm-title" style="margin:0 0 12px; font-family:'DS',sans-serif;"></h2>
-      <div id="dm-body"></div>
-      <div style="margin-top:16px; text-align:right;">
-        <button type="button" id="dm-close" class="toy-btn btn-red">CLOSE ✕</button>
-      </div>
-    </div>
+  <!-- Zoomed-in close-up monitor view -->
+  <div class="monitor-zoom-backdrop" id="monitor-zoom-backdrop" aria-hidden="true"></div>
+  <div class="monitor-zoom-modal" id="monitor-zoom-modal" role="dialog" aria-label="Zoomed desktop monitor">
+    <button type="button" class="monitor-zoom-close" id="monitor-zoom-close" aria-label="Back to room">✕</button>
+    <img class="monitor-zoom-screen" src="/assets/images/art/monitor.png" alt="Zoomed-in monitor screen">
   </div>
-
-  <script src="/script.js"></script>
-  <script>
-    (() => {
-      const showAndClownQuotes = [
-        { text: "“Welcome back, my meowing milkmaids!”", cite: "— Caine (TADC)" },
-        { text: "“Here, have guns. I don't care anymore.”", cite: "— Caine (TADC)" },
-        { text: "“Kris Get The Banana.”", cite: "— Queen (DR)" },
-        { text: "“WHO KEEPS SPINNING THE WORLD AROUND?”", cite: "— Jevil (DR)" },
-        { text: "“Aw yeeeah! My dad's a CASTLE now!”", cite: "— Bowser Jr. (SMWonder)" }
-      ];
-
-      const quoteTextEl = document.getElementById('show-clown-quote-text');
-      const quoteCiteEl = document.getElementById('show-clown-quote-cite');
-      const prevBtn = document.getElementById('quote-prev');
-      const nextBtn = document.getElementById('quote-next');
-      let quoteIndex = 0;
-
-      function renderQuote(idx) {
-        quoteIndex = (idx + showAndClownQuotes.length) % showAndClownQuotes.length;
-        const q = showAndClownQuotes[quoteIndex];
-        if (quoteTextEl) quoteTextEl.textContent = q.text;
-        if (quoteCiteEl) quoteCiteEl.textContent = q.cite;
-      }
-
-      if (prevBtn) prevBtn.addEventListener('click', () => renderQuote(quoteIndex - 1));
-      if (nextBtn) nextBtn.addEventListener('click', () => renderQuote(quoteIndex + 1));
-    })();
-  </script>
-  <script>
-    (() => {
-      const fallbackEvents = [
-        {
-          id: "santa-ana-night-market",
-          status: "ATTENDING",
-          name: "Santa Ana Night Market",
-          date: "Dec 19, 2026",
-          location: "Santa Ana, CA",
-          time: "Evening / Night Market",
-          desc: "Next up! Hunting thrifted props, testing table vibes, and soaking in the night market energy.",
-          img: "assets/images/camera/Snapchat-1189827729.jpg",
-          couponCode: "BIGTOP10",
-          couponText: "Mention SUGARHYPERDOSE / show this ticket for a site-visitor discount!"
-        },
-        {
-          id: "pasadena-comic-con-2027",
-          status: "PENDING",
-          name: "Pasadena Comic Convention and Toy Show",
-          date: "Jan 24, 2027",
-          location: "Pasadena Convention Center, Pasadena, CA",
-          time: "Doors 9:00 AM / GA 10:00 AM – 5:00 PM",
-          desc: "Pending table/con plans—getting display boards and prints dialed in first.",
-          img: "assets/images/art/2026-11-08_sugar.png",
-          couponCode: "BIGTOP10",
-          couponText: "Site-visitor discount if I make it to the floor—ask at the table!"
-        },
-        {
-          id: "pogo-tour-la-2027",
-          status: "ATTENDING",
-          name: "Pokémon GO Tour: Alola – Los Angeles",
-          date: "Feb 19–21, 2027",
-          location: "Rose Bowl Stadium & Brookside Golf Course, Los Angeles, CA",
-          time: "9:00 AM – 5:00 PM PST",
-          desc: "Alola tour weekend! Grinding shinies, trading, and bringing extra clown/kidcore charm energy.",
-          img: "assets/images/art/2026-11-30_clown-mario.png",
-          couponCode: "BIGTOP10",
-          couponText: "Spot me out & about with this ticket for a site-visitor treat/discount!"
-        }
-      ];
-
-      let eventsList = fallbackEvents.slice();
-      let ticketIdx = 0;
-
-      const statusBadge = document.getElementById('ticket-status-badge');
-      const imgEl = document.getElementById('ticket-img');
-      const nameEl = document.getElementById('ticket-name');
-      const dateEl = document.getElementById('ticket-date');
-      const locEl = document.getElementById('ticket-location');
-      const timeEl = document.getElementById('ticket-time');
-      const descEl = document.getElementById('ticket-desc');
-      const couponTextEl = document.getElementById('ticket-coupon-text');
-      const couponCodeEl = document.getElementById('ticket-coupon-code');
-      const counterEl = document.getElementById('ticket-counter');
-      const prevBtn = document.getElementById('ticket-prev');
-      const nextBtn = document.getElementById('ticket-next');
-
-      function renderTicket(idx) {
-        if (!eventsList.length) return;
-        ticketIdx = (idx + eventsList.length) % eventsList.length;
-        const ev = eventsList[ticketIdx];
-
-        const status = String(ev.status || 'ATTENDING').toUpperCase();
-        if (statusBadge) {
-          statusBadge.textContent = status;
-          statusBadge.classList.toggle('is-pending', status.includes('PEND'));
-        }
-        if (imgEl && ev.img) {
-          imgEl.src = ev.img;
-          imgEl.alt = `${ev.name || 'Event'} preview`;
-        }
-        if (nameEl) nameEl.textContent = ev.name || '';
-        if (dateEl) dateEl.textContent = ev.date || '';
-        if (locEl) locEl.textContent = ev.location || '';
-        if (timeEl) timeEl.textContent = ev.time || '';
-        if (descEl) descEl.textContent = ev.desc || '';
-        if (couponTextEl) couponTextEl.textContent = ev.couponText || 'Show this ticket for a site-visitor discount!';
-        if (couponCodeEl) couponCodeEl.textContent = `CODE: ${ev.couponCode || 'BIGTOP10'}`;
-        if (counterEl) counterEl.textContent = `${ticketIdx + 1} / ${eventsList.length}`;
-      }
-
-      if (prevBtn) prevBtn.addEventListener('click', () => renderTicket(ticketIdx - 1));
-      if (nextBtn) nextBtn.addEventListener('click', () => renderTicket(ticketIdx + 1));
-
-      renderTicket(0);
-
-      fetch(`events.json?t=${Date.now()}`)
-        .then(res => (res.ok ? res.json() : null))
-        .then(data => {
-          if (Array.isArray(data) && data.length) {
-            eventsList = data;
-            renderTicket(0);
-          }
-        })
-        .catch(() => {
-          // Keep fallbackEvents if events.json is not present yet
-        });
-    })();
-  </script>
-  <script src='https://storage.ko-fi.com/cdn/scripts/overlay-widget.js'></script>
-  <script>
-    if (window.kofiWidgetOverlay) {
-      kofiWidgetOverlay.draw('sugarhyperdose', {
-        'type': 'floating-chat',
-        'floating-chat.donateButton.text': 'Support me',
-        'floating-chat.donateButton.background-color': '#00b9fe',
-        'floating-chat.donateButton.text-color': '#fff'
-      });
-    }
-  </script>
 </body>
-
 </html>
