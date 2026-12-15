@@ -17,7 +17,7 @@
   --stage-h: max(63.5742vw, 100vh);
 }
 
-body {
+body {word-spacing: 7px;
   margin: 0;
   min-height: 100vh;
   overflow: hidden;
@@ -441,7 +441,7 @@ body.art-mode .main-content {
   --book-cover: red;
   --book-accent: var(--book-cover);
   --book-ink: #18181b;
-  --book-bg: url("/assets/images/art/red-book-bg.png");
+  --book-bg: url("/assets/images/art/2026-12-14_red-book-bg.png");
 
   position: relative;
   top: 50%;
@@ -472,7 +472,7 @@ body.art-mode .main-content {
   --book-cover: #0284c7;
   --book-cover-dark: #075985;
   --book-accent: var(--book-cover);
-  --book-bg: url("/assets/images/art/blue-book-bg.png");
+  --book-bg: url("/assets/images/art/2026-12-14_blue-book-bg.png");
 }
 
 .book-viewer[hidden] {
@@ -568,12 +568,14 @@ body.art-mode .main-content {
   padding-bottom: 4px;
   border-bottom: 2px dashed rgba(43, 29, 22, 0.35);
   font-size: xxx-large;
+  word-wrap: break-word;
 }
 
 .journal-entry-desc {
   margin: 4px 0;
-  font-size: x-large;
   line-height: 1.45;
+  font-size: x-large;
+  white-space: pre-line;
 }
 
 .journal-entry-music,

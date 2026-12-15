@@ -274,10 +274,10 @@ const DAYTIME_IDLE_LINES = [
 ];
 
 const VN_SPRITES = {
-    surprised: '/assets/images/art/sugar-surprised.png',
-    worried: '/assets/images/art/sugar-worried.png',
-    contemplative: '/assets/images/art/sugar-contemplative.png',
-    excited: '/assets/images/art/sugar-excited.gif'
+    surprised: '/assets/images/art/2026-12-13_sugar-surprised.png',
+    worried: '/assets/images/art/2026-12-13_sugar-worried.png',
+    contemplative: '/assets/images/art/2026-12-13_sugar-contemplative.png',
+    excited: '/assets/images/art/2026-12-13_sugar-excited.gif'
 };
 
 Object.values(VN_SPRITES).forEach((src) => {
@@ -417,8 +417,8 @@ if (roomDialogBox) {
 
 const roomBgImg = document.getElementById('room-bg');
 
-const DAY_BG = '/assets/images/art/bg.png';
-const NIGHT_BG = '/assets/images/art/bg-night.png';
+const DAY_BG = '/assets/images/art/2026-12-13_home-bg.png';
+const NIGHT_BG = '/assets/images/art/2026-12-13_home-bg-night.png';
 
 let lastNightState = null;
 
