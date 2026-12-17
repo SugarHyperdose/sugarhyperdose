@@ -95,22 +95,30 @@ function updateNewestArtCard() {
 }
 
 const tracks = [
-    { title: "Attack of the Killer Queen", src: "assets/audio/music/Attack of the Killer Queen.mp3" },
-    { title: "Circus", src: "assets/audio/music/Circus.mp3" },
-    { title: "DOGWALK", src: "assets/audio/music/DOGWALK.mp3" },
-    { title: "Evil Clown Music", src: "assets/audio/music/Evil Clown Music.mp3" },
-    { title: "The Ringleader (Fizzarolli's Show)", src: "assets/audio/music/The Ringleader (Fizzarolli's Show).mp3" },
-    { title: "glitter ✩‧₊˚", src: "assets/audio/music/glitter ✩‧₊˚.mp3" },
-    { title: "Go Kitty Go !", src: "assets/audio/music/Go Kitty Go !.mp3" },
-    { title: "INTERNET ANGEL", src: "assets/audio/music/INTERNET ANGEL.mp3" },
-    { title: "JACKIE'S BOX", src: "assets/audio/music/JACKIE'S BOX.mp3" },
-    { title: "jax toy but its an actual (clean) song", src: "assets/audio/music/jax toy but its an actual (clean) song.mp3" },
-    { title: "Let's Go Gambling!", src: "assets/audio/music/Let's Go Gambling!.mp3" },
-    { title: "Paparazzi Murder Party", src: "assets/audio/music/Paparazzi Murder Party.mp3" },
-    { title: "Peanut or Done？", src: "assets/audio/music/Peanut or Done？.mp3" },
-    { title: "Static ft. Hatsune Miku", src: "assets/audio/music/Static ft. Hatsune Miku.mp3" },
-    { title: "Still My Call, Fools", src: "assets/audio/music/Still My Call, Fools.mp3" },
-    { title: "you are an idiot!", src: "assets/audio/music/you are an idiot!.mp3" },
+    {
+        title: "Attack of the Killer Queen",
+        artist: "Toby Fox",
+        cover: "/assets/images/not-mine/dr.jpg",
+        supportUrl: "https://tobyfox.bandcamp.com/",
+        supportLabel: "support artist ↗",
+        src: "assets/audio/music/Attack of the Killer Queen.mp3"
+    },
+    {
+        title: "Circus",
+        artist: "Britney Spears",
+        cover: "/assets/images/not-mine/bs.png",
+        supportUrl: "https://www.instagram.com/britneyspears/?hl=en",
+        supportLabel: "support artist ↗",
+        src: "assets/audio/music/Circus.mp3"
+    },
+    {
+        title: "DOGWALK",
+        artist: "Creep-P",
+        cover: "/assets/images/not-mine/dogwalk.jpg",
+        supportUrl: "https://soundcloud.com/itscreepp",
+        supportLabel: "support artist ↗",
+        src: "assets/audio/music/DOGWALK.mp3"
+    }
 ];
 
 const audio = document.getElementById('mp-audio');
@@ -218,15 +226,33 @@ const monitorHotspot = document.getElementById('monitor-hotspot');
 const monitorBackdrop = document.getElementById('monitor-backdrop');
 const monitorCloseBtn = document.getElementById('monitor-close-btn');
 
+const monitorBootImg = document.querySelector('.monitor-loading-gif');
+let monitorBootTimer = null;
+
 function openMonitorView() {
     if (!monitorHotspot) return;
+    clearTimeout(monitorBootTimer);
+
+    if (monitorBootImg) {
+        const gifSrc = monitorBootImg.getAttribute('src');
+        monitorBootImg.setAttribute('src', '');
+        monitorBootImg.setAttribute('src', gifSrc);
+    }
+
+    monitorHotspot.classList.remove('is-booted');
     monitorHotspot.classList.add('zoomed');
     if (monitorBackdrop) monitorBackdrop.classList.add('open');
+
+    // Change 1400 (ms) to match your loading GIF's length
+    monitorBootTimer = setTimeout(() => {
+        monitorHotspot.classList.add('is-booted');
+    }, 1400);
 }
 
 function closeMonitorView() {
     if (!monitorHotspot) return;
-    monitorHotspot.classList.remove('zoomed');
+    clearTimeout(monitorBootTimer);
+    monitorHotspot.classList.remove('zoomed', 'is-booted');
     if (monitorBackdrop) monitorBackdrop.classList.remove('open');
 }
 
@@ -263,6 +289,47 @@ window.addEventListener('keydown', (e) => {
     }
 });
 
+const desktopGrid = document.getElementById('monitor-desktop-grid');
+
+if (desktopGrid) {
+    desktopGrid.addEventListener('click', (e) => {
+        const iconBtn = e.target.closest('.desktop-icon');
+        if (!iconBtn) return;
+
+        e.stopPropagation();
+        const app = iconBtn.dataset.app;
+
+        if (app === 'art') {
+            closeMonitorView();
+            window.location.hash = 'art';
+            showSection('art');
+        } else if (app === 'settings') {
+            // TODO: hook up settings window later
+            return;
+        }
+    });
+}
+
+if (desktopGrid) {
+    desktopGrid.addEventListener('click', (e) => {
+        const iconBtn = e.target.closest('.desktop-icon');
+        if (!iconBtn) return;
+
+        e.stopPropagation();
+        const app = iconBtn.dataset.app;
+
+        if (app === 'art') {
+            closeMonitorView();
+            window.location.hash = 'art';
+            showSection('art');
+        } else if (app === 'music') {
+            openMoosicWindow();
+        } else if (app === 'settings') {
+            return;
+        }
+    });
+}
+
 const roomDialogBox = document.getElementById('room-dialog');
 const roomDialogText = document.getElementById('room-dialog-text');
 const surprisedSpriteEl = document.getElementById('sugar-surprised-sprite');
@@ -274,6 +341,7 @@ const DAYTIME_IDLE_LINES = [
 ];
 
 const VN_SPRITES = {
+    happy: '/assets/images/art/2026-12-14_sugar-happy.png',
     surprised: '/assets/images/art/2026-12-13_sugar-surprised.png',
     worried: '/assets/images/art/2026-12-13_sugar-worried.png',
     contemplative: '/assets/images/art/2026-12-13_sugar-contemplative.png',
@@ -297,7 +365,7 @@ const SUGAR_VN_STEPS = [
     { text: "Maybe... Give or take... Within a month?", sprite: 'worried' },
     { text: "Coding takes some time.", sprite: 'worried' },
     { text: "But feel free to bookmark my page on Neocities to keep up with all the new stuff coming in!", sprite: 'excited' },
-    { text: "See ya later!", sprite: 'contemplative' }
+    { text: "See ya later!", sprite: 'happy' }
 ];
 
 const NIGHTTIME_ROOM_LINES = [
@@ -498,7 +566,6 @@ const bookViewerClose = document.getElementById('book-viewer-close');
 
 const journalSpread = document.getElementById('journal-spread');
 const journalArtImg = document.getElementById('journal-art-img');
-const journalPageNum = document.getElementById('journal-page-num');
 const journalEntryTitle = document.getElementById('journal-entry-title');
 const journalEntryDate = document.getElementById('journal-entry-date');
 const journalEntryDesc = document.getElementById('journal-entry-desc');
@@ -522,7 +589,6 @@ function applyJournalContent(index) {
             journalArtImg.removeAttribute('src');
             journalArtImg.style.display = 'none';
         }
-        if (journalPageNum) journalPageNum.textContent = 'pg. 0';
         if (journalEntryTitle) journalEntryTitle.textContent = 'empty sketchbook!';
         if (journalEntryDate) journalEntryDate.textContent = '';
         if (journalEntryDesc) journalEntryDesc.textContent = 'no pages added to this book yet.';
@@ -547,7 +613,6 @@ function applyJournalContent(index) {
         journalArtImg.src = `/assets/images/art/${piece.file}`;
         journalArtImg.alt = title;
     }
-    if (journalPageNum) journalPageNum.textContent = `pg. ${activePageIndex + 1}`;
     if (journalEntryTitle) journalEntryTitle.textContent = title;
     if (journalEntryDate) journalEntryDate.textContent = dateText;
     if (journalEntryDesc) {
@@ -649,3 +714,222 @@ window.addEventListener('keydown', (e) => {
         renderJournalPage(activePageIndex + 1, 1);
     }
 });
+const moosicWindow = document.getElementById('moosic-window');
+const moosicTitlebar = document.getElementById('moosic-titlebar');
+const moosicCloseBtn = document.getElementById('moosic-close-btn');
+const screenOverlay = document.getElementById('monitor-screen-overlay');
+
+const moosicCardGridEl = document.getElementById('moosic-card-grid');
+const moosicPlayBtn = document.getElementById('moosic-play');
+const moosicPrevBtn = document.getElementById('moosic-prev');
+const moosicNextBtn = document.getElementById('moosic-next');
+const moosicTitleEl = document.getElementById('moosic-title');
+const moosicArtistEl = document.getElementById('moosic-artist');
+const moosicSupportEl = document.getElementById('moosic-support');
+const moosicSeekEl = document.getElementById('moosic-seek');
+const moosicTimeCurEl = document.getElementById('moosic-time-cur');
+const moosicTimeDurEl = document.getElementById('moosic-time-dur');
+
+function renderMoosicCards() {
+    if (!moosicCardGridEl) return;
+    moosicCardGridEl.innerHTML = '';
+
+    tracks.forEach((t, i) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = `moosic-card${i === trackIndex ? ' is-active' : ''}`;
+
+        const img = document.createElement('img');
+        img.className = 'moosic-card-art';
+        img.src = t.cover || '/assets/images/art/2026-12-16_moosic-disc.png';
+        img.alt = t.title || 'Track cover';
+        img.addEventListener('error', () => {
+            img.src = '/assets/images/art/2026-12-16_moosic-disc.png';
+        }, { once: true });
+
+        const title = document.createElement('span');
+        title.className = 'moosic-card-title';
+        title.textContent = t.title || `Track ${i + 1}`;
+
+        const artist = document.createElement('span');
+        artist.className = 'moosic-card-artist';
+        artist.textContent = t.artist || 'unknown artist';
+
+        card.append(img, title, artist);
+        card.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (audio) {
+                loadTrack(i, true);
+            } else {
+                trackIndex = i;
+            }
+            syncMoosicUi();
+        });
+
+        moosicCardGridEl.appendChild(card);
+    });
+}
+
+function syncMoosicUi() {
+    const current = tracks[trackIndex];
+    const playing = Boolean(audio && !audio.paused);
+
+    if (moosicWindow) {
+        moosicWindow.classList.toggle('is-playing', playing);
+    }
+
+    if (current) {
+        if (moosicTitleEl) {
+            moosicTitleEl.textContent = formatTrackLabel(current, trackIndex);
+        }
+        if (moosicArtistEl) {
+            moosicArtistEl.textContent = current.artist || 'unknown artist';
+        }
+        if (moosicSupportEl) {
+            if (current.supportUrl) {
+                moosicSupportEl.href = current.supportUrl;
+                moosicSupportEl.textContent = current.supportLabel || 'support ↗';
+                moosicSupportEl.setAttribute('aria-disabled', 'false');
+            } else {
+                moosicSupportEl.href = '#';
+                moosicSupportEl.textContent = 'no link yet';
+                moosicSupportEl.setAttribute('aria-disabled', 'true');
+            }
+        }
+    }
+
+    if (moosicPlayBtn) {
+        moosicPlayBtn.textContent = playing ? '⏸' : '▶';
+    }
+
+    renderMoosicCards();
+}
+
+function openMoosicWindow() {
+    if (!moosicWindow) return;
+    moosicWindow.hidden = false;
+    syncMoosicUi();
+}
+
+function closeMoosicWindow() {
+    if (!moosicWindow) return;
+    moosicWindow.hidden = true;
+}
+
+moosicCloseBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeMoosicWindow();
+});
+
+moosicPlayBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (!audio) return;
+    if (audio.paused) {
+        audio.play().catch(() => { });
+    } else {
+        audio.pause();
+    }
+    syncMoosicUi();
+});
+
+moosicPrevBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (audio) {
+        loadTrack(trackIndex - 1, !audio.paused);
+    } else {
+        trackIndex = (trackIndex - 1 + tracks.length) % tracks.length;
+    }
+    syncMoosicUi();
+});
+
+moosicNextBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (audio) {
+        loadTrack(trackIndex + 1, !audio.paused);
+    } else {
+        trackIndex = (trackIndex + 1) % tracks.length;
+    }
+    syncMoosicUi();
+});
+
+audio?.addEventListener('play', syncMoosicUi);
+audio?.addEventListener('pause', syncMoosicUi);
+audio?.addEventListener('loadedmetadata', syncMoosicUi);
+audio?.addEventListener('timeupdate', () => {
+    if (!audio.duration) return;
+    if (moosicSeekEl) {
+        moosicSeekEl.value = (audio.currentTime / audio.duration) * 100;
+    }
+    if (moosicTimeCurEl) moosicTimeCurEl.textContent = formatTime(audio.currentTime);
+    if (moosicTimeDurEl) moosicTimeDurEl.textContent = formatTime(audio.duration);
+});
+
+moosicSeekEl?.addEventListener('input', (e) => {
+    e.stopPropagation();
+    if (audio && audio.duration) {
+        audio.currentTime = (moosicSeekEl.value / 100) * audio.duration;
+    }
+});
+
+let dragState = null;
+
+moosicTitlebar?.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('.window-close-btn')) return;
+    if (!moosicWindow || !screenOverlay) return;
+    e.stopPropagation();
+
+    const winRect = moosicWindow.getBoundingClientRect();
+    const overlayRect = screenOverlay.getBoundingClientRect();
+
+    dragState = {
+        offsetX: e.clientX - winRect.left,
+        offsetY: e.clientY - winRect.top,
+        overlayLeft: overlayRect.left,
+        overlayTop: overlayRect.top,
+        maxLeft: Math.max(0, overlayRect.width - winRect.width),
+        maxTop: Math.max(0, overlayRect.height - winRect.height - 48)
+    };
+
+    moosicTitlebar.setPointerCapture(e.pointerId);
+});
+
+moosicTitlebar?.addEventListener('pointermove', (e) => {
+    if (!dragState || !moosicWindow) return;
+    const rawLeft = e.clientX - dragState.overlayLeft - dragState.offsetX;
+    const rawTop = e.clientY - dragState.overlayTop - dragState.offsetY;
+
+    const clampedLeft = Math.max(0, Math.min(rawLeft, dragState.maxLeft));
+    const clampedTop = Math.max(0, Math.min(rawTop, dragState.maxTop));
+
+    moosicWindow.style.left = `${clampedLeft}px`;
+    moosicWindow.style.top = `${clampedTop}px`;
+});
+
+const endDrag = () => {
+    dragState = null;
+};
+
+moosicTitlebar?.addEventListener('pointerup', endDrag);
+moosicTitlebar?.addEventListener('pointercancel', endDrag);
+
+if (desktopGrid) {
+    desktopGrid.addEventListener('click', (e) => {
+        const iconBtn = e.target.closest('.desktop-icon');
+        if (!iconBtn) return;
+
+        e.stopPropagation();
+        const app = iconBtn.dataset.app;
+
+        if (app === 'art') {
+            closeMonitorView();
+            window.location.hash = 'art';
+            showSection('art');
+        } else if (app === 'music') {
+            openMoosicWindow();
+        } else if (app === 'settings') {
+            return;
+        }
+    });
+}
+
+renderMoosicCards();

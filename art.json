@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-14_sugar-happy.png",
+    "title": "sugar happy",
+    "date": "dec 14, 2026",
+    "desc": ":)",
+    "music": "",
+    "kofi": false
+  },
+  {
     "file": "2026-12-14_red-book-bg.png",
     "title": "red book bg",
     "date": "dec 14, 2026",
@@ -80,18 +88,10 @@
     "kofi": false
   },
   {
-    "file": "2026-12-13_blue-2025-book.png",
-    "title": "blue 2025 book",
+    "file": "2026-12-13_home-bg.png",
+    "title": "home bg",
     "date": "dec 13, 2026",
-    "desc": "I used a blue display book for my art in 2025!",
-    "music": "",
-    "kofi": false
-  },
-  {
-    "file": "2026-12-13_art-shelf.png",
-    "title": "art shelf",
-    "date": "dec 13, 2026",
-    "desc": "My shelf!",
+    "desc": "This took me 9 hours. it felt like 90.",
     "music": "",
     "kofi": false
   },
@@ -104,10 +104,18 @@
     "kofi": false
   },
   {
-    "file": "2026-12-13_home-bg.png",
-    "title": "home bg",
+    "file": "2026-12-13_blue-2025-book.png",
+    "title": "blue 2025 book",
     "date": "dec 13, 2026",
-    "desc": "This took me 9 hours. it felt like 90.",
+    "desc": "I used a blue display book for my art in 2025!",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-12-13_art-shelf.png",
+    "title": "art shelf",
+    "date": "dec 13, 2026",
+    "desc": "My shelf!",
     "music": "",
     "kofi": false
   },
@@ -148,6 +156,14 @@
     "title": "blue toy block",
     "date": "dec 12, 2026",
     "desc": "The shop page button!",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-12-09_drabble.png",
+    "title": "drabble",
+    "date": "dec 09, 2026",
+    "desc": "",
     "music": "",
     "kofi": false
   },
@@ -440,6 +456,14 @@
     "kofi": false
   },
   {
+    "file": "2026-10-29_kat-and-lavender.png",
+    "title": "kat and lavender",
+    "date": "oct 29, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
     "file": "2026-10-25_blacephalon.gif",
     "title": "blacephalon",
     "date": "oct 25, 2026",
@@ -480,6 +504,14 @@
     "kofi": false
   },
   {
+    "file": "2026-10-05_sugar.png",
+    "title": "sugar",
+    "date": "oct 05, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
     "file": "2026-09-16_sugar.png",
     "title": "sugar",
     "date": "sep 16, 2026",
@@ -492,6 +524,774 @@
     "title": "sugar",
     "date": "sep 15, 2026",
     "desc": "Part of the old design I was trying to improve on. I like Jester hats, but I feel like it wasn't exactly Sugar.",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-23_pixel-tablet.png",
+    "title": "pixel tablet",
+    "date": "aug 23, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-23_pixel-shopping-bags.png",
+    "title": "pixel shopping bags",
+    "date": "aug 23, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-23_pixel-semicolon.png",
+    "title": "pixel semicolon",
+    "date": "aug 23, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-23_pixel-kandi.png",
+    "title": "pixel kandi",
+    "date": "aug 23, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-23_pixel-gyaru-eye.png",
+    "title": "pixel gyaru eye",
+    "date": "aug 23, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-19_sugar.gif",
+    "title": "sugar",
+    "date": "aug 19, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-09_steve.png",
+    "title": "steve",
+    "date": "aug 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-05_sugar.gif",
+    "title": "sugar",
+    "date": "aug 05, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-08-03_pomni.png",
+    "title": "pomni",
+    "date": "aug 03, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-31_inkling.gif",
+    "title": "inkling",
+    "date": "jul 31, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-29_sugarhyperdose.png",
+    "title": "sugarhyperdose",
+    "date": "jul 29, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-24_sugar.gif",
+    "title": "sugar",
+    "date": "jul 24, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-20_kris.gif",
+    "title": "kris",
+    "date": "jul 20, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-09_sugar-thinking.gif",
+    "title": "sugar thinking",
+    "date": "jul 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-09_sugar-laughing.gif",
+    "title": "sugar laughing",
+    "date": "jul 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-09_sugar-happy.gif",
+    "title": "sugar happy",
+    "date": "jul 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-09_sugar-gaming.gif",
+    "title": "sugar gaming",
+    "date": "jul 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-09_sugar-disappointed.gif",
+    "title": "sugar disappointed",
+    "date": "jul 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-07-05_sugar.png",
+    "title": "sugar",
+    "date": "jul 05, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-06-26_spray-paint-cans.png",
+    "title": "spray paint cans",
+    "date": "jun 26, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-05-27_jax.png",
+    "title": "jax",
+    "date": "may 27, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-05-27_amy.png",
+    "title": "amy",
+    "date": "may 27, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-16_aria.png",
+    "title": "aria",
+    "date": "apr 16, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-14_autumn.png",
+    "title": "autumn",
+    "date": "apr 14, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-14_astrid.png",
+    "title": "astrid",
+    "date": "apr 14, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-14_aria.png",
+    "title": "aria",
+    "date": "apr 14, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-14_aria-2.png",
+    "title": "aria #2",
+    "date": "apr 14, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-14_april.png",
+    "title": "april",
+    "date": "apr 14, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-09_brat.png",
+    "title": "brat",
+    "date": "apr 09, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-04-01_nexus.png",
+    "title": "nexus",
+    "date": "apr 01, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-29_prism.png",
+    "title": "prism",
+    "date": "mar 29, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-21_enzo.png",
+    "title": "enzo",
+    "date": "mar 21, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-21_enzo-2.png",
+    "title": "enzo #2",
+    "date": "mar 21, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-18_brat.png",
+    "title": "brat",
+    "date": "mar 18, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-11_lolo.png",
+    "title": "lolo",
+    "date": "mar 11, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-11_chroma-and-lolo.png",
+    "title": "chroma and lolo",
+    "date": "mar 11, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-11_chobei.png",
+    "title": "chobei",
+    "date": "mar 11, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-10_nexus.png",
+    "title": "nexus",
+    "date": "mar 10, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-05_melody-and-xolo.png",
+    "title": "melody and xolo",
+    "date": "mar 05, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-03-03_arrow.png",
+    "title": "arrow",
+    "date": "mar 03, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-02-13_brat.png",
+    "title": "brat",
+    "date": "feb 13, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-02-05_brat.gif",
+    "title": "brat",
+    "date": "feb 05, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-02-04_gene.png",
+    "title": "gene",
+    "date": "feb 04, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-02-04_belle.png",
+    "title": "belle",
+    "date": "feb 04, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-02-01_drabble.png",
+    "title": "drabble",
+    "date": "feb 01, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-01-22_sugarstarluxe.png",
+    "title": "sugarstarluxe",
+    "date": "jan 22, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-01-21_holt-hyde.png",
+    "title": "holt hyde",
+    "date": "jan 21, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-01-16_metal-sonic.gif",
+    "title": "metal sonic",
+    "date": "jan 16, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-01-16_ivory-and-privet.jpg",
+    "title": "ivory and privet",
+    "date": "jan 16, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2026-01-03_unknown.png",
+    "title": "unknown",
+    "date": "jan 03, 2026",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-20_nate.gif",
+    "title": "nate",
+    "date": "dec 20, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-14_lost-silver.gif",
+    "title": "lost silver",
+    "date": "dec 14, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-14_insomnia-silver.gif",
+    "title": "insomnia silver",
+    "date": "dec 14, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-14_glitchy-red.gif",
+    "title": "glitchy red",
+    "date": "dec 14, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-14_blues-tears.gif",
+    "title": "blues tears",
+    "date": "dec 14, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-08_xolo.gif",
+    "title": "xolo",
+    "date": "dec 08, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-12-07_drabble.png",
+    "title": "drabble",
+    "date": "dec 07, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-11-15_thorn.png",
+    "title": "thorn",
+    "date": "nov 15, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-11-15_melody.png",
+    "title": "melody",
+    "date": "nov 15, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-11-15_arrow.png",
+    "title": "arrow",
+    "date": "nov 15, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-10-25_drabble.png",
+    "title": "drabble",
+    "date": "oct 25, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-10-16_settings.png",
+    "title": "settings",
+    "date": "oct 16, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-10-16_post.png",
+    "title": "post",
+    "date": "oct 16, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-10-16_art-palette.png",
+    "title": "art palette",
+    "date": "oct 16, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-28_astrid.gif",
+    "title": "astrid",
+    "date": "aug 28, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-24_nsfu.png",
+    "title": "nsfu",
+    "date": "aug 24, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-23_thorn.gif",
+    "title": "thorn",
+    "date": "aug 23, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-18_silas.png",
+    "title": "silas",
+    "date": "aug 18, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-18_norman.png",
+    "title": "norman",
+    "date": "aug 18, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-15_chroma-and-pane.png",
+    "title": "chroma and pane",
+    "date": "aug 15, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-15_belle.png",
+    "title": "belle",
+    "date": "aug 15, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-08-12_lula.png",
+    "title": "lula",
+    "date": "aug 12, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-07-15_xolo.png",
+    "title": "xolo",
+    "date": "jul 15, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-06-26_xolo.png",
+    "title": "xolo",
+    "date": "jun 26, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-06-26_miasma.png",
+    "title": "miasma",
+    "date": "jun 26, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-06-26_chroma.png",
+    "title": "chroma",
+    "date": "jun 26, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-06-26_arrow.png",
+    "title": "arrow",
+    "date": "jun 26, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-06-03_xolo.png",
+    "title": "xolo",
+    "date": "jun 03, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-04-25_neo-metal-sonic-icon.png",
+    "title": "neo metal sonic icon",
+    "date": "apr 25, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-02-20_mashed-amy.png",
+    "title": "mashed amy",
+    "date": "feb 20, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2025-01-05_xolo.png",
+    "title": "xolo",
+    "date": "jan 05, 2025",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-12-06_star.png",
+    "title": "star",
+    "date": "dec 06, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-11-22_verne.png",
+    "title": "verne",
+    "date": "nov 22, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-11-12_tiara.png",
+    "title": "tiara",
+    "date": "nov 12, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-09-29_mavis.png",
+    "title": "mavis",
+    "date": "sep 29, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-08-17_malyk.png",
+    "title": "malyk",
+    "date": "aug 17, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-08-17_azalea.png",
+    "title": "azalea",
+    "date": "aug 17, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-08-04_star.png",
+    "title": "star",
+    "date": "aug 04, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-06-15_kon-and-yira.png",
+    "title": "kon and yira",
+    "date": "jun 15, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-03-19_haven.png",
+    "title": "haven",
+    "date": "mar 19, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2024-02-24_mark.png",
+    "title": "mark",
+    "date": "feb 24, 2024",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2023-09-28_silas.png",
+    "title": "silas",
+    "date": "sep 28, 2023",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2023-08-05_morty-drabble.png",
+    "title": "morty drabble",
+    "date": "aug 05, 2023",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2023-07-11_horror-sans.png",
+    "title": "horror sans",
+    "date": "jul 11, 2023",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2023-06-27_watcher.png",
+    "title": "watcher",
+    "date": "jun 27, 2023",
+    "desc": "",
+    "music": "",
+    "kofi": false
+  },
+  {
+    "file": "2022-12-13_bunnie.png",
+    "title": "bunnie",
+    "date": "dec 13, 2022",
+    "desc": "",
     "music": "",
     "kofi": false
   }

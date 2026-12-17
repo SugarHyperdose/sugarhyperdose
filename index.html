@@ -58,19 +58,16 @@
     </button>
   </div>
 
-  <div class="book-viewer" id="book-viewer" hidden>
-  <div class="book-viewer-header">
+  <div class="book-viewer" id="book-viewer" hidden>\
     <div class="book-title-group">
     </div>
     <button type="button" id="book-viewer-close">put back</button>
-  </div>
 
   <div class="journal-spread" id="journal-spread">
     <div class="journal-art-pane">
       <img id="journal-art-img" src="" alt="">
     </div>
     <div class="journal-text-pane">
-      <div class="journal-page-num" id="journal-page-num"></div>
       <div class="journal-entry-date" id="journal-entry-date"></div>
       <h3 class="journal-entry-title" id="journal-entry-title"></h3>
       <p class="journal-entry-desc" id="journal-entry-desc"></p>
@@ -111,8 +108,79 @@
 
     <div class="monitor-backdrop" id="monitor-backdrop"></div>
 
-    <div class="monitor-hotspot" id="monitor-hotspot" role="button" tabindex="0" aria-label="Zoom into desktop monitor">
-      <img class="monitor-zoom-art" src="/assets/images/art/2026-12-13_sugars-monitor.png" alt="Zoomed desktop monitor">
+   <div class="monitor-hotspot" id="monitor-hotspot" role="button" tabindex="0" aria-label="Zoom into desktop monitor">
+      <img class="monitor-zoom-art monitor-art-solid" src="/assets/images/art/2026-12-13_sugars-monitor.png" alt="Zoomed desktop monitor">
+      <img class="monitor-zoom-art monitor-art-taskbar" src="/assets/images/art/2026-12-16_sugars-monitor-taskbar.png" alt="">
+      <img class="monitor-zoom-art monitor-art-cutout" src="/assets/images/art/2026-12-16_sugars-monitor-transparent.png" alt="Desktop monitor frame">
+
+      <div class="monitor-screen-overlay" id="monitor-screen-overlay">
+        <div class="monitor-desktop-bg"></div>
+        <img class="monitor-loading-gif" src="/assets/images/art/2026-12-16_sugar-loading.gif" alt="Loading...">
+
+        <div class="monitor-desktop-grid" id="monitor-desktop-grid">
+          <button type="button" class="desktop-icon" data-app="art">
+            <img src="/assets/images/art/2025-10-16_art-palette.png" alt="Art">
+            <span>art.exe</span>
+          </button>
+          <button type="button" class="desktop-icon" data-app="notes">
+            <img src="/assets/images/art/2025-10-16_post.png" alt="Journal">
+            <span>diary.txt</span>
+          </button>
+          <button type="button" class="desktop-icon" data-app="music">
+            <img src="/assets/images/art/2025-10-16_art-palette.png" alt="Moosic">
+            <span>moosic.exe</span>
+          </button>
+          <button type="button" class="desktop-icon" data-app="settings">
+            <img src="/assets/images/art/2025-10-16_settings.png" alt="Settings">
+            <span>settings</span>
+          </button>
+        </div>
+
+        <div class="desktop-window" id="moosic-window" hidden>
+          <div class="window-titlebar" id="moosic-titlebar">
+            <span class="window-title">♪ moosic.exe</span>
+            <button type="button" class="window-close-btn" id="moosic-close-btn" aria-label="Close music window">✕</button>
+          </div>
+
+          <div class="window-body moosic-body">
+            <div class="moosic-card-grid" id="moosic-card-grid"></div>
+
+            <div class="moosic-player-bar">
+              <div class="moosic-now">
+                <img class="moosic-disc" id="moosic-disc" src="/assets/images/art/2026-12-16_record.png" alt="Spinning disc">
+                <div class="moosic-now-text">
+                  <div class="moosic-now-title" id="moosic-title">1. Attack of the Killer Queen</div>
+                  <div class="moosic-now-sub">
+                    <span class="moosic-artist" id="moosic-artist">Toby Fox</span>
+                    <a class="moosic-support-link" id="moosic-support" href="#" target="_blank" rel="noopener noreferrer">support ↗</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="moosic-transport">
+                <div class="moosic-controls">
+                  <button type="button" id="moosic-prev" aria-label="Previous track">⏮</button>
+                  <button type="button" id="moosic-play" aria-label="Play or pause">▶</button>
+                  <button type="button" id="moosic-next" aria-label="Next track">⏭</button>
+                </div>
+                <div class="moosic-scrubber">
+                  <span class="moosic-time" id="moosic-time-cur">0:00</span>
+                  <input type="range" id="moosic-seek" class="moosic-seek" min="0" max="100" value="0" step="0.1" aria-label="Seek track">
+                  <span class="moosic-time" id="moosic-time-dur">0:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="monitor-taskbar" id="monitor-taskbar">
+          <button type="button" class="taskbar-start-btn" id="taskbar-start-btn">★ start</button>
+          <div class="taskbar-tray">
+            <span id="taskbar-clock">12:00 pm</span>
+          </div>
+        </div>
+      </div>
+
       <button type="button" class="monitor-close-btn" id="monitor-close-btn" aria-label="Back to room">✕</button>
     </div>
   </div>
@@ -122,6 +190,7 @@
     <button type="button" class="monitor-zoom-close" id="monitor-zoom-close" aria-label="Back to room">✕</button>
     <img class="monitor-zoom-screen" src="/assets/images/art/2026-12-13_sugars-monitor.png" alt="Zoomed-in monitor screen">
   </div>
+  <audio id="mp-audio" preload="metadata"></audio>
 </body>
 
 </html>
