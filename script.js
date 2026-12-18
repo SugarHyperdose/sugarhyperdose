@@ -99,25 +99,136 @@ const tracks = [
         title: "Attack of the Killer Queen",
         artist: "Toby Fox",
         cover: "/assets/images/not-mine/dr.jpg",
+        cardBg: "cyan",
         supportUrl: "https://tobyfox.bandcamp.com/",
-        supportLabel: "support artist ↗",
+        supportLabel: "support the artist ↗",
         src: "assets/audio/music/Attack of the Killer Queen.mp3"
     },
     {
         title: "Circus",
         artist: "Britney Spears",
         cover: "/assets/images/not-mine/bs.png",
+        cardBg: "red",
         supportUrl: "https://www.instagram.com/britneyspears/?hl=en",
-        supportLabel: "support artist ↗",
+        supportLabel: "support the artist ↗",
         src: "assets/audio/music/Circus.mp3"
     },
     {
         title: "DOGWALK",
         artist: "Creep-P",
         cover: "/assets/images/not-mine/dogwalk.jpg",
+        cardBg: "hotpink",
         supportUrl: "https://soundcloud.com/itscreepp",
-        supportLabel: "support artist ↗",
+        supportLabel: "support the artist ↗",
         src: "assets/audio/music/DOGWALK.mp3"
+    },
+    {
+        title: "Evil Clown Music",
+        artist: "Boogerman The Sequel",
+        cover: "/assets/images/not-mine/ecmbts.jpg",
+        cardBg: "red",
+        supportUrl: "https://soundcloud.com/boogerman-sequel",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Evil Clown Music.mp3"
+    },
+    {
+        title: "Go Kitty Go !",
+        artist: "Jai Castellanos",
+        cover: "/assets/images/not-mine/meow.jpg",
+        cardBg: "lemonchiffon",
+        supportUrl: "https://bolascriollas.bandcamp.com/",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Go Kitty Go !.mp3"
+    },
+    {
+        title: "INTERNET ANGEL",
+        artist: "Aiobahn",
+        cover: "/assets/images/not-mine/ia.jpg",
+        supportUrl: "https://www.aiobahn.net/",
+        cardBg: "hotpink",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/INTERNET ANGEL.mp3"
+    },
+    {
+        title: "JACKIE'S BOX",
+        artist: "Aiobahn",
+        cover: "/assets/images/not-mine/jb.jpg",
+        supportUrl: "https://www.youtube.com/@XTRATUNAMUSIC",
+        cardBg: "red",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/JACKIE'S BOX.mp3"
+    },
+    {
+        title: "Jax Toy",
+        artist: "Jakeneutron, Michael Kovach, and Amanda Hufford",
+        cover: "/assets/images/not-mine/jt.jpg",
+        supportUrl: "https://teamneutron.com/",
+        cardBg: "mediumorchid",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/jax toy but its an actual (clean) song.mp3"
+    },
+    {
+        title: "Let's Go Gambling!",
+        artist: "FEM&M",
+        cover: "/assets/images/not-mine/lgg.jpg",
+        supportUrl: "https://linktr.ee/FEMNM",
+        cardBg: "gold",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Let's Go Gambling!.mp3"
+    },
+    {
+        title: "Peanut or Done？",
+        artist: "Kubz Scouts",
+        cover: "/assets/images/not-mine/pod.jpg",
+        cardBg: "black",
+        cardInk: "white",
+        supportUrl: "https://www.youtube.com/@thekubzscouts",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Peanut or Done？.mp3"
+    },
+    {
+        title: "Static ft. Hatsune Miku",
+        artist: "FLAVOR FOLEY",
+        cover: "/assets/images/not-mine/static.jpg",
+        cardBg: "red",
+        supportUrl: "https://flavorfoley.com/",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Static ft. Hatsune Miku.mp3"
+    },
+    {
+        title: "Still My Call, Fools",
+        artist: "vasalto",
+        cover: "/assets/images/not-mine/smcf.jpg",
+        cardBg: "gold",
+        supportUrl: "https://www.youtube.com/@vasalto",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Still My Call, Fools.mp3"
+    },
+    {
+        title: "The Ringleader (Fizzarolli's Show)",
+        artist: "Adelaide Smyth, CaptainDoofkin, and PARANOiD DJ",
+        cover: "/assets/images/not-mine/trfs.jpg",
+        cardBg: "lime",
+        supportUrl: "https://www.youtube.com/@PARANOiDDJ1",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/The Ringleader (Fizzarolli's Show).mp3"
+    },
+    {
+        title: "THE WORLD REVOLVING",
+        artist: "Toby Fox",
+        cover: "/assets/images/not-mine/drc1.jpg",
+        cardBg: "mediumorchid",
+        supportUrl: "https://tobyfox.bandcamp.com/",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/THE WORLD REVOLVING.mp3"
+    },
+    {
+        title: "you are an idiot!",
+        artist: "oniku1234",
+        cover: "/assets/images/not-mine/yaai.jpg",
+        supportUrl: "https://www.youtube.com/@oniku1234/videos",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/you are an idiot!.mp3"
     }
 ];
 
@@ -738,6 +849,12 @@ function renderMoosicCards() {
         const card = document.createElement('button');
         card.type = 'button';
         card.className = `moosic-card${i === trackIndex ? ' is-active' : ''}`;
+        if (t.cardBg) {
+            card.style.setProperty('--card-bg', t.cardBg);
+        }
+        if (t.cardInk) {
+            card.style.setProperty('--card-ink', t.cardInk);
+        }
 
         const img = document.createElement('img');
         img.className = 'moosic-card-art';
