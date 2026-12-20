@@ -465,17 +465,17 @@ Object.values(VN_SPRITES).forEach((src) => {
 });
 
 const SUGAR_VN_STEPS = [
-    { text: "?! ...oh! shit!!", sprite: null },
+    { text: "?! ...oh!", sprite: null },
     { text: "Hi! Oh my gosh, this place isn't done yet and I don't even have my makeup or my nails on...", sprite: 'surprised' },
-    { text: "I'm so sorry, I'm currently working on getting this place fixed up as fast as possible! I didn't think I'd have any visitors for a while.", sprite: 'worried' },
+    { text: "I'm so sorry, I'm currently working on getting this place fixed up as fast as possible! I have some people coming in to check it out but...", sprite: 'worried' },
     { text: "Well, since you're already here...", sprite: 'contemplative' },
     { text: "Welcome to ★ SugarHyperdose! ★", sprite: 'excited' },
-    { text: "Ummm, there isn't much here right now... I literally JUST uploaded the first draft of my art page...", sprite: 'contemplative' },
-    { text: "Which you can look at by clicking the green toy block with the palette on it!", sprite: 'excited' },
-    { text: "But later on, there should be way more stuff, like a little shop, some of my favorite music...", sprite: 'contemplative' },
-    { text: "Maybe... Give or take... Within a month?", sprite: 'worried' },
+    { text: "Ummm, I'm still working on things. Mostly the journal page... I have no idea what to do with it, to be honest.", sprite: 'contemplative' },
+    { text: "But later on, there should be way more stuff, like a little shop... Um, and other things as I think of them...", sprite: 'contemplative' },
+    { text: "Give or take within the month?", sprite: 'worried' },
     { text: "Coding takes some time.", sprite: 'worried' },
     { text: "But feel free to bookmark my page on Neocities to keep up with all the new stuff coming in!", sprite: 'excited' },
+    { text: "Thanks for coming by, though!", sprite: 'happy' },
     { text: "See ya later!", sprite: 'happy' }
 ];
 

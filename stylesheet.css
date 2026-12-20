@@ -17,10 +17,12 @@
   --stage-h: max(63.5742vw, 100vh);
 }
 
-body {
+html, body {
   word-spacing: 7px;
   margin: 0;
   min-height: 100vh;
+  height: 100vh;
+  max-height: 100vh;
   overflow: hidden;
   background-color: var(--bg-night);
   color: #ffffff;
@@ -113,7 +115,7 @@ body:has(.monitor-hotspot.zoomed) .room-logo {
   display: none;
   position: absolute;
   left: 57%;
-  bottom: 14%;
+  bottom: 13.5%;
   z-index: 16;
   width: clamp(260px, 80%, 620px);
   height: auto;
@@ -866,7 +868,7 @@ body.art-mode .main-content {
 }
 
 .shelf-book[data-book="red"] {
-  z-index: 3;
+  z-index: 2;
 }
 
 .shelf-book[data-book="red"] img {
@@ -874,7 +876,7 @@ body.art-mode .main-content {
 }
 
 .shelf-book[data-book="cyan"] {
-  z-index: 2;
+  z-index: 3;
 }
 
 .shelf-book[data-book="cyan"] img {
