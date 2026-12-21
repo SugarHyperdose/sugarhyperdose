@@ -14,15 +14,15 @@
   --ink-dark: #18181b;
   --accent-red: #ff2e4c;
   --stage-w: max(100vw, 157.2965vh);
-  --stage-h: max(63.5742vw, 100vh);
+  --stage-h: max(63.5742vw, 100dvh);
 }
 
 html, body {
   word-spacing: 7px;
   margin: 0;
-  min-height: 100vh;
-  height: 100vh;
-  max-height: 100vh;
+  min-height: 100dvh;
+  height: 100dvh;
+  max-height: 100dvh;
   overflow: hidden;
   background-color: var(--bg-night);
   color: #ffffff;
@@ -169,7 +169,7 @@ body:not(.is-night).vn-active.vn-surprised:not(:has(.monitor-hotspot.zoomed)) .s
   display: flex;
   align-items: flex-start;
   gap: 60px;
-  height: 100vh;
+  height: 100dvh;
   margin: 0 auto;
   background: linear-gradient(to right, rgba(0, 0, 0, 0.25), transparent 25%);
   pointer-events: none;
@@ -815,7 +815,7 @@ body.art-mode .main-content {
   inset: 0;
   z-index: 4;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
   padding: 0;
   overflow: hidden;
 }
@@ -1026,21 +1026,6 @@ body.art-mode .main-content {
 }
 
 @media (max-width: 720px) {
-  .page-layout {
-    flex-direction: column;
-    gap: 16px;
-    padding: 18px;
-  }
-
-  .block-nav {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    width: 100%;
-    height: auto;
-    padding: 0;
-  }
 
   .block-string {
     display: none;
@@ -1051,10 +1036,6 @@ body.art-mode .main-content {
     flex-direction: column;
     gap: 4px;
     transform: none;
-  }
-
-  .toy-block-link img {
-    width: 76px;
   }
 
   .main-content {
@@ -1093,5 +1074,102 @@ body.art-mode .main-content {
   .journal-spread.is-flipped .journal-art-pane,
   .journal-spread.is-flipped .journal-text-pane {
     order: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .page-layout {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  /* Keep toy-block nav accessible above art-mode too */
+  .block-nav {
+    display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding: 10px;
+  transition: 0;
+  align-content: center;
+  width: 100%;
+  height: fit-content;
+  }
+
+  .toy-block-link span {
+    display: none;
+  }
+
+  .toy-block-link img {
+    width: 100%;
+  cursor: pointer;
+  }
+
+  .toy-block-link:hover {
+    all: unset !important;
+  }
+
+  .sugar-vn-full {
+    left: 50%;
+    bottom: 16.5%;
+    width: min(72vw, 320px);
+  }
+
+  .monitor-hotspot.zoomed {
+    width: 96vw;
+    max-height: 78dvh;
+    aspect-ratio: auto;
+    height: min(64vw, 72dvh);
+  }
+
+  .monitor-screen-overlay {
+    padding: 18px 10px;
+  }
+
+  .monitor-desktop-grid {
+    grid-auto-columns: 64px;
+    grid-template-rows: repeat(auto-fill, 72px);
+    gap: 4px;
+  }
+
+  .desktop-icon img {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Responsive moosic.exe inside the monitor */
+  .desktop-window {
+    top: 8px;
+    left: 8px;
+    width: calc(100% - 16px);
+    height: calc(100% - 54px);
+  }
+
+  .moosic-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .moosic-player-bar {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .moosic-transport {
+    width: 100%;
+  }
+
+  /* Readable book-viewer typography on small screens */
+  .book-viewer {
+    top: 52%;
+    max-height: 76dvh;
+  }
+
+  .journal-entry-title {
+    font-size: clamp(1.35rem, 6vw, 2rem);
+  }
+
+  .journal-entry-desc {
+    font-size: clamp(0.95rem, 4vw, 1.15rem);
   }
 }

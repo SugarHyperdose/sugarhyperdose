@@ -205,6 +205,16 @@ const tracks = [
         src: "assets/audio/music/Still My Call, Fools.mp3"
     },
     {
+        title: "Super Sonic Racing",
+        artist: "SEGA",
+        cover: "/assets/images/not-mine/ssr.jpg",
+        cardBg: "blue",
+        cardInk: "white",
+        supportUrl: "https://www.sega.com/",
+        supportLabel: "support the artist ↗",
+        src: "assets/audio/music/Super Sonic Racing.mp3"
+    },
+    {
         title: "The Ringleader (Fizzarolli's Show)",
         artist: "Adelaide Smyth, CaptainDoofkin, and PARANOiD DJ",
         cover: "/assets/images/not-mine/trfs.jpg",
@@ -401,45 +411,6 @@ window.addEventListener('keydown', (e) => {
 });
 
 const desktopGrid = document.getElementById('monitor-desktop-grid');
-
-if (desktopGrid) {
-    desktopGrid.addEventListener('click', (e) => {
-        const iconBtn = e.target.closest('.desktop-icon');
-        if (!iconBtn) return;
-
-        e.stopPropagation();
-        const app = iconBtn.dataset.app;
-
-        if (app === 'art') {
-            closeMonitorView();
-            window.location.hash = 'art';
-            showSection('art');
-        } else if (app === 'settings') {
-            // TODO: hook up settings window later
-            return;
-        }
-    });
-}
-
-if (desktopGrid) {
-    desktopGrid.addEventListener('click', (e) => {
-        const iconBtn = e.target.closest('.desktop-icon');
-        if (!iconBtn) return;
-
-        e.stopPropagation();
-        const app = iconBtn.dataset.app;
-
-        if (app === 'art') {
-            closeMonitorView();
-            window.location.hash = 'art';
-            showSection('art');
-        } else if (app === 'music') {
-            openMoosicWindow();
-        } else if (app === 'settings') {
-            return;
-        }
-    });
-}
 
 const roomDialogBox = document.getElementById('room-dialog');
 const roomDialogText = document.getElementById('room-dialog-text');
