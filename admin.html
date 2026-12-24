@@ -123,6 +123,7 @@
                         <button id="tab-art-btn" class="player-btn tab-btn active" data-tab="art">Art Drop</button>
                         <button id="tab-diary-btn" class="player-btn tab-btn" data-tab="diary">diary</button>
                         <button id="tab-media-btn" class="player-btn tab-btn" data-tab="media">Media</button>
+                        <button id="tab-changelog-btn" class="player-btn tab-btn" data-tab="changelog">Changelog</button>
                         <button id="tab-orders-btn" class="player-btn tab-btn" data-tab="orders">Orders</button>
                     </div>
 
@@ -290,6 +291,27 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- CHANGELOG TAB -->
+<div id="tab-changelog-content" class="tab-panel" style="display: none;">
+    <label for="changelog-tag">Tag:</label>
+    <select id="changelog-tag" class="admin-select">
+        <option value="update">update</option>
+        <option value="art">art</option>
+        <option value="booth">booth</option>
+        <option value="fix">fix</option>
+    </select>
+
+    <label for="changelog-title">Title:</label>
+    <input type="text" id="changelog-title" class="admin-input" placeholder="e.g. new vinyl jukebox drawer">
+
+    <label for="changelog-note">Short Note (shows in card):</label>
+    <textarea id="changelog-note" class="admin-textarea" placeholder="What changed..."></textarea>
+
+    <button id="publish-changelog-btn" class="player-btn"
+        style="width: 100%; padding: 9px; cursor: pointer;">Push Entry to changelog.json</button>
+    <div id="changelog-msg" style="margin-top: 10px; text-align: center;"></div>
+</div>
 
             </div>
         </div>
@@ -902,6 +924,67 @@ document.getElementById("create-order-btn").addEventListener("click", () => {
                 adminData.currentlyReading = document.getElementById("media-reading").value.trim();
                 await pushAdminJson("Update current media in admin.json", msg);
             });
+
+            const CHANGELOG_JSON_PATH = "changelog.json";
+const CHANGELOG_LOCAL_KEY = "sugar_changelog_cache_v1";
+
+document.getElementById("publish-changelog-btn").addEventListener("click", async () => {
+    const msg = document.getElementById("changelog-msg");
+    const tag = document.getElementById("changelog-tag").value;
+    const title = document.getElementById("changelog-title").value.trim();
+    const note = document.getElementById("changelog-note").value.trim();
+
+    if (!title) {
+        msg.textContent = "Enter a changelog title first.";
+        return;
+    }
+
+    const token = ensureUploadToken();
+    if (!token) {
+        msg.textContent = "Token required to push to GitHub.";
+        return;
+    }
+
+    const now = new Date();
+    const entry = {
+        id: String(Date.now()),
+        tag,
+        title,
+        note,
+        date: formatShortDate(),
+        isoDate: now.toISOString().slice(0, 10)
+    };
+
+    try {
+        msg.textContent = "Fetching changelog.json...";
+        const existing = await ghGetFile(CHANGELOG_JSON_PATH, token);
+        let list = [];
+        let sha = null;
+
+        if (existing && existing.content) {
+            sha = existing.sha;
+            const parsed = JSON.parse(base64ToUtf8(existing.content));
+            if (Array.isArray(parsed)) list = parsed;
+        }
+
+        list.unshift(entry);
+        const contentB64 = utf8ToBase64(JSON.stringify(list, null, 2));
+        await ghPutFile(
+            CHANGELOG_JSON_PATH,
+            contentB64,
+            `changelog: ${title}`,
+            token,
+            sha
+        );
+
+        localStorage.setItem(CHANGELOG_LOCAL_KEY, JSON.stringify(list));
+        document.getElementById("changelog-title").value = "";
+        document.getElementById("changelog-note").value = "";
+        msg.textContent = `Pushed "${title}" to changelog.json!`;
+    } catch (err) {
+        msg.textContent = `Failed: ${err.message}`;
+    }
+});
         </script>
     </div>
 </body>

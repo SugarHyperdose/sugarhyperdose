@@ -9,188 +9,35 @@
   <script src="script.js" defer></script>
 </head>
 
-<body>
-  <div class="page-layout">
-    <nav class="block-nav" aria-label="Toy block navigation">
-      <img class="block-string" src="/assets/images/art/2026-12-12_string.png" alt="">
+<body class="select-screen">
 
-      <a class="toy-block-link" href="#home" data-tab="home">
-        <img src="/assets/images/art/2026-12-12_red-toy-block.png" alt="Home block">
-        <span>Home</span>
-      </a>
-
-      <a class="toy-block-link" href="#art" data-tab="art">
-        <img src="/assets/images/art/2026-12-12_green-toy-block.png" alt="Art block">
-        <span>Art</span>
-      </a>
-
-      <a class="toy-block-link" href="#diary" data-tab="diary">
-        <img src="/assets/images/art/2026-12-12_yellow-toy-block.png" alt="Journal block">
-        <span>Journal</span>
-      </a>
-
-      <a class="toy-block-link" href="#shop" data-tab="shop">
-        <img src="/assets/images/art/2026-12-12_blue-toy-block.png" alt="Shop block">
-        <span>Shop</span>
-      </a>
-    </nav>
-
-    <main class="main-content" id="scroll-area">
-      <section id="home" class="page-section active">
-        <div class="room-dialog" id="room-dialog" role="button" tabindex="0"
-          aria-label="Room status dialog — click for next message">
-          <p class="dialog-text">
-            <span id="room-dialog-text"></span><span class="dialog-cursor">▼</span>
-          </p>
-        </div>
-      </section>
-
-      <section id="art" class="page-section">
-  <div class="shelf-stage" id="shelf-stage">
-    <img class="shelf-bg" src="/assets/images/art/2026-12-13_art-shelf.png" alt="Art shelf with sketchbooks">
-
-    <button type="button" class="shelf-book" data-book="red" aria-label="Open red book">
-      <img src="/assets/images/art/2026-12-13_red-2026-book.png" alt="">
+  <div class="music-widget" id="musicWidget">
+    <audio id="bgMusic" preload="metadata"></audio>
+    <button class="disc-btn" id="discToggle" type="button" aria-label="Play music">
+      <img class="disc-img" src="/assets/images/art/2026-12-16_record.png" alt="Spinning record">
     </button>
-
-    <button type="button" class="shelf-book blue-book" data-book="cyan" aria-label="Open cyan book">
-      <img src="/assets/images/art/2026-12-13_blue-2025-book.png" alt="">
-    </button>
-  </div>
-
-  <div class="book-viewer" id="book-viewer" hidden>
-    <div class="book-title-group">
-    </div>
-    <button type="button" id="book-viewer-close">put back</button>
-
-  <div class="journal-spread" id="journal-spread">
-    <div class="journal-art-pane">
-      <img id="journal-art-img" src="" alt="">
-    </div>
-    <div class="journal-text-pane">
-      <div class="journal-entry-date" id="journal-entry-date"></div>
-      <h3 class="journal-entry-title" id="journal-entry-title"></h3>
-      <p class="journal-entry-desc" id="journal-entry-desc"></p>
-      <div class="journal-entry-music" id="journal-entry-music"></div>
-      <div class="journal-entry-kofi" id="journal-entry-kofi"></div>
-    </div>
-  </div>
-
-  <div class="journal-nav">
-    <button type="button" id="journal-prev" aria-label="Previous page">← prev</button>
-    <span id="journal-counter">1 / 1</span>
-    <button type="button" id="journal-next" aria-label="Next page">next →</button>
-  </div>
-</div>
-</section>
-
-      <section id="diary" class="page-section">
-        <h2>Journal</h2>
-        <p>Brainrot thoughts, thrifting updates, and event notes.</p>
-      </section>
-
-      <section id="shop" class="page-section">
-        <h2>Shop</h2>
-        <p>Prints, stickers, charms, and table stuff.</p>
-      </section>
-    </main>
-  </div>
-
-  <div class="room-stage">
-    <img id="room-bg" class="room-bg" src="/assets/images/art/2026-12-13_home-bg.png" alt="Sugar's room">
-    <img class="room-logo" src="/assets/images/art/2026-11-23_sugarhyperdose.png" alt="SugarHyperdose">
-    <img id="sugar-day-anim" class="sugar-anim" src="/assets/images/art/2026-12-13_sugar-typing.gif"
-      alt="Sugar working at the computer">
-    <img id="sugar-noticed-anim" class="sugar-noticed" src="/assets/images/art/2026-12-13_sugar-typing-notice.gif"
-      alt="Sugar noticing you">
-    <img id="sugar-surprised-sprite" class="sugar-vn-full" src="/assets/images/art/2026-12-13_sugar-surprised.png"
-      alt="Sugar looking surprised">
-
-    <div class="monitor-backdrop" id="monitor-backdrop"></div>
-
-   <div class="monitor-hotspot" id="monitor-hotspot" role="button" tabindex="0" aria-label="Zoom into desktop monitor">
-      <img class="monitor-zoom-art monitor-art-solid" src="/assets/images/art/2026-12-13_sugars-monitor.png" alt="Zoomed desktop monitor">
-      <img class="monitor-zoom-art monitor-art-taskbar" src="/assets/images/art/2026-12-16_sugars-monitor-taskbar.png" alt="">
-      <img class="monitor-zoom-art monitor-art-cutout" src="/assets/images/art/2026-12-16_sugars-monitor-transparent.png" alt="Desktop monitor frame">
-
-      <div class="monitor-screen-overlay" id="monitor-screen-overlay">
-        <div class="monitor-desktop-bg"></div>
-        <img class="monitor-loading-gif" src="/assets/images/art/2026-12-16_sugar-loading.gif" alt="Loading...">
-
-        <div class="monitor-desktop-grid" id="monitor-desktop-grid">
-          <button type="button" class="desktop-icon" data-app="art">
-            <img src="/assets/images/art/2025-10-16_art-palette.png" alt="Art">
-            <span>art.exe</span>
-          </button>
-          <button type="button" class="desktop-icon" data-app="notes">
-            <img src="/assets/images/art/2025-10-16_post.png" alt="Journal">
-            <span>diary.txt</span>
-          </button>
-          <button type="button" class="desktop-icon" data-app="music">
-            <img src="/assets/images/art/2025-10-16_art-palette.png" alt="Moosic">
-            <span>moosic.exe</span>
-          </button>
-          <button type="button" class="desktop-icon" data-app="settings">
-            <img src="/assets/images/art/2025-10-16_settings.png" alt="Settings">
-            <span>settings</span>
-          </button>
-        </div>
-
-        <div class="desktop-window" id="moosic-window" hidden>
-          <div class="window-titlebar" id="moosic-titlebar">
-            <span class="window-title">♪ moosic.exe</span>
-            <button type="button" class="window-close-btn" id="moosic-close-btn" aria-label="Close music window">✕</button>
-          </div>
-
-          <div class="window-body moosic-body">
-            <div class="moosic-card-grid" id="moosic-card-grid"></div>
-
-            <div class="moosic-player-bar">
-              <div class="moosic-now">
-                <img class="moosic-disc" id="moosic-disc" src="/assets/images/art/2026-12-16_record.png" alt="Spinning disc">
-                <div class="moosic-now-text">
-                  <div class="moosic-now-title" id="moosic-title">1. Attack of the Killer Queen</div>
-                  <div class="moosic-now-sub">
-                    <span class="moosic-artist" id="moosic-artist">Toby Fox</span>
-                    <a class="moosic-support-link" id="moosic-support" href="#" target="_blank" rel="noopener noreferrer">support ↗</a>
-                  </div>
-                </div>
-              </div>
-
-              <div class="moosic-transport">
-                <div class="moosic-controls">
-                  <button type="button" id="moosic-prev" aria-label="Previous track">⏮</button>
-                  <button type="button" id="moosic-play" aria-label="Play or pause">▶</button>
-                  <button type="button" id="moosic-next" aria-label="Next track">⏭</button>
-                </div>
-                <div class="moosic-scrubber">
-                  <span class="moosic-time" id="moosic-time-cur">0:00</span>
-                  <input type="range" id="moosic-seek" class="moosic-seek" min="0" max="100" value="0" step="0.1" aria-label="Seek track">
-                  <span class="moosic-time" id="moosic-time-dur">0:00</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="monitor-taskbar" id="monitor-taskbar">
-          <button type="button" class="taskbar-start-btn" id="taskbar-start-btn">★ start</button>
-          <div class="taskbar-tray">
-            <span id="taskbar-clock">12:00 pm</span>
-          </div>
-        </div>
+    <div class="music-controls">
+      <div class="track-pill">
+        <button id="prevTrack" type="button" aria-label="Previous track">◀</button>
+        <span class="track-title">you are an idiot</span>
+        <button id="nextTrack" type="button" aria-label="Next track">▶</button>
       </div>
-
-      <button type="button" class="monitor-close-btn" id="monitor-close-btn" aria-label="Back to room">✕</button>
+      <div class="track-menu" id="trackMenu" role="listbox" aria-label="Playlist"></div>
     </div>
   </div>
-
-  <div class="monitor-zoom-backdrop" id="monitor-zoom-backdrop" aria-hidden="true"></div>
-  <div class="monitor-zoom-modal" id="monitor-zoom-modal" role="dialog" aria-label="Zoomed desktop monitor">
-    <button type="button" class="monitor-zoom-close" id="monitor-zoom-close" aria-label="Back to room">✕</button>
-    <img class="monitor-zoom-screen" src="/assets/images/art/2026-12-13_sugars-monitor.png" alt="Zoomed-in monitor screen">
+  <div class="falling-stars" aria-hidden="true">
+    <span>★</span><span>✦</span><span>★</span><span>✧</span><span>★</span>
+    <span>✦</span><span>★</span><span>✧</span><span>★</span><span>✦</span>
+    <span>★</span><span>✧</span>
   </div>
-  <audio id="mp-audio" preload="metadata"></audio>
+  <img id="pagedoll" src="/assets/images/art/2026-12-21_sugar.gif">
+  <nav class="arcade-menu" aria-label="Mode select">
+    <img src="/assets/images/art/2026-11-19_sugarhyperdose-sweet-party.png"
+      style="width: 150%; margin: -56px; margin-top: -65px; transform: rotate(-6deg);">
+    <a class="arcade-btn btn-red" href="home.html">home page</a>
+    <a class="arcade-btn btn-green" href="story.html">story mode</a>
+    <a class="arcade-btn btn-blue" href="settings.html">settings</a>
+  </nav>
 </body>
 
 </html>

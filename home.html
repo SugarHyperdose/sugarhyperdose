@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SugarHyperdose — Home</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="home-screen">
+    <div class="falling-stars" aria-hidden="true">
+        <span>★</span><span>✦</span><span>★</span><span>✧</span><span>★</span>
+        <span>✦</span><span>★</span><span>✧</span><span>★</span><span>✦</span>
+        <span>★</span><span>✧</span>
+    </div>
+    </div>
+    <main class="home-box" aria-label="Booth info">
+        <nav class="home-tabs" role="tablist" aria-label="Sections">
+            <button class="tab-btn tab-red is-active" role="tab" aria-selected="true" data-tab="about">about</button>
+            <button class="tab-btn tab-green" role="tab" aria-selected="false" data-tab="shop">shop</button>
+            <button class="tab-btn tab-yellow" role="tab" aria-selected="false" data-tab="events">events</button>
+            <button class="tab-btn tab-blue" role="tab" aria-selected="false" data-tab="art">art</button>
+        </nav>
+
+        <div class="home-panels">
+            <section class="tab-panel is-active" id="tab-about" role="tabpanel">
+                <div style="display: flex; justify-content: space-evenly; gap: 5px;">
+                    <img src="/assets/images/not-mine/stamps/goofball.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/clownlife.gif" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/getsilly.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/kaC.webp" class="blinkies">
+                </div>
+                <div class="about-card">
+                    <img class="about-pfp" src="/assets/images/art/pfp.png" alt="SugarHyperdose avatar">
+
+                    <table class="about-table" aria-label="About me">
+                        <tbody>
+                            <tr>
+                                <th scope="row">name</th>
+                                <td style="border-bottom: 1px solid var(--arcade-red);">SugarHyperdose</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">pronouns</th>
+                                <td style="border-bottom: 1px solid var(--arcade-green);">He/They</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">theme</th>
+                                <td style="border-bottom: 1px solid var(--arcade-blue);">clowncore / decora / kidcore
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">status</th>
+                                <td style="border-bottom: 1px solid var(--arcade-yellow);">online!</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div style="display: flex; justify-content: space-evenly; gap: 5px;">
+                    <img src="/assets/images/not-mine/stamps/borntoclown.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/hellokitty.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/steprightup.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/hyper.gif" class="blinkies">
+                </div>
+                <div class="recent-grid">
+                    <article class="recent-card card-red">
+                        <div class="recent-meta">
+                            <span class="recent-tag">art</span>
+                            <time datetime="2026-12-21">dec 21</time>
+                        </div>
+                        <img class="recent-thumb" src="/assets/images/art/2026-12-21_sugar.gif" alt="Latest mascot gif">
+                        <h4>new pagedoll loop</h4>
+                        <p>added white sticker outline + idle bounce.</p>
+                    </article>
+
+                    <article class="recent-card card-green">
+                        <div class="recent-meta">
+                            <span class="recent-tag">booth</span>
+                            <time datetime="2026-12-16">dec 16</time>
+                        </div>
+                        <img class="recent-thumb" src="/assets/images/art/2026-12-16_record.png"
+                            alt="Spinning record art">
+                        <h4>vinyl disc widget</h4>
+                        <p>jukebox drawer now follows across pages.</p>
+                    </article>
+
+                    <article class="recent-card card-blue">
+                        <div class="recent-meta">
+                            <span class="recent-tag">vibe</span>
+                            <time datetime="2026-12-22">today</time>
+                        </div>
+                        <h4>currently into</h4>
+                        <ul class="recent-list">
+                            <li>attack of the killer queen</li>
+                            <li>neon clown stickers</li>
+                            <li>top-hud booth tabs</li>
+                        </ul>
+                    </article>
+
+                    <article class="recent-card card-yellow" id="changelog-card">
+    <div class="recent-meta">
+        <span class="recent-tag">changelog</span>
+        <time id="changelog-date" datetime="2026-12-22">today</time>
+    </div>
+    <div id="changelog-body">
+        <h4>loading...</h4>
+    </div>
+</article>
+                </div>
+                <div style="display: flex; justify-content: space-evenly; gap: 5px;">
+                    <img src="/assets/images/not-mine/stamps/iegs.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/kaomoji.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/inh.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/rainbowcore.gif" class="blinkies">
+                </div>
+            </section>
+
+            <section class="tab-panel" id="tab-shop" role="tabpanel">
+                <h2>shop / menu</h2>
+                <p>stickers, prints, charms, and booth prices go right here.</p>
+            </section>
+
+            <section class="tab-panel" id="tab-events" role="tabpanel">
+                <h2>events</h2>
+                <p>upcoming cons, artist alleys, or table numbers.</p>
+            </section>
+        </div>
+
+        <footer class="home-footer">
+            <a class="back-btn" href="index.html">◀ back to select</a>
+        </footer>
+    </main>
+</body>
+
+</html>
