@@ -6,37 +6,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SugarHyperdose</title>
   <link rel="stylesheet" href="stylesheet.css">
+  <link rel="icon" type="image/gif" href="/assets/images/not-mine/clown.gif">
+  <link rel="shortcut icon" type="image/gif" href="/assets/images/not-mine/clown.gif">
   <script src="script.js" defer></script>
 </head>
 
-<body class="select-screen">
+<body class="select-screen flex align-center">
 
-  <div class="music-widget" id="musicWidget">
-    <audio id="bgMusic" preload="metadata"></audio>
-    <button class="disc-btn" id="discToggle" type="button" aria-label="Play music">
-      <img class="disc-img" src="/assets/images/art/2026-12-16_record.png" alt="Spinning record">
-    </button>
-    <div class="music-controls">
-      <div class="track-pill">
-        <button id="prevTrack" type="button" aria-label="Previous track">◀</button>
-        <span class="track-title">you are an idiot</span>
-        <button id="nextTrack" type="button" aria-label="Next track">▶</button>
-      </div>
-      <div class="track-menu" id="trackMenu" role="listbox" aria-label="Playlist"></div>
-    </div>
-  </div>
   <div class="falling-stars" aria-hidden="true">
     <span>★</span><span>✦</span><span>★</span><span>✧</span><span>★</span>
     <span>✦</span><span>★</span><span>✧</span><span>★</span><span>✦</span>
     <span>★</span><span>✧</span>
   </div>
   <img id="pagedoll" src="/assets/images/art/2026-12-21_sugar.gif">
-  <nav class="arcade-menu" aria-label="Mode select">
+  <nav class="arcade-menu flex column" aria-label="Mode select">
     <img src="/assets/images/art/2026-11-19_sugarhyperdose-sweet-party.png"
       style="width: 150%; margin: -56px; margin-top: -65px; transform: rotate(-6deg);">
-    <a class="arcade-btn btn-red" href="home.html">home page</a>
-    <a class="arcade-btn btn-green" href="story.html">story mode</a>
-    <a class="arcade-btn btn-blue" href="settings.html">settings</a>
+    <a class="arcade-btn btn-red flex justify-center align-center" href="home.html">home page</a>
+    <a class="arcade-btn btn-green flex justify-center align-center" href="">story mode</a>
+    <a class="arcade-btn btn-blue flex justify-center align-center" href="">settings</a>
   </nav>
 </body>
 

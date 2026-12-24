@@ -4,35 +4,71 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SugarHyperdose — Home</title>
+    <title>SugarHyperdose (Home)</title>
     <link rel="stylesheet" href="stylesheet.css">
+    <link rel="icon" type="image/gif" href="/assets/images/not-mine/clown.gif">
+    <link rel="shortcut icon" type="image/gif" href="/assets/images/not-mine/clown.gif">
     <script src="script.js" defer></script>
 </head>
 
-<body class="home-screen">
+<body class="home-screen flex column align-center">
+    <div class="music-widget" id="musicWidget">
+        <audio id="bgMusic" preload="metadata"></audio>
+
+        <button class="disc-btn" id="discToggle" type="button" aria-expanded="false" aria-controls="musicDrawer"
+            aria-label="Open music player menu">
+            <img class="disc-img" src="/assets/images/art/2026-12-16_record.png" alt="Spinning record">
+        </button>
+
+        <aside class="music-drawer" id="musicDrawer" aria-label="Music player">
+            <div class="drawer-header flex align-center">
+                <span class="drawer-badge">♪ JUKEBOX</span>
+                <button class="drawer-close" id="closeMusicMenu" type="button"
+                    aria-label="Close music player">✕</button>
+            </div>
+
+            <div class="now-playing-box flex align-center">
+                <div class="eq-bars flex" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="track-title">you are an idiot</div>
+            </div>
+
+            <div class="transport-row">
+                <button class="ctrl-btn ctrl-prev" id="prevTrack" type="button" aria-label="Previous track">◀◀</button>
+                <button class="ctrl-btn ctrl-play" id="playPauseBtn" type="button" aria-label="Play music">▶
+                    PLAY</button>
+                <button class="ctrl-btn ctrl-next" id="nextTrack" type="button" aria-label="Next track">▶▶</button>
+            </div>
+
+            <div class="track-menu flex column" id="trackMenu" role="listbox" aria-label="Playlist"></div>
+        </aside>
+    </div>
     <div class="falling-stars" aria-hidden="true">
         <span>★</span><span>✦</span><span>★</span><span>✧</span><span>★</span>
         <span>✦</span><span>★</span><span>✧</span><span>★</span><span>✦</span>
         <span>★</span><span>✧</span>
     </div>
-    </div>
-    <main class="home-box" aria-label="Booth info">
-        <nav class="home-tabs" role="tablist" aria-label="Sections">
-            <button class="tab-btn tab-red is-active" role="tab" aria-selected="true" data-tab="about">about</button>
+    <main class="home-box flex column" aria-label="Booth info">
+        <header class="flex justify-center align-center">SugarHyperdose</header>
+        <nav class="home-tabs flex" role="tablist" aria-label="Sections">
+            <button class="tab-btn tab-red is-active" role="tab" aria-selected="true" data-tab="home">home</button>
             <button class="tab-btn tab-green" role="tab" aria-selected="false" data-tab="shop">shop</button>
-            <button class="tab-btn tab-yellow" role="tab" aria-selected="false" data-tab="events">events</button>
-            <button class="tab-btn tab-blue" role="tab" aria-selected="false" data-tab="art">art</button>
+            <button class="tab-btn tab-blue" role="tab" aria-selected="false" data-tab="events">events</button>
+            <button class="tab-btn tab-yellow" role="tab" aria-selected="false" data-tab="art">art</button>
         </nav>
 
         <div class="home-panels">
-            <section class="tab-panel is-active" id="tab-about" role="tabpanel">
-                <div style="display: flex; justify-content: space-evenly; gap: 5px;">
+            <section class="tab-panel is-active flex" id="tab-home" role="tabpanel">
+
+                <div class="flex" style="justify-content: space-evenly; gap: 5px;">
                     <img src="/assets/images/not-mine/stamps/goofball.webp" class="blinkies">
                     <img src="/assets/images/not-mine/stamps/clownlife.gif" class="blinkies">
                     <img src="/assets/images/not-mine/stamps/getsilly.webp" class="blinkies">
                     <img src="/assets/images/not-mine/stamps/kaC.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/borntoclown.webp" class="blinkies">
                 </div>
-                <div class="about-card">
+                <div class="about-card flex wrap justify-center align-center">
                     <img class="about-pfp" src="/assets/images/art/pfp.png" alt="SugarHyperdose avatar">
 
                     <table class="about-table" aria-label="About me">
@@ -43,94 +79,167 @@
                             </tr>
                             <tr>
                                 <th scope="row">pronouns</th>
-                                <td style="border-bottom: 1px solid var(--arcade-green);">He/They</td>
+                                <td style="border-bottom: 1px solid var(--arcade-green);">He / Him</td>
                             </tr>
                             <tr>
                                 <th scope="row">theme</th>
-                                <td style="border-bottom: 1px solid var(--arcade-blue);">clowncore / decora / kidcore
+                                <td style="border-bottom: 1px solid var(--arcade-blue);">Clowncore / Decora / Kidcore
                                 </td>
                             </tr>
                             <tr>
                                 <th scope="row">status</th>
-                                <td style="border-bottom: 1px solid var(--arcade-yellow);">online!</td>
+                                <td style="border-bottom: 1px solid var(--arcade-yellow);">Online!</td>
                             </tr>
                         </tbody>
                     </table>
+                    <div class="socials-bar flex column justify-center" aria-label="Social links">
+                        <a class="social-pill card-red" href="https://ko-fi.com/sugarhyperdose" target="_blank"
+                            rel="noopener noreferrer">ko-fi ↗</a>
+                        <a class="social-pill card-green" href="https://artfight.net/~SugarHyperdose" target="_blank"
+                            rel="noopener noreferrer">Art Fight ↗</a>
+                        <a class="social-pill card-blue" href="https://www.instagram.com/sugarhyperdose/" target="_blank"
+                            rel="noopener noreferrer">instagram ↗</a>
+                        <a class="social-pill card-yellow" href="https://neocities.org/site/sugarhyperdose" target="_blank"
+                            rel="noopener noreferrer">Neocities ↗</a>
+                    </div>
                 </div>
-                <div style="display: flex; justify-content: space-evenly; gap: 5px;">
-                    <img src="/assets/images/not-mine/stamps/borntoclown.webp" class="blinkies">
+                <blockquote class="about-bio">
+                    <span class="bio-quote-mark" aria-hidden="true">“</span>
+                    <p>
+                        <strong>SugarHyperdose</strong> is an independent illustrator and merch artist
+                        bringing high-energy <em>clowncore, decora, and kidcore</em> art to life!
+                    </p>
+                </blockquote>
+                <div class="flex" style="justify-content: space-evenly; gap: 5px;">
                     <img src="/assets/images/not-mine/stamps/hellokitty.webp" class="blinkies">
                     <img src="/assets/images/not-mine/stamps/steprightup.webp" class="blinkies">
                     <img src="/assets/images/not-mine/stamps/hyper.gif" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/iegs.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/kaomoji.webp" class="blinkies">
                 </div>
                 <div class="recent-grid">
-                    <article class="recent-card card-red">
-                        <div class="recent-meta">
+                    <article class="recent-card card-red flex column">
+                        <div class="recent-meta flex align-center">
                             <span class="recent-tag">art</span>
                             <time datetime="2026-12-21">dec 21</time>
                         </div>
                         <img class="recent-thumb" src="/assets/images/art/2026-12-21_sugar.gif" alt="Latest mascot gif">
-                        <h4>new pagedoll loop</h4>
-                        <p>added white sticker outline + idle bounce.</p>
+                        <h3>Sugar</h3>
                     </article>
 
-                    <article class="recent-card card-green">
-                        <div class="recent-meta">
+                    <article class="recent-card card-green flex column">
+                        <div class="recent-meta flex align-center">
                             <span class="recent-tag">booth</span>
-                            <time datetime="2026-12-16">dec 16</time>
-                        </div>
-                        <img class="recent-thumb" src="/assets/images/art/2026-12-16_record.png"
-                            alt="Spinning record art">
-                        <h4>vinyl disc widget</h4>
-                        <p>jukebox drawer now follows across pages.</p>
-                    </article>
-
-                    <article class="recent-card card-blue">
-                        <div class="recent-meta">
-                            <span class="recent-tag">vibe</span>
                             <time datetime="2026-12-22">today</time>
                         </div>
-                        <h4>currently into</h4>
+                        <img class="recent-thumb" src="/assets/images/product-preview/posters/bowser-jr.png"
+                            alt="Spinning record art">
+                        <h3>Bowser Jr. Poster</h3>
+                    </article>
+
+                    <article class="recent-card card-blue flex column">
+                        <div class="recent-meta flex align-center">
+                            <span class="recent-tag">misc</span>
+                            <time datetime="">today</time>
+                        </div>
+                        <h3>Currently...</h3>
                         <ul class="recent-list">
-                            <li>attack of the killer queen</li>
-                            <li>neon clown stickers</li>
-                            <li>top-hud booth tabs</li>
+                            <li>Watching: DashieGames</li>
+                            <li>Playing: New! Super Mario Bros. 2</li>
+                            <li>Hyperfixated On: Bowser Jr.</li>
+                            <li>Listening To: Do You Wanna Ride (Club Mix)</li>
                         </ul>
                     </article>
 
-                    <article class="recent-card card-yellow" id="changelog-card">
-    <div class="recent-meta">
-        <span class="recent-tag">changelog</span>
-        <time id="changelog-date" datetime="2026-12-22">today</time>
-    </div>
-    <div id="changelog-body">
-        <h4>loading...</h4>
-    </div>
-</article>
+                    <article class="recent-card card-yellow flex column" id="changelog-card">
+                        <div class="recent-meta flex align-center">
+                            <span class="recent-tag">changelog</span>
+                            <time id="changelog-date" datetime="">today</time>
+                        </div>
+                        <div id="changelog-body">
+                            <h3>loading...</h3>
+                        </div>
+                    </article>
                 </div>
-                <div style="display: flex; justify-content: space-evenly; gap: 5px;">
-                    <img src="/assets/images/not-mine/stamps/iegs.webp" class="blinkies">
-                    <img src="/assets/images/not-mine/stamps/kaomoji.webp" class="blinkies">
+                <div class="flex" style="justify-content: space-evenly; gap: 5px; padding-bottom: 10px;">
                     <img src="/assets/images/not-mine/stamps/inh.webp" class="blinkies">
                     <img src="/assets/images/not-mine/stamps/rainbowcore.gif" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/happyb.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/aaa.webp" class="blinkies">
+                    <img src="/assets/images/not-mine/stamps/plur.webp" class="blinkies">
                 </div>
             </section>
 
             <section class="tab-panel" id="tab-shop" role="tabpanel">
-                <h2>shop / menu</h2>
-                <p>stickers, prints, charms, and booth prices go right here.</p>
+                <div class="shop-header flex wrap align-center">
+                    <h2>shop / menu</h2>
+                    <div class="shop-filters flex wrap" id="shopFilters" role="group" aria-label="Filter products">
+                        <button class="filter-pill is-active" type="button" data-filter="all">all</button>
+                        <button class="filter-pill" type="button" data-filter="buttons">buttons</button>
+                        <button class="filter-pill" type="button" data-filter="posters">posters</button>
+                        <button class="filter-pill" type="button" data-filter="other">other</button>
+                    </div>
+                </div>
+
+                <div class="shop-grid" id="shopGrid" aria-live="polite">
+                    <p class="shop-status">loading merch...</p>
+                </div>
             </section>
 
             <section class="tab-panel" id="tab-events" role="tabpanel">
-                <h2>events</h2>
-                <p>upcoming cons, artist alleys, or table numbers.</p>
+                <div class="events-header flex wrap">
+                    <h2>events / tickets</h2>
+                </div>
+
+                <div class="ticket-list flex column" id="eventsList" aria-live="polite">
+                    <p class="shop-status">loading events...</p>
+                </div>
+            </section>
+
+            <section class="tab-panel" id="tab-art" role="tabpanel">
+                <div class="art-header flex wrap align-center">
+                    <h2>art gallery</h2>
+                </div>
+
+                <div class="art-grid" id="artGrid" aria-live="polite">
+                    <p class="shop-status">loading art...</p>
+                </div>
             </section>
         </div>
 
-        <footer class="home-footer">
-            <a class="back-btn" href="index.html">◀ back to select</a>
-        </footer>
+        <footer class="home-footer flex justify-between align-center">
+  <a class="back-btn" href="index.html">◀ back to select</a>
+  <a href="https://neocities.org/site/sugarhyperdose" target="_blank" rel="noopener noreferrer">
+    <img
+      src="/assets/images/art/2026-12-23_sugarhyperdose-button.gif"
+      alt="SugarHyperdose 88x31 button"
+      class="site-button"
+      style="image-rendering: pixelated;"
+    >
+  </a>
+</footer>
     </main>
+    <div class="art-lightbox" id="artLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+        <div class="art-lightbox-backdrop" data-close-lightbox></div>
+        <div class="art-lightbox-box flex column">
+            <div class="art-lightbox-top flex align-center">
+                <span class="recent-tag" id="lightboxBadge">art</span>
+                <time id="lightboxDate"></time>
+                <button class="drawer-close" id="closeLightbox" type="button" aria-label="Close art preview">✕</button>
+            </div>
+
+            <img class="art-lightbox-img" id="lightboxImg" src="" alt="">
+
+            <div class="art-lightbox-footer flex column">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxDesc"></p>
+                <div class="art-lightbox-nav flex">
+                    <button class="filter-pill" id="prevArt" type="button">◀ prev</button>
+                    <button class="filter-pill" id="nextArt" type="button">next ▶</button>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>
