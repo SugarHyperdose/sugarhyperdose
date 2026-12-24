@@ -13,6 +13,38 @@
 
 <body class="select-screen flex align-center">
 
+    <div class="music-widget" id="musicWidget">
+        <audio id="bgMusic" preload="metadata"></audio>
+
+        <button class="disc-btn" id="discToggle" type="button" aria-expanded="false" aria-controls="musicDrawer"
+            aria-label="Open music player menu">
+            <img class="disc-img" src="/assets/images/art/2026-12-16_record.png" alt="Spinning record">
+        </button>
+
+        <aside class="music-drawer" id="musicDrawer" aria-label="Music player">
+            <div class="drawer-header flex align-center">
+                <span class="drawer-badge">♪ JUKEBOX</span>
+                <button class="drawer-close" id="closeMusicMenu" type="button"
+                    aria-label="Close music player">✕</button>
+            </div>
+
+            <div class="now-playing-box flex align-center">
+                <div class="eq-bars flex" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="track-title">you are an idiot</div>
+            </div>
+
+            <div class="transport-row">
+                <button class="ctrl-btn ctrl-prev" id="prevTrack" type="button" aria-label="Previous track">◀◀</button>
+                <button class="ctrl-btn ctrl-play" id="playPauseBtn" type="button" aria-label="Play music">▶
+                    PLAY</button>
+                <button class="ctrl-btn ctrl-next" id="nextTrack" type="button" aria-label="Next track">▶▶</button>
+            </div>
+
+            <div class="track-menu flex column" id="trackMenu" role="listbox" aria-label="Playlist"></div>
+        </aside>
+    </div>
   <div class="falling-stars" aria-hidden="true">
     <span>★</span><span>✦</span><span>★</span><span>✧</span><span>★</span>
     <span>✦</span><span>★</span><span>✧</span><span>★</span><span>✦</span>

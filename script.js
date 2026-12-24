@@ -28,7 +28,7 @@ function initPageTransitions() {
       wipe.classList.add('is-leaving');
       setTimeout(() => {
         window.location.href = link.href;
-      }, 420);
+      }, 1020);
     });
   });
 
@@ -249,6 +249,7 @@ function init() {
   initShop();
   initEvents();
   initArt();
+  initClickSounds();
   setInterval(applySelectSky, 60 * 1000);
 }
 
@@ -582,5 +583,58 @@ async function initArt() {
     if (e.key === 'Escape') closeLightbox();
     if (e.key === 'ArrowLeft') openAt(activeIndex - 1);
     if (e.key === 'ArrowRight') openAt(activeIndex + 1);
+  });
+}
+
+const SFX = {
+  soft: '/assets/audio/ui/Notification.wav',
+  pop: '/assets/audio/ui/Exclamation.wav',
+  beep: '/assets/audio/ui/Asterisk.wav',
+  confirm: '/assets/audio/ui/confirm.mp3',
+};
+
+const sfxCache = Object.fromEntries(
+  Object.entries(SFX).map(([key, src]) => {
+    const audio = new Audio(src);
+    audio.preload = 'auto';
+    audio.volume = 0.45;
+    return [key, audio];
+  })
+);
+
+function playSfx(srcOrKey = 'soft') {
+  const base = sfxCache[srcOrKey];
+  const sfx = base ? base.cloneNode() : new Audio(srcOrKey);
+  sfx.volume = 0.45;
+  sfx.play().catch(() => {});
+}
+
+function initClickSounds() {
+  const sfxMap = [
+    ['.tab-btn, .filter-pill, .track-item, .ctrl-btn, .drawer-close', 'soft'],
+    ['.art-card, .disc-btn', 'pop'],
+    ['.arcade-btn, .back-btn, .social-pill, .shop-buy-btn, .ticket-link', 'confirm'],
+  ];
+
+  document.addEventListener('click', (e) => {
+    const disabled = e.target.closest('button:disabled, [aria-disabled="true"], .is-disabled, a[href=""], a[href="#"]');
+    if (disabled) {
+      e.preventDefault();
+      playSfx('beep');
+      return;
+    }
+
+    const override = e.target.closest('[data-sfx]');
+    if (override) {
+      playSfx(override.dataset.sfx);
+      return;
+    }
+
+    for (const [selector, key] of sfxMap) {
+      if (e.target.closest(selector)) {
+        playSfx(key);
+        return;
+      }
+    }
   });
 }
