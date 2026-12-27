@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SugarHyperdose (Story Mode)</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="icon" type="image/gif" href="/assets/images/not-mine/clown.gif">
+  <link rel="shortcut icon" type="image/gif" href="/assets/images/not-mine/clown.gif">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="roster-screen flex column align-center">
+  <div class="falling-stars" aria-hidden="true">
+    <span>★</span><span>✦</span><span>★</span><span>✧</span><span>★</span>
+    <span>✦</span><span>★</span><span>✧</span><span>★</span><span>✦</span>
+    <span>★</span><span>✧</span>
+  </div>
+
+  <main class="roster-shell flex column" aria-label="Story mode character select">
+    <!-- Top Bar -->
+    <header class="roster-header flex justify-between align-center">
+      <a class="back-btn" href="index.html">◀ back</a>
+      <h1 class="roster-title">Story Mode</h1>
+      <span class="roster-badge">SELECT</span>
+    </header>
+
+    <!-- Main Split: Left Grid + Right Preview -->
+    <section class="roster-main">
+      <!-- Left: Character Select Grid -->
+      <div class="roster-left flex column">
+        <div class="roster-grid-wrap">
+          <div class="roster-grid" id="rosterGrid" role="listbox" aria-label="Characters"></div>
+        </div>
+      </div>
+
+      <!-- Right: Character & Synopsis Preview -->
+      <aside class="roster-preview flex column" id="rosterPreview" aria-live="polite">
+        <div class="roster-preview-top flex justify-between align-center">
+          <span class="recent-tag" id="rosterStatusTag">UNLOCKED</span>
+          <span class="roster-rating" id="rosterRating">★★★★★ 5/5</span>
+        </div>
+
+        <div class="roster-portrait-box flex justify-center align-center">
+          <img id="rosterPreviewImg" src="/assets/images/vn/kon-blink.gif" alt="Konstantinos">
+        </div>
+
+        <div class="roster-info flex column">
+          <h2 id="rosterName">Konstantinos</h2>
+          <div class="roster-genres flex wrap justify-center" id="rosterGenres" aria-label="Genres"></div>
+
+          <div class="roster-synopsis-box">
+            <span class="roster-synopsis-label">Synopsis</span>
+            <p id="rosterSynopsis">
+              A glowing arcade cart washes up on Amani Island’s shoreline, and Konstantinos has to decide whether to
+              test it or toss it into the Aegean.
+            </p>
+          </div>
+
+          <div class="roster-dev-wrap flex column">
+            <div class="flex justify-between align-center">
+              <span class="roster-dev-label">Story Progress</span>
+              <span id="rosterDevText">0%</span>
+            </div>
+            <div class="roster-dev-track" aria-hidden="true">
+              <div class="roster-dev-fill" id="rosterDevFill" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <a class="roster-launch-btn" id="rosterLaunch" href="vn-kon.html">
+          ▶ START STORY
+        </a>
+      </aside>
+    </section>
+
+        <div class="roster-pager flex justify-between align-center">
+          <button class="filter-pill" id="rosterPrev" type="button">◀ prev</button>
+          <span class="roster-page-label" id="rosterPageLabel">PAGE 1 / 1</span>
+          <button class="filter-pill" id="rosterNext" type="button">next ▶</button>
+        </div>
+  </main>
+
+  <!-- Floating Music Player (reused from home.html) -->
+  <div class="music-widget" id="musicWidget">
+    <audio id="bgMusic" preload="metadata"></audio>
+    <button class="disc-btn" id="discToggle" type="button" aria-expanded="false" aria-controls="musicDrawer"
+      aria-label="Open music player menu">
+      <img class="disc-img" src="/assets/images/art/2026-12-16_record.png" alt="Spinning record">
+    </button>
+    <aside class="music-drawer" id="musicDrawer" aria-label="Music player">
+      <div class="drawer-header flex align-center">
+        <span class="drawer-badge">♪ JUKEBOX</span>
+        <button class="drawer-close" id="closeMusicMenu" type="button" aria-label="Close music player">✕</button>
+      </div>
+      <div class="now-playing-box flex align-center">
+        <div class="eq-bars flex" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="track-title">you are an idiot</div>
+      </div>
+      <div class="transport-row">
+        <button class="ctrl-btn ctrl-prev" id="prevTrack" type="button" aria-label="Previous track">◀◀</button>
+        <button class="ctrl-btn ctrl-play" id="playPauseBtn" type="button" aria-label="Play music">▶ PLAY</button>
+        <button class="ctrl-btn ctrl-next" id="nextTrack" type="button" aria-label="Next track">▶▶</button>
+      </div>
+      <div class="track-menu flex column" id="trackMenu" role="listbox" aria-label="Playlist"></div>
+    </aside>
+  </div>
+</body>
+
+</html>

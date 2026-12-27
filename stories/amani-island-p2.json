@@ -1,0 +1,2754 @@
+{
+  "world": "Amani Island",
+  "title": "Prologue Ch 2 — The Waking",
+  "speaker": "Narrator",
+  "theme": "amani-island",
+  "bgStyle": "linear-gradient(180deg, #1b1626 0%, #3a2330 60%, #7d4a3a 100%)",
+  "lines": [
+    {
+      "note": "01",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "text": "The moment the door swung open, the quiet of the evening was gone. Warm air rushed out to meet him, thick with smoke and lentils and too many voices."
+    },
+    {
+      "note": "02",
+      "speaker": "???",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "size": "sm",
+          "vpos": "low",
+          "anim": "fade-up"
+        }
+      ],
+      "text": "KAN!"
+    },
+    {
+      "note": "03",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-xsmile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "The littlest one in the house came barreling across the floor and threw herself at his legs. Her arms were so short her hands barely met behind his knees."
+    },
+    {
+      "note": "03b",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-xsmile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "She had never managed the \"o\" in his name. Nobody had the heart to correct her."
+    },
+    {
+      "note": "04",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm",
+          "anim": "fade-up"
+        }
+      ],
+      "text": "Tiska. Slow. You'll knock us both down."
+    },
+    {
+      "note": "05",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Where's Stavros? He's supposed to be watching you."
+    },
+    {
+      "note": "06",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Tiska answered with a long, tumbling story about a bird that was very big, or maybe very loud, or maybe both. Somewhere in the middle of it, boots creaked over the loose floorboard by the hearth. Konstantinos lifted his eyes."
+    },
+    {
+      "note": "07",
+      "speaker": "Stavros",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md",
+          "anim": "fade-up"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "There you are, Konst. My stomach's sour tonight. Here. Take mine."
+    },
+    {
+      "note": "08",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros set the bread in his brother's hands. It was still a little warm, and it sank softly into his palms. A small smile found its way onto Konstantinos' face."
+    },
+    {
+      "note": "08b",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros' stomach was sour a lot, lately. Always on the nights when there wasn't much bread."
+    },
+    {
+      "note": "09",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Mid-babble, Tiska's chubby hand shot up for the bread. Konstantinos lifted it over his head without even looking down."
+    },
+    {
+      "note": "10",
+      "speaker": "???",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Ah-ah! To the basin, the both of you! Are you truly going to break bread with half the garden on your hands?!"
+    },
+    {
+      "note": "11",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-horrified.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md",
+          "anim": "fade-up"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos went still and blinked up at Niki. The bread stayed tucked against his tunic, but his dirty fingers curled, just a little, like they wanted to hide."
+    },
+    {
+      "note": "12",
+      "speaker": "Stavros",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-horrified.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-dissatisfied.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Peace, Niki. What's the fuss? We've all finished eating anyway."
+    },
+    {
+      "note": "13",
+      "speaker": "Nikolette",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-dissatisfied.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You've finished eating. You. Could you not wait, just once, until the whole family sat down before you go running back to Asna?"
+    },
+    {
+      "note": "14",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-dissatisfied.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros glanced down at Konstantinos instead of meeting Niki's glare. It was easier to look at a little brother than an angry sister."
+    },
+    {
+      "note": "15",
+      "speaker": "Stavros",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-dissatisfied.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I know. And I'm sorry, truly. But the palace sent for me. How was I supposed to tell them I couldn't come?"
+    },
+    {
+      "note": "16",
+      "speaker": "Stavros",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-xdissatisfied.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I'm the oldest. And with Father out of the guard now, somebody has to bring coin home. If I don't, then—"
+    },
+    {
+      "note": "17",
+      "speaker": "Nikolette",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-passionate.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros! Not in front of the little ones! How many times must I tell you?!"
+    },
+        {
+      "note": "18",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-passionate.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "The room went quiet. Even Tiska stopped talking about her bird. The fire popped once, loud, in the middle of all that nothing."
+    },
+    {
+      "note": "19",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-dissatisfied.png",
+          "pos": "center",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos knew this kind of quiet. It was the kind grown-ups made when they were deciding what you were allowed to hear."
+    },
+    {
+      "note": "20",
+      "speaker": "Nikolette",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konst. Wash your hands, then take your sister to bed. You can eat in your room tonight. Just don't let her get crumbs in the blankets."
+    },
+    {
+      "note": "21",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "niki",
+          "src": "/assets/images/art/2026-12-25_niki-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Okay."
+    },
+    {
+      "note": "22",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He didn't ask why. He set the bread on the edge of the table, dipped his hands in the cold basin, and scrubbed until the dirt went cloudy in the water."
+    },
+    {
+      "note": "23",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Then he did Tiska's too, even though she wiggled and giggled and splashed most of it onto his tunic."
+    },
+    {
+      "note": "24",
+      "speaker": "Stavros",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konst."
+    },
+    {
+      "note": "25",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros crouched down so they were eye to eye, and ruffled his hair. His hand was rough from the palace work. It smelled like oil and iron."
+    },
+    {
+      "note": "26",
+      "speaker": "Stavros",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Look after her for me, yeah? You're good at it. Better than me."
+    },
+    {
+      "note": "27",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I know."
+    },
+    {
+      "note": "28",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "stavros",
+          "src": "/assets/images/art/2026-12-25_stavros-teen-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros laughed through his nose, the way he did when something was funny and sad at the same time."
+    },
+    {
+      "note": "29 - scene change: the little room",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [],
+      "text": "Their room was small. Two sleeping mats pushed together, one wool blanket, and a window with a shutter that never closed all the way."
+    },
+    {
+      "note": "30",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos tore the bread into pieces. The biggest piece went to Tiska. He didn't think about it. He just did it, the same way Stavros did."
+    },
+    {
+      "note": "31",
+      "speaker": "Tiska",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-xsmile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Kan. Kan. Tory."
+    },
+    {
+      "note": "32",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-xsmile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You have to lie down first. Those are the rules."
+    },
+    {
+      "note": "33",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Tiska flopped down so fast she bounced. Konstantinos pulled the blanket up to her chin and tucked the edges under, tight, the way Mama used to. Then he lay down beside her."
+    },
+    {
+      "note": "34",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Before anything, there was only dark..."
+    },
+    {
+      "note": "35",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He told it all the same way. Every word in its place. Tiska never made it past the Sun and the Moon, but he always finished anyway."
+    },
+    {
+      "note": "36",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Through the wall, the voices started up again. Low and sharp. He couldn't hear the words. Only the shape of them."
+    },
+    {
+      "note": "37",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Then the front door opened and shut. Boots on the path. Getting smaller, and smaller, until there weren't any."
+    },
+    {
+      "note": "38",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "...Bye, Stavros."
+    },
+        {
+      "note": "39 - moonlight",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Moonlight slipped in through the crack in the shutter. It made a thin silver line across the floor, all the way to his mat."
+    },
+    {
+      "note": "40",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos put his hand in it. The light sat on his fingers, cool and quiet, like it had come in on purpose."
+    },
+    {
+      "note": "41",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Mama said the Moon is gone. But it's right there."
+    },
+    {
+      "note": "42",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He had asked her about that once. She'd only smiled, and said some things can still be there after they're gone. He didn't understand it then."
+    },
+    {
+      "note": "43",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He thought he understood it a little better now."
+    },
+    {
+      "note": "44",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Tiska rolled over in her sleep and threw one arm across his chest. She was heavy for someone so small. She smelled like bread."
+    },
+    {
+      "note": "45",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Out in the main room, a bench scraped. Niki's footsteps, slow now, going back and forth. Then the soft clink of bowls being stacked. Then nothing."
+    },
+    {
+      "note": "46",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Far off, past the village, past the snow line, something low rolled across the hills. Too long to be thunder. Too deep to be wind."
+    },
+    {
+      "note": "47",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "The floor shivered under his back. Just once. The silver line on the floor wobbled, and went still."
+    },
+    {
+      "note": "48",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos didn't move. He didn't call for Niki. He only pulled his little sister closer, and watched the crack in the shutter, and waited."
+    },
+    {
+      "note": "49",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "...She made a seal. Like a lid on a pot. They can't get out."
+    },
+    {
+      "note": "50",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "They can't."
+    },
+        {
+      "note": "51 - scene change: morning",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [],
+      "text": "Morning came the way it always did in spring. Slow and gold, with birds arguing on the roof before anyone else was awake."
+    },
+    {
+      "note": "52",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos woke with Tiska's foot in his ribs. The silver line on the floor was gone. In its place, a warm stripe of sun."
+    },
+    {
+      "note": "53",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder3.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He pressed his palm flat against the floorboards. They were still. Just wood. He stayed like that a moment longer, to be sure."
+    },
+    {
+      "note": "54 - main room",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [],
+      "text": "The main room smelled like cold ashes and the almond blossoms Niki had set in a cup by the window. Somebody had already swept."
+    },
+    {
+      "note": "55",
+      "speaker": "???",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md",
+          "anim": "fade-up"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Well, look who's alive. I was starting to think the Anofao ate you in your sleep."
+    },
+    {
+      "note": "56",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina sat cross-legged on the table, which nobody was allowed to do, picking the seeds out of a pomegranate one at a time. Her fingers were already stained red."
+    },
+    {
+      "note": "57",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You're not supposed to sit there."
+    },
+    {
+      "note": "58",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "And you're not supposed to be such a little old man, but here we are. Want some?"
+    },
+    {
+      "note": "59",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "She dropped a few seeds into his hand without waiting for an answer. They were sour and sweet at the same time. He ate them slowly, one by one, to make them last."
+    },
+    {
+      "note": "60",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Did you feel the floor shake last night?"
+    },
+    {
+      "note": "61",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "That was Father snoring. The whole island feels it. Poor Queen probably can't sleep a wink up in that palace."
+    },
+    {
+      "note": "62",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos didn't laugh. Melina noticed. Her smile thinned out, just a little, and she flicked a seed at his nose instead."
+    },
+    {
+      "note": "63",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Then the back door groaned open, and the room changed. The way air changes before a storm."
+    },
+    {
+      "note": "64 - father enters",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg",
+          "anim": "fade-up"
+        }
+      ],
+      "text": "Father filled the doorway. He always did. He had to duck under the beam, and he never once forgot to."
+    },
+    {
+      "note": "65",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        }
+      ],
+      "text": "There was mud on his boots and an armful of split wood against his chest. A long scar ran down his forearm, pale and puckered. Mama used to trace it with her finger when she thought nobody was looking."
+    },
+    {
+      "note": "66",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        }
+      ],
+      "text": "Nobody traced it now."
+    },
+    {
+      "note": "67",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina. Off the table."
+    },
+    {
+      "note": "68",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Good morning to you too, Father. Lovely weather. The birds are singing. I'm well, thank you for asking."
+    },
+    {
+      "note": "69",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "The wood hit the floor all at once. CRACK. Konstantinos flinched before he could stop himself."
+    },
+    {
+      "note": "70",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I said OFF. I'm not asking twice in my own house."
+    },
+    {
+      "note": "71",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina slid down. She took her time about it. On her way past, she muttered something under her breath that Konstantinos was very glad Father didn't hear."
+    },
+    {
+      "note": "72",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Then it was just the two of them. Father's eyes landed on him, heavy, like a hand on his head that didn't know how to be gentle."
+    },
+        {
+      "note": "73",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You. Did your brother leave last night?"
+    },
+    {
+      "note": "74",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Yes."
+    },
+    {
+      "note": "75",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Yes, what?"
+    },
+    {
+      "note": "76",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "...Yes, Father."
+    },
+    {
+      "note": "77",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Father grunted. He crouched by the hearth and started stacking the wood, one log at a time, neat and careful. His hands knew how to be careful with wood."
+    },
+    {
+      "note": "78",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Palace runs that boy like a mule. Seventeen, and they've got him hauling armor for men who couldn't hold a spear straight."
+    },
+    {
+      "note": "79",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He said it to the fire, not to Konstantinos. Father did that a lot. Talked to things that couldn't talk back."
+    },
+    {
+      "note": "80",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos thought about the floor shaking. He thought about telling. The words sat in his mouth like a pit he couldn't swallow."
+    },
+    {
+      "note": "81",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Father... the ground moved. Last night. I felt it."
+    },
+    {
+      "note": "82",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Father's hands stopped. A log hung in the air, halfway to the pile. For one breath, he didn't move at all."
+    },
+    {
+      "note": "83",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "...Spring thaw. Snow comes off the mountain, rocks shift. It happens every year."
+    },
+    {
+      "note": "84",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "And don't go filling your sister's head with it. Or that story. She's got enough nightmares without your mother's fairy tales."
+    },
+    {
+      "note": "85",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Your mother's. Not Mama. Father never said Mama. He said it like the word had a sharp edge, and he had to hold it carefully or it would cut him."
+    },
+    {
+      "note": "86",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos' hands curled into his tunic. They're not fairy tales, he wanted to say. But he had learned a long time ago which words made Father's voice go loud."
+    },
+    {
+      "note": "87",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Yes, Father."
+    },
+    {
+      "note": "88",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        }
+      ],
+      "text": "Father stood. His knees cracked. He grabbed his cloak off the peg and stopped at the door, one hand on the frame, his back to the room."
+    },
+    {
+      "note": "89",
+      "speaker": "Father",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "father",
+          "src": "/assets/images/art/2026-12-25_father-solemn.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "lg"
+        }
+      ],
+      "text": "There's porridge in the pot. Make sure Tiska eats first."
+    },
+    {
+      "note": "90",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [],
+      "text": "Then he ducked under the beam, the way he never forgot to, and was gone."
+    },
+    {
+      "note": "91",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos lifted the lid off the pot. The porridge was still warm. Somebody had stirred honey into it. There was never honey."
+    },
+    {
+      "note": "92",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He looked at the door for a long time."
+    },
+    {
+      "note": "93",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md",
+          "anim": "fade-up"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Is the bear gone? Good. I was about to die of old age back there."
+    },
+    {
+      "note": "94",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He put honey in it."
+    },
+    {
+      "note": "95",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina leaned over the pot and sniffed. For once, she didn't have anything clever to say. She just went quiet, and got down four bowls."
+    },
+        {
+      "note": "97",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You don't even like porridge."
+    },
+    {
+      "note": "98",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I don't like anything. It's my thing. I'm the one who doesn't like things. Don't take my thing."
+    },
+    {
+      "note": "99",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "She ladled the porridge. It glopped into the bowls, thick and golden. She gave Tiska's bowl an extra scoop."
+    },
+    {
+      "note": "100",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-smirk.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You're going to get crumbs on the floor."
+    },
+    {
+      "note": "101",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "And you're going to get on my nerves. See? We all have our jobs."
+    },
+    {
+      "note": "102",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos reached for the bowls to take them to the table. Melina's hand got there first. Their fingers bumped. The bowls wobbled."
+    },
+    {
+      "note": "103",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Get off. I'm doing it."
+    },
+    {
+      "note": "104",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I'm just helping."
+    },
+    {
+      "note": "105",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I don't need your help. You're five. You can't even lift a bucket."
+    },
+    {
+      "note": "106",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-annoyed.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "You're twelve. You can't even do it right."
+    },
+    {
+      "note": "107",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-furious.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina's hand tightened on the bowl. Her knuckles went white. For a second, Konstantinos thought she might throw it."
+    },
+    {
+      "note": "108",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-furious.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I do everything right. I sweep, I cook, I watch the baby while you're out playing in the dirt. What do you do?"
+    },
+    {
+      "note": "109",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-furious.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I don't play. I help Stavros."
+    },
+    {
+      "note": "110",
+      "speaker": "Melina",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-furious.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-annoyed.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros isn't here. The Queen isn't here. Nobody is here but us. So maybe stop acting like you're some little hero in Mama's story."
+    },
+    {
+      "note": "111",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-furious.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-hurt.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "The words hit him like a slap. Konstantinos' face went hot. His eyes stung. He didn't say anything back."
+    },
+    {
+      "note": "112",
+      "speaker": "???",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm",
+          "anim": "fade-up"
+        }
+      ],
+      "text": "Wahhh!"
+    },
+    {
+      "note": "113",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-furious.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-hurt.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Tiska stood in the doorway to the bedroom, clutching her blanket, her face crumpled. The fighting had woken her."
+    },
+    {
+      "note": "114",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-guilty.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-hurt.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina's anger drained out of her face, leaving something worse behind. Guilt. She looked down at her hands like she didn't know what they were for."
+    },
+    {
+      "note": "115",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "It's okay, Tiska. It's okay."
+    },
+    {
+      "note": "116",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He went to her and picked her up, even though she was heavy. She buried her wet face in his neck. He patted her back, the way Mama used to."
+    },
+    {
+      "note": "117",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "See? It's just breakfast. Melina's being mean because she's hungry."
+    },
+    {
+      "note": "118",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-guilty.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-cry.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Melina didn't argue. She just set the bowls down on the table, one by one, very quietly."
+    },
+    {
+      "note": "119",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "melina",
+          "src": "/assets/images/art/2026-12-25_melina-teen-guilty.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        }
+      ],
+      "text": "Then she walked outside and shut the door behind her. Not a slam. Just a click."
+    },
+    {
+      "note": "120",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Tiska's crying slowed to hiccups. She pointed at the table."
+    },
+    {
+      "note": "121",
+      "speaker": "Tiska",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "B'eakfast."
+    },
+    {
+      "note": "122",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Yeah. Breakfast."
+    },
+    {
+      "note": "123",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "center",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He sat her down and gave her the biggest bowl. She started eating with her hands, happy again."
+    },
+    {
+      "note": "124",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos looked out the window. Past the almond tree, down the hill, two figures in white cloaks walked the road. The royal guard. They hadn't seen the Queen in five years, but they still patrolled. Every day, like clockwork."
+    },
+    {
+      "note": "125",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He wondered if they felt the ground shake too. He wondered if they were waiting for something."
+    },
+    {
+      "note": "126",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Then he turned back to the table, and ate his porridge while it was still warm."
+    },    {
+      "note": "128",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos wiped Tiska's chin and hands. He put his own bowl in the basin. The quiet was too loud. It pressed on his ears."
+    },
+    {
+      "note": "129",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/2026-12-25_kon-small-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He went to the peg by the door. His cloth was there, the faded blue one Mama had dyed the summer before the Anofao. It was thin from washing. He pulled it over his head. The world got softer, quieter. The edges of his face disappeared."
+    },
+    {
+      "note": "130",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-smile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Be good for Melina. I'll bring you a lemon."
+    },
+    {
+      "note": "131",
+      "speaker": "Tiska",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "tiska",
+          "src": "/assets/images/art/2026-12-25_tiska-small-xsmile.png",
+          "pos": "left",
+          "vpos": "low",
+          "size": "sm"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Yemon!"
+    },
+    {
+      "note": "132",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He slipped out the door. The spring air was cool and smelled of wet earth and the first marigold blooms. It was a Leskalos morning. The kind that made you forget, for a moment, that the island had other pieces."
+    },
+    {
+      "note": "133",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder2.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He didn't look back at the house. He turned down the path, his sandals scuffing the stones, and let the noise of the lower market pull him away from all the quiet."
+    },
+    {
+      "note": "134 - END OF PROLOGUE CHAPTER 2",
+      "speaker": "Narrator",
+      "bg": "",
+      "actors": [],
+      "text": "For a little while, he could just be a boy going to buy a lemon."
+    }
+  ],
+  "chapterEnd": "End of Prologue — Chapter 2",
+  "choices": [
+    {
+      "label": "Continue to Chapter 3 — The Lower Market",
+      "nextStory": "/stories/amani-island-p3.json"
+    }
+  ]
+}

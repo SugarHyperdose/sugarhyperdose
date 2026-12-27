@@ -1,0 +1,450 @@
+{
+  "world": "Amani Island",
+  "title": "Chapter 3 — The Lower Market",
+  "speaker": "Narrator",
+  "theme": "amani-island",
+  "bgStyle": "linear-gradient(180deg, #2a1e36 0%, #4a3242 40%, #7d4a3a 100%)",
+  "lines": [
+    {
+      "note": "01",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "text": "The noise found him first. The clang of hammer on iron, the hiss of hot metal in water, the low, steady rumble of people who worked with their hands."
+    },
+    {
+      "note": "02",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm",
+          "anim": "fade-up"
+        }
+      ],
+      "text": "The path widened into the lower market. Stalls lined the stone street, awnings of faded cloth stretched against the spring sun."
+    },
+    {
+      "note": "03",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "A woman beating a rug over a balcony nodded to him. An old man sharpening a scythe on a wheel tipped his chin."
+    },
+    {
+      "note": "04",
+      "speaker": "???",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md",
+          "anim": "fade-up"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos. Your brother’s buckle held."
+    },
+    {
+      "note": "05",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Demos the blacksmith stood at his forge, a simple stall open to the street. He wasn’t smiling—Demos never smiled—but his eyes were calm. He held up a leather strap with an iron buckle, simple and strong. The one Konstantinos had brought him two weeks ago, cracked clean through."
+    },
+    {
+      "note": "06",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Stavros said thank you."
+    },
+    {
+      "note": "07",
+      "speaker": "Demos",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He’d better. That’s good Uguri iron. Not like the soft stuff Asna buys for show."
+    },
+    {
+      "note": "08",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Demos tossed the buckle into a basket of finished goods. He looked Konstantinos over, not unkindly. “Need anything mended?”"
+    },
+    {
+      "note": "09",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Just a lemon. For Tiska."
+    },
+    {
+      "note": "10",
+      "speaker": "Demos",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "blacksmith",
+          "src": "/assets/images/art/blacksmith-neutral.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Hmph. Agrippa’s got a new crate. Tell her I sent you. She’ll give you a ripe one."
+    },
+    {
+      "note": "11",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Konstantinos nodded and moved on. The market unfolded around him: stalls of nails and hinges, axes re-hafted, knives sharpened to a whisper’s edge. This was the muscle of the island. The stuff that held things together."
+    },
+    {
+      "note": "12",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Between the forges, other life persisted. A stall of dyed wool. Another with clay pots from Uguri’s riverbanks. And there, at the corner where the sun hit longest, Agrippa’s produce."
+    },
+    {
+      "note": "13",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "agrippa",
+          "src": "/assets/images/art/agrippa-smile.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md",
+          "anim": "fade-up"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Agrippa was already waving, her arms brown and strong from hauling crates. “Konstantinos! Let me look at you.”"
+    },
+    {
+      "note": "14",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "agrippa",
+          "src": "/assets/images/art/agrippa-smile.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "She leaned over her baskets of roots and early greens. Her eyes, crinkled at the corners, swept over him. Checking. The way all the adults in Leskalos checked on each other’s children. It was how they kept count."
+    },
+    {
+      "note": "15",
+      "speaker": "Agrippa",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "agrippa",
+          "src": "/assets/images/art/agrippa-smile.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Demos says you need a lemon. For the little one, yes? I have just the thing."
+    },
+    {
+      "note": "16",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "agrippa",
+          "src": "/assets/images/art/agrippa-smile.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "She rummaged in a wooden crate and pulled out a lemon so yellow it looked like captured sunlight. She polished it on her apron and placed it in his hands. It was warm."
+    },
+    {
+      "note": "17",
+      "speaker": "Agrippa",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "agrippa",
+          "src": "/assets/images/art/agrippa-smile.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Tell your sister the rosemary is coming in strong this year. When she’s ready for it."
+    },
+    {
+      "note": "18",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "agrippa",
+          "src": "/assets/images/art/agrippa-smile.png",
+          "pos": "left",
+          "vpos": "midlow",
+          "size": "md"
+        },
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-smile.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "I will. Thank you."
+    },
+    {
+      "note": "19",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He tucked the lemon into the small pouch at his belt. His task was done. But he didn’t turn for home. The market held him there, in the stream of it."
+    },
+    {
+      "note": "20",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "Two men in white cloaks passed, spears grounded, eyes scanning. The royal guard. Leskalos-born, most likely. They didn’t look at the stalls. They looked at the spaces between them. At the rooftops. At the shadows. They’d been doing it for five years, since the Queen withdrew. Patrolling a ghost."
+    },
+    {
+      "note": "21",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "One of them, a woman with a scar across her cheekbone, caught Konstantinos’s gaze. She didn’t smile. But she gave a single, slow nod. The nod of someone who knew his father. Who knew the weight of the house on the hill."
+    },
+    {
+      "note": "22",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He nodded back. Then he looked away, because in Leskalos, you didn’t stare. You acknowledged, and you moved on."
+    },
+    {
+      "note": "23",
+      "speaker": "Narrator",
+      "bg": "/assets/images/not-mine/placeholder-market.png",
+      "actors": [
+        {
+          "id": "kon",
+          "src": "/assets/images/art/kon-headcloth-neutral.png",
+          "pos": "right",
+          "vpos": "low",
+          "size": "sm"
+        }
+      ],
+      "text": "He was about to leave when a new sound cut through the market’s rhythm. Not a hammer. Not a voice. A low, rolling drumbeat, coming from the Asna road."
+    }
+  ],
+  "chapterEnd": "End of Chapter 3 — Part 1",
+  "choices": [
+    {
+      "label": "Listen to the Drum",
+      "nextStory": "/stories/amani-island-p3-2.json"
+    },
+    {
+      "label": "Return Home",
+      "nextStory": "/stories/amani-island-p3-home.json"
+    }
+  ]
+}

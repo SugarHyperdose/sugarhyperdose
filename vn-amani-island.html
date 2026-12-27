@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amani Island — Story Mode</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="vn-screen">
+  <span id="vnRouteTitle" hidden>Amani Island</span>
+  <span id="vnWorldTag" hidden>PROLOGUE</span>
+
+  <main class="gbc-cabinet" id="vnStage" aria-label="Visual novel screen">
+    <!-- Left Full-Height Border -->
+    <aside class="gbc-side gbc-side-left flex column justify-between align-center">
+      <a class="back-btn" href="story-mode.html?world=amani-island">◀ back</a>
+      <div class="flex column align-center" style="gap: 8px;">
+        <span class="recent-tag">ROMANCE</span>
+        <span class="recent-tag">FANTASY</span>
+      </div>
+      <div class="gbc-dpad" aria-hidden="true">✚</div>
+    </aside>
+
+    <!-- Square Main Screen (fills viewport height) -->
+    <!-- Square Main Screen (fills viewport height) -->
+    <section class="gbc-screen" id="vnBg">
+      <div id="vnActors" class="vn-actors" aria-hidden="true"></div>
+      <img id="vnSprite" src="" alt="" class="gbc-sprite">
+
+     <div class="gbc-dialog" id="vnBox" tabindex="0">
+        <span class="gbc-flourish gbc-flourish-tr" aria-hidden="true">❧</span>
+        <span class="gbc-flourish gbc-flourish-br" aria-hidden="true">❧</span>
+        <div id="vnSpeaker" class="gbc-speaker"></div>
+        <p id="vnText" class="gbc-text"></p>
+        <span class="gbc-next" aria-hidden="true">▼</span>
+      </div>
+
+      <div id="vnChoices" class="gbc-choices flex column" hidden></div>
+    </section>
+
+    <!-- Right Full-Height Border -->
+    <aside class="gbc-side gbc-side-right flex column justify-between align-center">
+      <span class="recent-tag">SHD-GBC</span>
+      <button id="vnRestart" class="filter-pill" type="button" title="Restart scene">↺</button>
+      <div class="gbc-ab flex" aria-hidden="true">
+        <span class="gbc-btn-b">B</span>
+        <span class="gbc-btn-a">A</span>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

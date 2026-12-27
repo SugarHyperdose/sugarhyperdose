@@ -1,0 +1,241 @@
+{
+  "world": "Amani Island",
+  "title": "Prologue — The Harmonic Convergence",
+  "speaker": "Narrator",
+  "theme": "amani-island",
+  "bgStyle": "linear-gradient(rgb(62, 40, 217) 0%, rgb(173, 121, 249) 35%, rgb(253, 164, 177) 60%, rgb(253, 186, 116) 82%, rgb(254, 240, 138) 100%)",
+  "lines": [
+    {
+      "note": "01",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-24_space.gif",
+      "bgClass": "is-pan-slow",
+      "text": "Before anything, there was only dark. Big and quiet and empty, like a jar with nothing in it."
+    },
+    {
+      "note": "01b",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-24_space.gif",
+      "bgClass": "is-pan-slow",
+      "text": "Mama said the dark was waiting. Waiting for something to fill it up."
+    },
+    {
+      "note": "02",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-24_space.gif",
+      "bgClass": "is-pan-slow",
+      "actors": [
+        {
+          "id": "sun",
+          "src": "/assets/images/art/2026-12-24_sun.png",
+          "pos": "left",
+          "vpos": "middle",
+          "size": "sm"
+        },
+        {
+          "id": "moon",
+          "src": "/assets/images/art/2026-12-24_moon.png",
+          "pos": "right",
+          "vpos": "middle",
+          "size": "sm"
+        }
+      ],
+      "text": "Then, a long, long time ago... more years than there are olives on every tree... a big cloud of dust went round and round and round, until it fell in on itself. And out came the Sun and the Moon."
+    },
+    {
+      "note": "02b",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-24_space.gif",
+      "actors": [
+        {
+          "id": "sun",
+          "src": "/assets/images/art/2026-12-24_sun.png",
+          "pos": "left",
+          "vpos": "middle",
+          "size": "sm"
+        },
+        {
+          "id": "moon",
+          "src": "/assets/images/art/2026-12-24_moon.png",
+          "pos": "right",
+          "vpos": "middle",
+          "size": "sm"
+        }
+      ],
+      "text": "They were brother and sister."
+    },
+    {
+      "note": "03 - harmonic convergence",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-24_space.gif",
+      "actors": [
+        {
+          "id": "sun",
+          "src": "/assets/images/art/2026-12-24_sun.png",
+          "pos": "left",
+          "vpos": "middle",
+          "size": "sm"
+        },
+        {
+          "id": "moon",
+          "src": "/assets/images/art/2026-12-24_moon.png",
+          "pos": "right",
+          "vpos": "middle",
+          "size": "sm"
+        }
+      ],
+      "text": "The old people call it the Harmonic Convergence. It's a hard word. I practiced it a lot."
+    },
+    {
+      "note": "04 - planet cools",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-24_space.gif",
+      "actors": [
+        {
+          "id": "sun",
+          "src": "/assets/images/art/2026-12-24_sun.png",
+          "pos": "left",
+          "vpos": "middle",
+          "size": "sm"
+        },
+        {
+          "id": "moon",
+          "src": "/assets/images/art/2026-12-24_moon.png",
+          "pos": "right",
+          "vpos": "middle",
+          "size": "sm"
+        },
+        {
+          "id": "planet",
+          "src": "/assets/images/art/2026-12-24_planet.png",
+          "pos": "center",
+          "vpos": "middle",
+          "size": "sm"
+        }
+      ],
+      "text": "There was dust and rocks left over, like crumbs after bread. The crumbs got squished together and cooled down in between them. That was the earth. It was bumpy and sharp, and not very nice yet."
+    },
+    {
+      "note": "05 - siblings' goal",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy.png",
+      "text": "The Sun and the Moon wanted somewhere gentle. A quiet place, where the very first people could wake up and not be scared."
+    },
+    {
+      "note": "06 - syzygy lifted",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-2.png",
+      "text": "So they used the same strong pull that keeps them up in the sky... and they lifted the best piece of the earth, the one with mountains and rivers and snow and flowers all together, way up into the clouds."
+    },
+    {
+      "note": "06b - sky settles over syzygy",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-2.png",
+      "actors": [],
+      "text": "They named it Syzygy."
+    },
+    {
+      "note": "07",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy.gif",
+      "actors": [],
+      "text": "When the dust stopped falling, the first light touched the edges of the island..."
+    },
+    {
+      "note": "08",
+      "speaker": "???",
+      "text": "And for many, many years, the brother and sister watched over the village. Nobody had to be afraid."
+    },
+    {
+      "note": "09",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-3.gif",
+      "text": "Until one day the ground split open. And the Anofao climbed up from the Underworld."
+    },
+    {
+      "note": "10",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-4.gif",
+      "text": "The biggest, worst monster of all walked in front. The rest followed him through the snow and the dark, and they broke everything they touched."
+    },
+    {
+      "note": "11",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-4.gif",
+      "text": "Lots of people ran away. Some couldn't run. They had to hide, and stay very still, and hope."
+    },
+    {
+      "note": "12",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-5.gif",
+      "text": "So the Sun made someone to help. A Guardian, made all out of light."
+    },
+    {
+      "note": "13",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-6.gif",
+      "text": "She pushed the Anofao back, all the way back, and saved the people who were left. Then she used the last of her light to make a seal, like a lid on a pot, so they couldn't ever get out again."
+    },
+    {
+      "note": "14",
+      "speaker": "???",
+      "bg": "black",
+      "text": "When the sky got clear... the Sun and the Moon were gone. Nobody knows where. They just weren't there anymore."
+    },
+    {
+      "note": "15",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-7.gif",
+      "text": "So the people made the Guardian their Queen. And they gave the island her name, so nobody would forget."
+    },
+    {
+      "note": "16",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_syzygy-8.gif",
+      "text": "Amani Island."
+    },
+    {
+      "note": "17",
+      "speaker": "???",
+      "bg": "",
+      "text": "That's how Mama told it. Every night, the same way."
+    },
+    {
+      "note": "17b",
+      "speaker": "???",
+      "bg": "",
+      "text": "I tell it the same way too. So I don't lose any of it."
+    },
+    {
+      "note": "18",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_kon.png",
+      "text": "Konstantinos! Come eat! There won't be a crumb of bread left if you keep sitting out there!"
+    },
+    {
+      "note": "19",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/art/2026-12-25_kon-2.png",
+      "text": "..."
+    },
+    {
+      "note": "20",
+      "speaker": "???",
+      "bg": "/assets/images/art/2026-12-25_kon-2.png",
+      "text": "Konst—"
+    },
+    {
+      "note": "21 - END OF CHAPTER 1 PROLOGUE",
+      "speaker": "Konstantinos",
+      "bg": "/assets/images/art/2026-12-25_kon-3.png",
+      "text": "Coming. I'm coming."
+    }
+  ],
+  "chapterEnd": "End of Prologue — Chapter 1",
+  "choices": [
+    {
+      "label": "Continue to Chapter 2",
+      "nextStory": "/stories/amani-island-p2.json"
+    }
+  ]
+}
